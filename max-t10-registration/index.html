@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>MAX T10 Registration Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f0; --surface:#ffffff; --surface2:#eef3e6; --ink:#122016; --muted:#5a6b5e; --line:#d8e0d2;
+  --green:#0b3d1e; --green2:#14532d; --pitch:#1a7a3a; --gold:#f5b301; --orange:#ff6b1a; --red:#d92d20;
+  --banner:#111827; --banner-ink:#fde68a;
+  --shadow:0 10px 30px rgba(11,61,30,.12);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0a120c; --surface:#121f15; --surface2:#182a1c; --ink:#eef6ee; --muted:#a8bda9; --line:#2a3f2d; --shadow:0 10px 30px rgba(0,0,0,.45); --banner:#000; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--pitch)}
+button,input,select{font:inherit}
+button,[role="button"],select,input:not([type="checkbox"]){min-height:44px}
+.demo-top{position:sticky;top:0;z-index:50;background:var(--banner);color:#fff;text-align:center;padding:10px 14px;font-weight:800;letter-spacing:.04em;font-size:13px;text-transform:uppercase;border-bottom:3px solid var(--gold)}
+.demo-top span{color:var(--banner-ink)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 16px 56px}
+.hero{margin:18px 0 0;background:var(--green);color:#fff;border-radius:20px;overflow:hidden;position:relative}
+.hero-inner{padding:28px 22px 24px;position:relative;z-index:1}
+.hero::after{content:"";position:absolute;inset:auto -40px -70px auto;width:260px;height:260px;border:28px solid rgba(255,255,255,.08);border-radius:50%}
+.kicker{display:inline-flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.pill.demo{background:var(--red);color:#fff}
+.pill.live{background:#fff;color:var(--green)}
+.pill.gold{background:var(--gold);color:#1a1a1a}
+h1{font-family:"Barlow Condensed",Inter,sans-serif;font-size:clamp(44px,9vw,76px);line-height:.92;margin:14px 0 8px;text-transform:uppercase;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{margin:0;max-width:640px;color:#d9e8d9;font-size:16px}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}
+@media(min-width:720px){.facts{grid-template-columns:repeat(4,1fr)} .hero-inner{padding:36px 32px 30px}}
+.fact{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:12px}
+.fact b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:22px;line-height:1}
+.fact span{font-size:12.5px;color:#cfe3cf}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+@media(min-width:720px){.rules{grid-template-columns:repeat(4,1fr)}}
+.rule{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+.rule b{font-family:"Barlow Condensed",sans-serif;font-size:20px;text-transform:uppercase}
+.rule p{margin:4px 0 0;color:var(--muted);font-size:13.5px}
+.navrow{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.navrow button{border:1.5px solid var(--green);background:var(--surface);color:var(--ink);padding:10px 16px;border-radius:999px;font-weight:700;cursor:pointer}
+.navrow button.active{background:var(--green);color:#fff}
+.steps{display:flex;gap:6px;margin:18px 0 14px;flex-wrap:wrap}
+.step-dot{flex:1;min-width:70px;text-align:center;padding:9px 6px;border-radius:10px;background:var(--surface2);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--muted)}
+.step-dot.on{background:var(--green);color:#fff;border-color:var(--green)}
+.screen{display:none;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow);margin-top:6px}
+.screen.active{display:block}
+.screen-banner{display:flex;gap:10px;align-items:flex-start;background:#fef3c7;border:1.5px dashed #b45309;color:#78350f;border-radius:12px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+@media (prefers-color-scheme: dark){.screen-banner{background:#2a2008;color:#fde68a;border-color:#f5b301}}
+.screen-banner b{white-space:nowrap;background:#b45309;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;letter-spacing:.05em}
+h2{font-family:"Barlow Condensed",sans-serif;font-size:32px;line-height:1;margin:0 0 6px;text-transform:uppercase}
+.sub{color:var(--muted);margin:0 0 18px;font-size:14.5px}
+.grid{display:grid;gap:14px}
+@media(min-width:680px){.grid.two{grid-template-columns:1fr 1fr}}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+label small{font-weight:500;color:var(--muted)}
+input[type="text"],input[type="tel"],input[type="email"],select,input[type="file"]{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+input:focus,select:focus{outline:3px solid rgba(245,179,1,.45);border-color:var(--gold)}
+.hint{font-size:12.5px;color:var(--muted);margin-top:5px}
+.radio-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.radio-card{border:1.5px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;min-height:44px}
+.radio-card input{margin-top:3px;width:20px;height:20px;accent-color:var(--green2)}
+.radio-card:has(input:checked){border-color:var(--green);background:var(--surface2)}
+.radio-card b{display:block}
+.radio-card span{font-size:13px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;cursor:pointer;font-weight:800;border-radius:999px;padding:13px 22px;min-height:48px}
+.btn.primary{background:var(--orange);color:#fff;width:100%}
+@media(min-width:680px){.btn.primary{width:auto}}
+.btn.secondary{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+.btn.ghost{background:transparent;color:var(--muted);text-decoration:underline}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;align-items:center}
+.err{display:none;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:10px;padding:10px 12px;font-size:14px;margin-top:14px}
+@media (prefers-color-scheme: dark){.err{background:#2b0f0f;color:#fca5a5;border-color:#7f1d1d}}
+.err.show{display:block}
+.fee-box{display:grid;gap:16px}
+@media(min-width:720px){.fee-box{grid-template-columns:1.1fr .9fr}}
+.fee-card{border:2px dashed var(--red);border-radius:16px;padding:18px;background:#fff7ed}
+@media (prefers-color-scheme: dark){.fee-card{background:#241708}}
+.fee-amt{font-family:"Barlow Condensed",sans-serif;font-size:52px;line-height:1;letter-spacing:.02em}
+.fee-amt small{font-size:18px;color:var(--muted)}
+.qr-wrap{text-align:center;border:2px dashed var(--red);border-radius:16px;padding:18px}
+.qr{width:190px;height:190px;margin:0 auto;position:relative;background:#fff;border:6px solid #111;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(9,1fr);overflow:hidden}
+.qr i{background:#111}
+.qr i:nth-child(3n){opacity:.15}.qr i:nth-child(4n){background:transparent}.qr i:nth-child(5n){opacity:.5}
+.qr::after{content:"✕ SAMPLE ✕";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(217,45,32,.88);color:#fff;font-weight:900;font-size:20px;letter-spacing:.06em;transform:rotate(-12deg);height:44px;top:73px}
+.qr-label{font-weight:900;color:var(--red);margin-top:12px;font-size:15px;letter-spacing:.03em}
+ol.pay{margin:0;padding-left:20px}
+ol.pay li{margin-bottom:8px}
+.or{display:flex;align-items:center;gap:12px;margin:18px 0;color:var(--muted);font-weight:800;font-size:12px;letter-spacing:.08em}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.preview{display:none;margin-top:10px}
+.preview img{max-width:220px;width:100%;border-radius:12px;border:1px solid var(--line)}
+.confirm{text-align:center;padding:8px 0}
+.check{width:72px;height:72px;margin:0 auto 14px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px}
+.ref{font-family:ui-monospace,Menlo,monospace;background:var(--surface2);border:1.5px dashed var(--green);border-radius:12px;padding:14px;font-weight:800;font-size:18px;word-break:break-all}
+.summary{text-align:left;background:var(--surface2);border-radius:12px;padding:14px;margin-top:16px;font-size:14px}
+.summary div{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px solid var(--line)}
+.summary div:last-child{border:none}
+.summary span{color:var(--muted)}
+.table-wrap{overflow:visible}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;padding:10px;border-bottom:2px solid var(--line);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tag{display:inline-block;padding:2px 7px;border-radius:999px;font-size:11px;font-weight:800}
+.tag.demo{background:var(--red);color:#fff}
+.tag.role{background:var(--surface2);border:1px solid var(--line)}
+@media(max-width:680px){
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tr{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:10px}
+  td{border:none;padding:5px 6px}
+  td::before{content:attr(data-l) " · ";font-weight:700;color:var(--muted);font-size:12px;text-transform:uppercase}
+}
+footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px;padding:0 8px}
+footer b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="demo-top">⚠ DEMO PROTOTYPE — NOT LIVE &nbsp;•&nbsp; <span>NO REAL REGISTRATIONS &nbsp;•&nbsp; NO REAL PAYMENTS</span></div>
+
+<div class="wrap">
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="kicker">
+        <span class="pill demo">Demo — Sample Only</span>
+        <span class="pill live">Live on FanCode</span>
+        <span class="pill gold">Hyderabad • 30 May – 6 June 2027</span>
+      </div>
+      <h1>MAX <em>T10</em><br>Cricket League</h1>
+      <p class="lead">Registration prototype — walk through how players and team owners will register. This demo shows the full flow with sample data only. Registrations open from January. Auction in April.</p>
+      <div class="facts">
+        <div class="fact"><b>10 Overs</b><span>Per side, fast T10 format</span></div>
+        <div class="fact"><b>8 States</b><span>Across South &amp; West India</span></div>
+        <div class="fact"><b>30 Venues</b><span>Matches across venues</span></div>
+        <div class="fact"><b>FanCode</b><span>Watch live on FanCode</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="rules">
+    <div class="rule"><b>🏏 Big Six = 10 Runs</b><p>A big six counts for 10 runs, not 6.</p></div>
+    <div class="rule"><b>🔟 Every 10th Ball</b><p>Runs on every 10th ball count double.</p></div>
+    <div class="rule"><b>🔥 10th Over = MAX Over</b><p>The final over is the MAX over.</p></div>
+    <div class="rule"><b>📅 Jan → April → May</b><p>Registrations from January, auction in April, league 30 May – 6 June 2027 in Hyderabad.</p></div>
+  </div>
+
+  <div class="navrow" role="tablist" aria-label="Views">
+    <button id="tabReg" class="active" onclick="showView('reg')">Player / Owner Registration — DEMO</button>
+    <button id="tabAdmin" onclick="showView('admin')">Admin View — DEMO Entries</button>
+  </div>
+
+  <!-- REGISTRATION FLOW -->
+  <div id="viewReg">
+    <div class="steps" id="stepsBar">
+      <div class="step-dot on" data-step="1">1 · Your Details</div>
+      <div class="step-dot" data-step="2">2 · Sample Fee</div>
+      <div class="step-dot" data-step="3">3 · Payment Proof</div>
+      <div class="step-dot" data-step="4">4 · Confirmation</div>
+    </div>
+
+    <!-- SCREEN 1 -->
+    <section class="screen active" id="screen1">
+      <div class="screen-banner"><b>DEMO</b><span><strong>Screen 1 of 4 — Registration form (DEMO).</strong> Nothing you type here is saved or sent anywhere. Try the full flow with any sample details.</span></div>
+      <h2>Register — Player / Team Owner</h2>
+      <p class="sub">For MAX T10 Cricket League, Hyderabad, 30 May – 6 June 2027. States covered: Andhra Pradesh, Telangana, Kerala, Karnataka, Tamil Nadu, Maharashtra, Goa, Puducherry.</p>
+      <form id="regForm" novalidate>
+        <div class="grid two">
+          <div><label for="fName">Full name *</label><input type="text" id="fName" placeholder="e.g. Demo Player One" autocomplete="name" required></div>
+          <div><label for="fPhone">Phone (WhatsApp) *</label><input type="tel" id="fPhone" placeholder="10-digit mobile number" inputmode="numeric" required><div class="hint">Demo only — do not enter a real number you mind sharing; nothing is stored.</div></div>
+          <div><label for="fEmail">Email *</label><input type="email" id="fEmail" placeholder="you@example.com" autocomplete="email" required></div>
+          <div><label for="fState">State *</label>
+            <select id="fState" required>
+              <option value="">Select your state</option>
+              <option>Andhra Pradesh</option><option>Telangana</option><option>Kerala</option><option>Karnataka</option>
+              <option>Tamil Nadu</option><option>Maharashtra</option><option>Goa</option><option>Puducherry</option>
+            </select>
+          </div>
+          <div><label for="fDistrict">District *</label><input type="text" id="fDistrict" placeholder="e.g. Hyderabad" required></div>
+          <div><label>Role *</label>
+            <div class="radio-row">
+              <label class="radio-card"><input type="radio" name="role" value="Player" checked onchange="toggleTeam()"><span><b>Player</b><span>Register as a player for the auction pool</span></span></label>
+              <label class="radio-card"><input type="radio" name="role" value="Team Owner" onchange="toggleTeam()"><span><b>Team Owner</b><span>Register to own a team</span></span></label>
+            </div>
+          </div>
+        </div>
+        <div id="teamWrap" style="display:none;margin-top:14px">
+          <label for="fTeam">Team name <small>(team owners only)</small></label>
+          <input type="text" id="fTeam" placeholder="Your team name">
+          <div class="hint">Shown only when “Team Owner” is selected above.</div>
+        </div>
+        <div class="err" id="err1"></div>
+        <div class="btnrow"><button type="submit" class="btn primary">Continue to Sample Fee →</button><span class="hint">Next screen shows a SAMPLE fee &amp; SAMPLE QR — do not pay.</span></div>
+      </form>
+    </section>
+
+    <!-- SCREEN 2 -->
+    <section class="screen" id="screen2">
+      <div class="screen-banner"><b>DEMO</b><span><strong>Screen 2 of 4 — Sample fee (DEMO).</strong> The fee and QR on this screen are placeholders only. This prototype does not accept money.</span></div>
+      <h2>Registration Fee — Sample Only</h2>
+      <p class="sub">How the payment step will look in the real system. In this demo, do not pay anything.</p>
+      <div class="fee-box">
+        <div class="fee-card">
+          <span class="pill demo">Sample Fee</span>
+          <div class="fee-amt" style="margin-top:12px">₹ XXXX <small>/ registration</small></div>
+          <p style="margin:10px 0 0;font-weight:700">SAMPLE FEE — actual fee to be confirmed by the league</p>
+          <p style="margin:6px 0 0;color:var(--muted);font-size:14px">No amount is shown in this prototype because the league has not confirmed the real fee here. Anyone asking you to pay from this demo page is not the league.</p>
+          <hr style="border:none;border-top:1px solid var(--line);margin:16px 0">
+          <p style="margin:0;font-weight:700">How payment will work (real system):</p>
+          <ol class="pay">
+            <li>Open your UPI app (GPay / PhonePe / Paytm — any UPI app).</li>
+            <li>Scan the official QR shown by the league at that time and pay the confirmed fee.</li>
+            <li>Save the payment screenshot and note the UTR number.</li>
+            <li>Come back here and upload the screenshot or enter the UTR on the next screen.</li>
+          </ol>
+        </div>
+        <div class="qr-wrap">
+          <div class="qr" aria-label="Sample QR placeholder graphic — not a real QR code"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="qr-label">SAMPLE QR — DO NOT PAY</div>
+          <p class="hint">This is a placeholder graphic, not a scannable payment QR. It cannot receive money.</p>
+        </div>
+      </div>
+      <div class="btnrow">
+        <button class="btn secondary" onclick="goTo(1)">← Back</button>
+        <button class="btn primary" onclick="goTo(3)">I Understand — Continue to Proof (Demo) →</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 3 -->
+    <section class="screen" id="screen3">
+      <div class="screen-banner"><b>DEMO</b><span><strong>Screen 3 of 4 — Payment proof (DEMO).</strong> In the real flow you would pay in your UPI app first, then add proof here. In this demo, skip the payment — just try the upload or type any sample UTR.</span></div>
+      <h2>Add Payment Proof — Demo</h2>
+      <p class="sub">Step 1: Pay in your UPI app (real system only — <strong>do not pay for this demo</strong>). Step 2: Upload the screenshot <em>or</em> enter the UTR number below.</p>
+      <label for="shot">Upload payment screenshot <small>(client-side only — stays in your browser, nothing is uploaded to a server)</small></label>
+      <input type="file" id="shot" accept="image/*">
+      <div class="preview" id="preview"><img id="previewImg" alt="Preview of the screenshot you selected in this demo"><div class="hint" id="fileName"></div></div>
+      <div class="or">OR</div>
+      <label for="utr">Enter UTR number</label>
+      <input type="text" id="utr" placeholder="e.g. DEMO12345678 — any sample UTR for this demo">
+      <div class="hint">For this prototype, either a screenshot or any UTR text is enough to continue.</div>
+      <div class="err" id="err3"></div>
+      <div class="btnrow">
+        <button class="btn secondary" onclick="goTo(2)">← Back</button>
+        <button class="btn primary" onclick="submitDemo()">Submit Registration (Demo) →</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 4 -->
+    <section class="screen" id="screen4">
+      <div class="screen-banner"><b>DEMO</b><span><strong>Screen 4 of 4 — Confirmation (DEMO).</strong> This is a sample confirmation only. No real registration has been recorded.</span></div>
+      <div class="confirm">
+        <div class="check">✓</div>
+        <h2>Registration Received</h2>
+        <p class="sub" style="max-width:520px;margin:0 auto">Thank you — in the real system, the league team would verify your payment proof and contact you about the April auction. <strong>This demo confirmation is not a real registration.</strong></p>
+        <p style="font-weight:700;margin:18px 0 8px">Your DEMO reference number</p>
+        <div class="ref" id="refNum">DEMO-MAXT10-0000</div>
+        <div class="summary" id="summaryBox"></div>
+        <div class="btnrow" style="justify-content:center">
+          <button class="btn secondary" onclick="resetFlow()">Register Another (Demo)</button>
+          <button class="btn primary" onclick="showView('admin')">View Admin Demo Table →</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ADMIN VIEW -->
+  <div id="viewAdmin" style="display:none">
+    <section class="screen active">
+      <div class="screen-banner"><b>DEMO</b><span><strong>Admin view (DEMO).</strong> All entries below are fake sample entries for showing how the league admin panel will look. No real registrations are stored here.</span></div>
+      <h2>Admin — Registrations (Demo)</h2>
+      <p class="sub">Sample data only. When you complete the demo flow, your test entry is added to this table for this session only — it disappears on refresh.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Reference</th><th>Name</th><th>Role / Team</th><th>State · District</th><th>Phone</th><th>Proof</th><th>Status</th></tr></thead>
+          <tbody id="adminBody"></tbody>
+        </table>
+      </div>
+      <div class="btnrow"><button class="btn secondary" onclick="showView('reg')">← Back to Registration Demo</button></div>
+    </section>
+  </div>
+
+  <footer>
+    <p><b>MAX T10 Registration Prototype — DEMO only.</b> 10 overs a side · Big six = 10 runs · Every 10th ball = double runs · 10th over = MAX over · 30 venues · Live on FanCode · Hyderabad, 30 May – 6 June 2027 · Registrations from January · Auction in April.</p>
+    <p>This page is a design prototype. It does not collect, store, or send any data, and it does not accept payments.</p>
+    <p>Designed by Charan</p>
+  </footer>
+</div>
+
+<script>
+var demoEntries = [
+  {ref:"DEMO-MAXT10-1001", name:"Demo Player A", role:"Player", team:"—", state:"Telangana", district:"Hyderabad", phone:"98XXXXXX01", proof:"Screenshot (sample)", status:"DEMO — Pending review"},
+  {ref:"DEMO-MAXT10-1002", name:"Demo Player B", role:"Player", team:"—", state:"Andhra Pradesh", district:"Vijayawada", phone:"98XXXXXX02", proof:"UTR (sample)", status:"DEMO — Pending review"},
+  {ref:"DEMO-MAXT10-1003", name:"Demo Owner A", role:"Team Owner", team:"Sample Team (Demo)", state:"Kerala", district:"Kochi", phone:"98XXXXXX03", proof:"Screenshot (sample)", status:"DEMO — Pending review"},
+  {ref:"DEMO-MAXT10-1004", name:"Demo Player C", role:"Player", team:"—", state:"Tamil Nadu", district:"Chennai", phone:"98XXXXXX04", proof:"UTR (sample)", status:"DEMO — Pending review"}
+];
+var current = {};
+function toggleTeam(){
+  var isOwner = document.querySelector('input[name="role"]:checked').value === 'Team Owner';
+  document.getElementById('teamWrap').style.display = isOwner ? 'block' : 'none';
+}
+function goTo(n){
+  [1,2,3,4].forEach(function(i){ document.getElementById('screen'+i).classList.toggle('active', i===n); });
+  document.querySelectorAll('.step-dot').forEach(function(d){ d.classList.toggle('on', +d.dataset.step <= n); });
+  window.scrollTo({top: document.getElementById('stepsBar').offsetTop - 70, behavior:'smooth'});
+}
+function showView(v){
+  document.getElementById('viewReg').style.display = v==='reg' ? 'block' : 'none';
+  document.getElementById('viewAdmin').style.display = v==='admin' ? 'block' : 'none';
+  document.getElementById('tabReg').classList.toggle('active', v==='reg');
+  document.getElementById('tabAdmin').classList.toggle('active', v==='admin');
+  if(v==='admin') renderAdmin();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function showErr(id, msg){ var e=document.getElementById(id); e.textContent=msg; e.classList.add('show'); }
+function hideErr(id){ document.getElementById(id).classList.remove('show'); }
+
+document.getElementById('regForm').addEventListener('submit', function(ev){
+  ev.preventDefault(); hideErr('err1');
+  var name=document.getElementById('fName').value.trim();
+  var phone=document.getElementById('fPhone').value.trim();
+  var email=document.getElementById('fEmail').value.trim();
+  var state=document.getElementById('fState').value;
+  var district=document.getElementById('fDistrict').value.trim();
+  var role=document.querySelector('input[name="role"]:checked').value;
+  var team=document.getElementById('fTeam').value.trim();
+  if(!name || !phone || !email || !state || !district){ showErr('err1','Please fill all required fields (name, phone, email, state, district) to continue the demo.'); return; }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ showErr('err1','Please enter a valid email format to continue.'); return; }
+  if(phone.replace(/\D/g,'').length < 10){ showErr('err1','Please enter at least a 10-digit phone number for the demo.'); return; }
+  if(role==='Team Owner' && !team){ showErr('err1','Team owners: please enter a team name (any sample name for this demo).'); return; }
+  current = {name:name, phone:phone, email:email, state:state, district:district, role:role, team: team || '—'};
+  goTo(2);
+});
+
+document.getElementById('shot').addEventListener('change', function(){
+  var f = this.files && this.files[0];
+  var prev=document.getElementById('preview');
+  if(!f){ prev.style.display='none'; return; }
+  document.getElementById('fileName').textContent = 'Selected (demo, not uploaded): ' + f.name;
+  var url = URL.createObjectURL(f);
+  document.getElementById('previewImg').src = url;
+  prev.style.display='block';
+});
+
+function submitDemo(){
+  hideErr('err3');
+  var hasFile = document.getElementById('shot').files.length > 0;
+  var utr = document.getElementById('utr').value.trim();
+  if(!hasFile && !utr){ showErr('err3','Add a sample screenshot or type any sample UTR number to finish the demo.'); return; }
+  var ref = 'DEMO-MAXT10-' + Math.floor(2000 + Math.random()*7000);
+  var proof = hasFile ? 'Screenshot (demo)' : 'UTR: ' + utr + ' (demo)';
+  current.ref = ref; current.proof = proof;
+  demoEntries.unshift({ref:ref, name:current.name+' (Demo)', role:current.role, team:current.team, state:current.state, district:current.district, phone:current.phone, proof:proof, status:'DEMO — Just submitted'});
+  document.getElementById('refNum').textContent = ref + '  •  DEMO ONLY';
+  document.getElementById('summaryBox').innerHTML =
+    '<div><span>Name</span><b>'+escapeHtml(current.name)+'</b></div>'+
+    '<div><span>Role</span><b>'+escapeHtml(current.role)+(current.team!=='—' ? ' · '+escapeHtml(current.team) : '')+'</b></div>'+
+    '<div><span>State · District</span><b>'+escapeHtml(current.state)+' · '+escapeHtml(current.district)+'</b></div>'+
+    '<div><span>Proof</span><b>'+escapeHtml(proof)+'</b></div>'+
+    '<div><span>Fee</span><b>SAMPLE — not paid, not charged</b></div>';
+  goTo(4);
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function renderAdmin(){
+  document.getElementById('adminBody').innerHTML = demoEntries.map(function(e){
+    return '<tr><td data-l="Ref"><span class="tag demo">DEMO</span> '+escapeHtml(e.ref)+'</td>'+
+    '<td data-l="Name">'+escapeHtml(e.name)+'</td>'+
+    '<td data-l="Role"><span class="tag role">'+escapeHtml(e.role)+'</span> '+escapeHtml(e.team)+'</td>'+
+    '<td data-l="Place">'+escapeHtml(e.state)+' · '+escapeHtml(e.district)+'</td>'+
+    '<td data-l="Phone">'+escapeHtml(e.phone)+'</td>'+
+    '<td data-l="Proof">'+escapeHtml(e.proof)+'</td>'+
+    '<td data-l="Status">'+escapeHtml(e.status)+'</td></tr>';
+  }).join('');
+}
+function resetFlow(){
+  document.getElementById('regForm').reset();
+  document.getElementById('teamWrap').style.display='none';
+  document.getElementById('utr').value='';
+  document.getElementById('preview').style.display='none';
+  goTo(1);
+}
+renderAdmin();
+</script>
+</body>
+</html>
