@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:03,359
+Meet the customer's sentiment analysis system.
+
+2
+00:00:03,359 --> 00:00:08,960
+It reads customer reviews and tells you if each one is positive, neutral, or negative.
+
+3
+00:00:08,960 --> 00:00:11,839
+Here's how it works in five steps.
+
+4
+00:00:11,839 --> 00:00:14,000
+First, you type a review.
+
+5
+00:00:14,000 --> 00:00:16,800
+Second, the system cleans the text.
+
+6
+00:00:16,800 --> 00:00:20,960
+It removes links, special characters, and extra spaces.
+
+7
+00:00:20,960 --> 00:00:25,199
+Third, lemmatization reduces every word to its root form,
+
+8
+00:00:25,199 --> 00:00:27,760
+so running becomes run.
+
+9
+00:00:27,760 --> 00:00:31,520
+Fourth, TF-IDF turns the clean text into numbers
+
+10
+00:00:31,520 --> 00:00:33,840
+that a computer can learn from.
+
+11
+00:00:33,840 --> 00:00:37,679
+Fifth, a logistic regression model predicts the sentiment,
+
+12
+00:00:37,679 --> 00:00:41,840
+positive, neutral, or negative, with a confidence score.
+
+13
+00:00:41,840 --> 00:00:45,120
+Every prediction is saved in a MySQL database,
+
+14
+00:00:45,120 --> 00:00:48,799
+and the dashboard shows live charts of all results.
+
+15
+00:00:48,799 --> 00:00:52,240
+The system was tested on reviews it had never seen before,
+
+16
+00:00:52,240 --> 00:00:56,320
+and it was right 87.67% of the time.
+
+17
+00:00:56,399 --> 00:00:58,079
+That is the honest result,
+
+18
+00:00:58,079 --> 00:01:02,240
+and the next step is more real data and a smarter model.
+
