@@ -4,13 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
+<meta name="google-site-verification" content="wBpa8e-PrkwqvCBH1YmHLzM3WLTkDOsQn5Se0go7Dug" />
 <title>Tirumala Pilgrim Guide — Rooms, Temple Timings, Laddu &amp; Darshan Order</title>
 <meta name="description" content="A free, independent pilgrim guide to Tirumala: TTD room prices, temple timings, laddu prices, facility locations, the Varaha-first darshan order, maps and 30 answered questions. Facts checked 29 November 2026." />
 <link rel="icon" href="icon.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=PT+Sans:ital,wght@0,400;0,700;1,400&family=Source+Code+Pro:wght@600&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/style-embedded.css" />
+<link rel="stylesheet" href="assets/hatch-maps.css" />
 <style>
 :root{
   --maroon:#6C0F12; --maroon-2:#7B1E26; --maroon-deep:#2A0508;
@@ -567,16 +568,16 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
 <!-- ============ WELCOME (shown before the guide opens) ============ -->
 <div id="welcome" role="dialog" aria-modal="true" aria-labelledby="wel-title">
   <div class="wel-card">
-    <img src="assets/welcome.webp" alt="Painted illustration of the Seven Hills of Tirumala at night — a lamp-lit pilgrim path climbs to the temple under a full moon, above the sacred Pushkarini tank" width="1920" height="1280" />
+    <img src="assets/seven-hills.webp" alt="Painted illustration of the Seven Hills of Tirumala at night — a lamp-lit pilgrim path climbs to the temple under a full moon, above the sacred Pushkarini tank" width="1920" height="1280" />
     <div class="wel-body">
-      <p class="kicker" data-i18n="welKicker">శ్రీ వేంకటేశ్వర స్వామి · తిరుమల</p>
-      <h1 id="wel-title" data-i18n="welTitle">తిరుమల యాత్రికుల గైడ్</h1>
+      <p class="kicker" data-i18n="welKicker">Sri Venkateswara Swamy · Tirumala</p>
+      <h1 id="wel-title" data-i18n="welTitle">Tirumala Pilgrim Guide</h1>
       <ul class="wel-points">
-        <li><span class="n">1</span><span data-i18n="welP1">ఈ గైడ్ పూర్తిగా ఉచితం — ఎంట్రీకి డబ్బు లేదు, ఇమెయిల్ అవసరం లేదు.</span></li>
-        <li><span class="n">2</span><span data-i18n="welP2">ఇక్కడి సమాచారం అధికారిక వెబ్‌సైట్ల నుండి తీసుకున్నది — ప్రతి విషయానికి దాని మూలం పక్కనే ఉంటుంది.</span></li>
+        <li><span class="n">1</span><span data-i18n="welP1">This guide is completely free — no charge to enter, and no email is needed.</span></li>
+        <li><span class="n">2</span><span data-i18n="welP2">The information here is taken from official websites — every fact carries its source right beside it.</span></li>
       </ul>
-      <button type="button" class="btn-pill btn-gold wel-enter" id="wel-enter" data-i18n="welEnter">గైడ్‌లోకి ప్రవేశించండి</button>
-      <p class="wel-note" data-i18n="welNote">స్వతంత్ర గైడ్ — TTD తో అనుబంధం లేదు. ఇక్కడ బుకింగ్‌లు జరగవు.</p>
+      <button type="button" class="btn-pill btn-gold wel-enter" id="wel-enter" data-i18n="welEnter">Enter the guide</button>
+      <p class="wel-note" data-i18n="welNote">Independent guide — not affiliated with TTD. No bookings happen here.</p>
     </div>
   </div>
 </div>
@@ -584,47 +585,47 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
 <!-- ============ UPDATES POPUP (optional — never blocks entry) ============ -->
 <div id="upd-pop" role="complementary" aria-label="Updates">
   <button type="button" class="x" id="upd-close" aria-label="Dismiss">×</button>
-  <h3 data-i18n="updT">కొత్త సమాచారం వచ్చినప్పుడు తెలియాలా?</h3>
-  <p data-i18n="updD">మీ ఇమెయిల్ ఇక్కడే వ్రాసి Send నొక్కండి — అంతే. ఇమెయిల్ యాప్ తెరుచుకోదు, ఎక్కడికీ వెళ్లాల్సిన పని లేదు. మీ ఇమెయిల్ అప్‌డేట్‌ల కోసం మాత్రమే వాడతాము, ఎవరితోనూ పంచుకోము. ఇది పూర్తిగా ఐచ్ఛికం — గైడ్ ఎప్పుడూ ఉచితంగానే తెరుచుకుంటుంది.</p>
+  <h3 data-i18n="updT">Want to know when new info comes?</h3>
+  <p data-i18n="updD">Type your email here and press Send — that's all. No email app opens and you go nowhere. Your email is used only for updates and is never shared. Fully optional — the guide always opens free.</p>
   <form id="upd-form" class="pop-form" name="updates" method="POST" data-netlify="true">
     <input type="hidden" name="form-name" value="updates" />
-    <label for="upd-email" data-i18n="updEmailL">మీ ఇమెయిల్ చిరునామా</label>
+    <label for="upd-email" data-i18n="updEmailL">Your email address</label>
     <input type="email" id="upd-email" name="email" required autocomplete="email" placeholder="you@example.com" />
     <div class="row">
-      <button type="submit" class="btn-pill btn-gold" style="padding:9px 18px; font-size:.88rem" data-i18n="updBtn">పంపండి</button>
-      <button type="button" class="btn-pill btn-ghostlight" style="padding:9px 18px; font-size:.88rem" id="upd-later" data-i18n="updLater">వద్దు, ధన్యవాదాలు</button>
+      <button type="submit" class="btn-pill btn-gold" style="padding:9px 18px; font-size:.88rem" data-i18n="updBtn">Send</button>
+      <button type="button" class="btn-pill btn-ghostlight" style="padding:9px 18px; font-size:.88rem" id="upd-later" data-i18n="updLater">No, thanks</button>
     </div>
-    <div class="form-done" id="upd-done"><b data-i18n="updDoneT">అయిపోయింది — మీరు జాబితాలో ఉన్నారు.</b> <span data-i18n="updDoneD">కొత్త సమాచారం ధృవీకరించినప్పుడు మీకు ఇమెయిల్ చేస్తాము.</span></div>
-    <div class="form-err" id="upd-err"><p data-i18n="formErr">పంపలేకపోయాము — దయచేసి delta1here@gmail.com కు నేరుగా ఇమెయిల్ చేయండి.</p><button type="button" class="btn ghost" data-copy-mail data-i18n="copyMail">ఇమెయిల్ చిరునామా కాపీ చేయండి</button></div>
+    <div class="form-done" id="upd-done"><b data-i18n="updDoneT">Done — you're on the list.</b> <span data-i18n="updDoneD">We will email you when new information is verified.</span></div>
+    <div class="form-err" id="upd-err"><p data-i18n="formErr">Couldn't send — please email delta1here@gmail.com directly.</p><button type="button" class="btn ghost" data-copy-mail data-i18n="copyMail">Copy email address</button></div>
   </form>
-  <p class="pop-mail"><span data-i18n="orMail">లేదా మీరే ఇమెయిల్ చేయండి:</span> <span class="mono">delta1here@gmail.com</span></p>
+  <p class="pop-mail"><span data-i18n="orMail">Or email us yourself:</span> <span class="mono">delta1here@gmail.com</span></p>
 </div>
 
 <!-- ============ SUGGESTION POPUP (40 seconds after entering — once per visit) ============ -->
 <div id="sug-pop" role="complementary" aria-label="Suggestions">
   <button type="button" class="x" id="sug-close" aria-label="Dismiss">×</button>
-  <h3 data-i18n="sugPopT">ఒక సూచన ఉందా?</h3>
-  <p data-i18n="sugCloseLine">ఇప్పుడు మూసివేసినా పరవాలేదు — Sources స్క్రీన్‌లో మీ సూచన ఎప్పుడైనా ఇవ్వవచ్చు.</p>
+  <h3 data-i18n="sugPopT">Have a suggestion?</h3>
+  <p data-i18n="sugCloseLine">You can close this now — you can still share your suggestion anytime from the Sources screen.</p>
   <form id="sug-pop-form" class="pop-form" name="suggestion-popup" method="POST" data-netlify="true">
     <input type="hidden" name="form-name" value="suggestion-popup" />
-    <label for="sug-pop-text" data-i18n="sugL">మీ సూచన — ఏమి మార్చాలి, ఏమి చేర్చాలి?</label>
-    <textarea id="sug-pop-text" name="suggestion" data-i18n-ph="sugPh" placeholder="ఇక్కడ వ్రాయండి…" required></textarea>
+    <label for="sug-pop-text" data-i18n="sugL">Your suggestion — what should change, what should be added?</label>
+    <textarea id="sug-pop-text" name="suggestion" data-i18n-ph="sugPh" placeholder="Write here…" required></textarea>
     <div class="row">
-      <button type="submit" class="btn-pill btn-gold" style="padding:9px 18px; font-size:.88rem" data-i18n="sugSend">సూచన పంపండి</button>
-      <button type="button" class="btn-pill btn-mail" style="padding:9px 18px; font-size:.88rem" data-mail-btn data-i18n="mailBtn">మెయిల్</button>
-      <button type="button" class="btn-pill btn-ghostlight" style="padding:9px 18px; font-size:.88rem" id="sug-later" data-i18n="sugNotNow">ఇప్పుడు కాదు</button>
+      <button type="submit" class="btn-pill btn-gold" style="padding:9px 18px; font-size:.88rem" data-i18n="sugSend">Send suggestion</button>
+      <button type="button" class="btn-pill btn-mail" style="padding:9px 18px; font-size:.88rem" data-mail-btn data-i18n="mailBtn">Mail</button>
+      <button type="button" class="btn-pill btn-ghostlight" style="padding:9px 18px; font-size:.88rem" id="sug-later" data-i18n="sugNotNow">Not now</button>
     </div>
-    <div class="form-done" id="sug-pop-done"><b data-i18n="sugDoneT">ధన్యవాదాలు — మీ సూచన చేరింది.</b></div>
-    <div class="form-err" id="sug-pop-err"><p><span data-i18n="formErrA">పంపలేకపోయాము — దయచేసి</span> <a class="mail-link" href="#" data-mail-sug>delta1here@gmail.com</a> <span data-i18n="formErrB">కు నేరుగా ఇమెయిల్ చేయండి.</span></p><button type="button" class="btn ghost" data-copy-mail data-i18n="copyMail">ఇమెయిల్ చిరునామా కాపీ చేయండి</button></div>
+    <div class="form-done" id="sug-pop-done"><b data-i18n="sugDoneT">Thank you — your suggestion has reached us.</b></div>
+    <div class="form-err" id="sug-pop-err"><p><span data-i18n="formErrA">Couldn't send — please email</span> <a class="mail-link" href="#" data-mail-sug>delta1here@gmail.com</a> <span data-i18n="formErrB">directly.</span></p><button type="button" class="btn ghost" data-copy-mail data-i18n="copyMail">Copy email address</button></div>
   </form>
-  <p class="promise" data-i18n="sugPromise">మీ సూచన పక్కా తీసుకుంటాం — ప్రతి నెల 1వ రోజు అమలు చేస్తాం. మీరు కావాలంటే అప్పుడు చూడవచ్చు. ప్రతి సూచన అమలు చేయలేం కానీ, గరిష్ఠంగా చేయడానికి ప్రయత్నిస్తాం.</p>
-  <p class="pop-mail"><span data-i18n="orMail">లేదా మీరే ఇమెయిల్ చేయండి:</span> <a class="mail-link" href="#" data-mail-sug>delta1here@gmail.com</a></p>
+  <p class="promise" data-i18n="sugPromise">We will definitely take your suggestion — we implement suggestions on the 1st of every month. You can check back then. We can't implement every suggestion, but we try our best to do the maximum.</p>
+  <p class="pop-mail"><span data-i18n="orMail">Or email us yourself:</span> <a class="mail-link" href="#" data-mail-sug>delta1here@gmail.com</a></p>
 </div>
 
 <header class="topbar">
   <div class="brand">
     <span class="mark" aria-hidden="true"></span>
-    <span class="name" data-i18n="brand">తిరుమల యాత్రికుల గైడ్</span>
+    <span class="name" data-i18n="brand">Tirumala Pilgrim Guide</span>
   </div>
   <div class="lang-toggle" role="tablist" aria-label="Language / భాష">
     <button type="button" role="tab" data-setlang="te" aria-selected="false">తెలుగు</button>
@@ -638,7 +639,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
 <section class="screen active" id="screen-home" aria-label="Home">
   <div class="hero">
     <video autoplay muted loop playsinline preload="auto" aria-label="Night video of the illuminated Tirumala temple gopuram in the rain">
-      <source src="assets/hero-night.mp4" type="video/mp4" />
+      <source src="assets/tirumala-night-rain.mp4" type="video/mp4" />
     </video>
     <div class="hero-moon" aria-hidden="true"></div>
     <div class="hero-lamps" aria-hidden="true">
@@ -653,214 +654,235 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       <span class="lamp"><i class="flame"></i><i class="bowl"></i></span>
     </div>
     <div class="hero-body">
-      <p class="kicker" data-i18n="heroKicker">శ్రీ వేంకటేశ్వర స్వామి · తిరుమల</p>
-      <h1 data-i18n="heroTitle">తిరుమల యాత్రికుల గైడ్</h1>
-      <p class="sub" data-i18n="heroSub">ప్రయాణానికి ముందే మీ దర్శనం ప్లాన్ చేసుకోండి — గదులు, ఆలయ సమయాలు, లడ్డూ ధరలు, సరైన దర్శన క్రమం, సులభమైన మాటల్లో.</p>
+      <p class="kicker" data-i18n="heroKicker">Sri Venkateswara Swamy · Tirumala</p>
+      <h1 data-i18n="heroTitle">Tirumala Pilgrim Guide</h1>
+      <p class="sub" data-i18n="heroSub">Plan your darshan before you travel — rooms, temple timings, laddu prices and the right order of darshan, in simple words.</p>
       <div class="hero-actions">
-        <button type="button" class="btn-pill btn-gold" data-goto="rooms" data-i18n="btnRoom">గది వెతకండి</button>
-        <button type="button" class="btn-pill btn-maroon" data-goto="varaha" data-i18n="btnVaraha">వరాహ స్వామి ముందు ఎందుకు?</button>
-        <a class="btn-pill btn-ghostlight" href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener" data-i18n="btnPortal">అధికారిక TTD పోర్టల్ ↗</a>
+        <button type="button" class="btn-pill btn-gold" data-goto="rooms" data-i18n="btnRoom">Find a room</button>
+        <button type="button" class="btn-pill btn-maroon" data-goto="varaha" data-i18n="btnVaraha">Why Varaha first</button>
+        <a class="btn-pill btn-ghostlight" href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener" data-i18n="btnPortal">Official TTD portal ↗</a>
       </div>
-      <span class="checked" data-i18n="checked">సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span>
+      <span class="checked" data-i18n="checked">Facts checked · 29 November 2026</span>
     </div>
     <div class="scroll-cue" id="scroll-cue" aria-hidden="true"></div>
   </div>
 
-  <p class="disclaimer" data-i18n="disclaimer">స్వతంత్ర గైడ్ — TTD తో అనుబంధం లేదు.</p>
-  <p class="lead" style="margin-top:12px" data-i18n="homeIntro">ఇది స్వతంత్ర యాత్రికుల గైడ్ — ఇది TTD వెబ్‌సైట్ కాదు, ఇక్కడ బుకింగ్‌లు లేదా చెల్లింపులు జరగవు. ప్రతి విషయం దాని మూలంతో ఉంటుంది: అధికారిక TTD లేదా యాత్రికుల గైడ్‌లు. మూలాలు విభేదిస్తే, మేము ఊహించకుండా అదే చెబుతాము.</p>
+  <p class="disclaimer" data-i18n="disclaimer">Independent guide — not affiliated with TTD.</p>
+  <p class="lead" style="margin-top:12px" data-i18n="homeIntro">This is an independent guide — it is not a TTD website and it takes no bookings or payments. Every fact carries its source: Official TTD or Pilgrim guides. Where sources disagree, we say so instead of guessing.</p>
 
   <!-- two worlds: the hill and the town, side by side -->
   <div class="worlds">
-    <img src="assets/two-worlds.webp" alt="Painted illustration of the Seven Hills of Tirumala at night — a lamp-lit pilgrim path climbs to the temple above the sacred Pushkarini tank" loading="lazy" />
+    <img src="assets/seven-hills.webp" alt="Painted illustration of the Seven Hills of Tirumala at night — a lamp-lit pilgrim path climbs to the temple above the sacred Pushkarini tank" loading="lazy" />
     <div class="worlds-grid">
       <div class="world">
-        <h3 data-i18n="wHillT">కొండపై — తిరుమల</h3>
-        <p data-i18n="wHillD">ప్రధాన ఆలయం దాదాపు రోజంతా తెరిచి ఉంటుంది (సుమారు 2:30 AM–1:30 AM). వరాహ స్వామి: 5:30 AM–12:00 PM, 5:00–9:00 PM.</p>
+        <h3 data-i18n="wHillT">On the hill — Tirumala</h3>
+        <p data-i18n="wHillD">The main temple is open almost all day (about 2:30 AM–1:30 AM). Varaha Swamy: 5:30 AM–12:00 PM, 5:00–9:00 PM.</p>
         <span class="st" data-open="2.5,25.5"><i></i><span class="st-txt">…</span></span>
       </div>
       <div class="world">
-        <h3 data-i18n="wTownT">క్రింద — తిరుపతి పట్టణం</h3>
-        <p data-i18n="wTownD">గోవిందరాజ స్వామి: 5:00 AM–9:00 PM. పద్మావతి అమ్మవారు, తిరుచానూరు: ఉదయం ~5:00 నుండి రాత్రి ~9:30 వరకు.</p>
+        <h3 data-i18n="wTownT">Down below — Tirupati town</h3>
+        <p data-i18n="wTownD">Govindaraja Swamy: 5:00 AM–9:00 PM. Padmavathi Ammavaru, Tiruchanur: about 5:00 AM to about 9:30 PM.</p>
         <span class="st" data-open="5,21"><i></i><span class="st-txt">…</span></span>
       </div>
     </div>
   </div>
 
   <!-- December 2026: its own section for this month's festival & token dates only -->
-  <h3 class="sec-title" data-i18n="decT">డిసెంబర్ 2026 — వైకుంఠ ఏకాదశి &amp; టోకెన్ తేదీలు</h3>
-  <p class="lead" data-i18n="decLead">ఈ నెలకు మాత్రమే సంబంధించిన తేదీలు — వైకుంఠ ఏకాదశి, ప్రతి టిక్కెట్, టోకెన్ ఎప్పుడు విడుదలవుతాయి, డిసెంబర్ 20–21 ప్రత్యేక నియమాలు. ప్రతి విషయం TTD ప్రకటనలతో తనిఖీ చేయబడింది; TTD ఇంకా ప్రకటించనివి "ధృవీకరించలేదు" అని గుర్తించాం.</p>
-  <div class="note-dark" data-i18n="decNote"><b>గమనిక:</b> ఈ తేదీలను TTD 27 నవంబర్ 2026 న ప్రకటించింది. కొన్నిసార్లు TTD తరువాత తేదీ మార్చవచ్చు — మీరు వెళ్లే ముందు అధికారిక TTD వెబ్‌సైట్‌లో మళ్లీ చూసుకోండి. మేము ప్రతి రోజూ TTD ప్రకటనలు తనిఖీ చేస్తాము, కొత్త అప్‌డేట్ వస్తే ఈ పేజీని వీలైనంత త్వరగా అప్‌డేట్ చేయడానికి గరిష్ఠంగా ప్రయత్నిస్తాము. మేము ఈ తేదీలను ఈ అధికారిక TTD సైట్లలో చూశాము: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> (TTD అధికారిక బుకింగ్ పోర్టల్) మరియు <a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a> (TTD న్యూస్ — TTD తన ప్రకటనలు ప్రచురించే సైట్). బుకింగ్ కోసం అధికారిక పోర్టల్‌లో మాత్రమే చేయండి.</div>
+  <h3 class="sec-title" data-i18n="decT">December 2026 — Vaikuntha Ekadasi &amp; token dates</h3>
+  <p class="lead" data-i18n="decLead">Dates for this month only — Vaikuntha Ekadasi, when each ticket and token is released, and the special rules for 20–21 December. Every item is checked against TTD's announcements; anything TTD has not announced yet is marked Not verified.</p>
+  <div class="note-dark" data-i18n="decNote"><b>Please note:</b> TTD announced these dates on 27 November 2026. Sometimes TTD changes a date afterwards — so please check the official TTD website again before you travel. We check TTD's announcements every day, and when a new update comes we try our best to update this page as soon as we can. We checked these dates on these official TTD sites: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> (TTD's official booking portal) and <a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a> (TTD News, where TTD publishes its announcements). Book only on the official portal.</div>
   <div class="grid c2">
     <div class="card">
-      <h3 data-i18n="decVET">వైకుంఠ ఏకాదశి — ఆదివారం, 20 డిసెంబర్ 2026</h3>
-      <p data-i18n="decVED">ఏకాదశి తిథి: 19 డిసెంబర్ రాత్రి 10:09 – 20 డిసెంబర్ రాత్రి 8:14. వైకుంఠ ద్వార దర్శనం 10 రోజులు, 20–29 డిసెంబర్ 2026 — సుమారు 8.34 లక్షల భక్తుల కోసం. వైకుంఠ ద్వారం ఈ సమయంలో మాత్రమే తెరుచుకుంటుంది.</p>
-      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">TTD 27 నవంబర్ 2026 న ప్రకటించింది · తనిఖీ: 2 డిసెంబర్ 2026</span></p>
+      <h3 data-i18n="decTodayT">Today's darshan status — 6 December 2026</h3>
+      <p data-i18n="decTodayD"><b>Sarva Darshan</b> (free darshan, without an SSD token) waiting time is now <b>18 hours</b>. Rush is <b>Heavy</b>. The queue line is outside at <b>Silathoranam</b> — <b>30 compartments</b> are occupied in the Vaikuntham Queue Complex.</p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decTodaySrc">TTD News (breaking news) &amp; TTD's official Instagram @ttdevasthanams · Checked 6 Dec 2026 (evening)</span></p>
     </div>
     <div class="card">
-      <h3 data-i18n="decRulesT">20–21 డిసెంబర్ — ఏకాదశి &amp; ద్వాదశి నియమాలు</h3>
-      <p data-i18n="decRulesD">ఈ రెండు రోజుల్లో దర్శనం కేవలం ఆన్‌లైన్ e-DIP (లక్కీ డిప్) ద్వారా కేటాయించిన SSD టోకెన్లతో మాత్రమే. సర్వ దర్శనం (సాధారణ ప్రవేశం) లేదు, ₹300 ప్రత్యేక ప్రవేశ దర్శనం లేదు. ప్రోటోకాల్ ప్రముఖులు తప్ప VIP బ్రేక్ దర్శనం రద్దు.</p>
-      <p data-i18n="decRulesD2">e-DIP లో నమోదు చేసుకుంటే టోకెన్ ఖాయం కాదు — డిప్‌లో ఎంపికైన వారికి మాత్రమే టోకెన్ వస్తుంది.</p>
-      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">TTD 27 నవంబర్ 2026 న ప్రకటించింది · తనిఖీ: 2 డిసెంబర్ 2026</span></p>
+      <h3 data-i18n="decYestT">Yesterday's figures — 5 December 2026</h3>
+      <ul class="tight">
+        <li data-i18n="decY1">Pilgrims who had darshan: <b>82,399</b></li>
+        <li data-i18n="decY2">Tonsures offered: <b>32,166</b></li>
+        <li data-i18n="decY3">Hundi kanukalu (offerings): <b>₹3.86 crore</b></li>
+        <li data-i18n="decY4">Laddu sale: <b>4.47 lakh</b></li>
+        <li data-i18n="decY5">Annaprasadam served to: <b>2.34 lakh</b></li>
+      </ul>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decTodaySrc">TTD News (breaking news) &amp; TTD's official Instagram @ttdevasthanams · Checked 6 Dec 2026 (evening)</span></p>
     </div>
   </div>
-  <h3 class="sec-title" data-i18n="decSchedT">టిక్కెట్లు &amp; టోకెన్ల విడుదల షెడ్యూల్</h3>
+  <div class="grid c2">
+    <div class="card">
+      <h3 data-i18n="decVET">Vaikuntha Ekadasi — Sunday, 20 December 2026</h3>
+      <p data-i18n="decVED">Ekadasi tithi: 19 Dec 10:09 PM – 20 Dec 8:14 PM. Vaikuntha Dwara Darshan runs for 10 days, 20–29 Dec 2026, for about 8.34 lakh devotees. The Vaikunta Dwaram opens only in this period.</p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 6 Dec 2026</span></p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="decRulesT">20–21 Dec — Ekadasi &amp; Dwadasi rules</h3>
+      <p data-i18n="decRulesD">On these two days, darshan is ONLY through SSD tokens allotted by the online e-DIP (lucky dip). There is NO Sarva Darshanam (general entry) and NO ₹300 Special Entry Darshan. VIP Break Darshan is cancelled, except for protocol dignitaries.</p>
+      <p data-i18n="decRulesD2">Registering for the e-DIP does NOT guarantee a token — only the names picked in the dip get one.</p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 6 Dec 2026</span></p>
+    </div>
+  </div>
+  <h3 class="sec-title" data-i18n="decSchedT">Ticket &amp; token release schedule</h3>
   <div class="table-scroll">
     <table class="simple">
-      <tr><th data-i18n="decThDate">తేదీ &amp; సమయం</th><th data-i18n="decThWhat">ఏమి విడుదలవుతుంది</th></tr>
-      <tr><td data-i18n="decR1D">28 నవంబర్ · ఉదయం 10:00</td><td data-i18n="decR1W">శ్రీవాణి (VIP బ్రేక్) దర్శన టిక్కెట్లు — ఇవి అయిపోయాయని గైడ్ సైట్లు చెబుతున్నాయి</td></tr>
-      <tr><td data-i18n="decR2D">30 నవంబర్ · ఉదయం 10:00</td><td data-i18n="decR2W">₹300 ప్రత్యేక ప్రవేశ దర్శన టిక్కెట్లు — ఇవి అయిపోయాయని గైడ్ సైట్లు చెబుతున్నాయి</td></tr>
-      <tr><td data-i18n="decR3D">1 డిసెంబర్ ఉదయం 10:00 – 5 డిసెంబర్ సాయంత్రం 5:00</td><td data-i18n="decR3W">SSD టోకెన్ల కోసం e-DIP నమోదు — 20 &amp; 21 డిసెంబర్ కోసం మాత్రమే</td></tr>
-      <tr><td data-i18n="decR4D">7 డిసెంబర్ · మధ్యాహ్నం 3:00</td><td data-i18n="decR4W">e-DIP ద్వారా SSD టోకెన్ కేటాయింపు</td></tr>
-      <tr><td data-i18n="decR5D">8 డిసెంబర్ · ఉదయం 10:00</td><td data-i18n="decR5W">దాతల దర్శన కోటా టిక్కెట్లు</td></tr>
+      <tr><th data-i18n="decThDate">Date &amp; time</th><th data-i18n="decThWhat">What is released</th></tr>
+      <tr><td data-i18n="decR1D">28 Nov · 10:00 AM</td><td data-i18n="decR1W">Srivani (VIP Break) Darshan tickets — guide sites report these are sold out</td></tr>
+      <tr><td data-i18n="decR2D">30 Nov · 10:00 AM</td><td data-i18n="decR2W">₹300 Special Entry Darshan tickets — sold out (guide sites report these are sold out)</td></tr>
+      <tr><td data-i18n="decR3D">1 Dec 10:00 AM – 5 Dec 5:00 PM</td><td data-i18n="decR3W">e-DIP registration for SSD tokens — for 20 &amp; 21 Dec only</td></tr>
+      <tr><td data-i18n="decR4D">7 Dec · 3:00 PM</td><td data-i18n="decR4W">SSD token allotment through the e-DIP</td></tr>
+      <tr><td data-i18n="decR5D">8 Dec · 10:00 AM</td><td data-i18n="decR5W">Donor Darshan quota tickets</td></tr>
     </table>
   </div>
-  <p class="small" style="margin-top:8px"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">TTD 27 నవంబర్ 2026 న ప్రకటించింది · తనిఖీ: 2 డిసెంబర్ 2026</span></p>
+  <p class="small" style="margin-top:8px"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 6 Dec 2026</span></p>
   <div class="grid c2">
     <div class="card">
-      <h3 data-i18n="dec2229T">22–29 డిసెంబర్ — మిగిలిన ద్వార దర్శన రోజులు</h3>
-      <p data-i18n="dec2229D">సర్వ దర్శనం (సాధారణ ప్రవేశం) తెరిచి ఉంటుంది. 22–29 డిసెంబర్ కోసం ₹300 ప్రత్యేక ప్రవేశ దర్శన టిక్కెట్లు అయిపోయాయి (30 నవంబర్ ఉదయం 10:00 విడుదల).</p>
-      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">TTD 27 నవంబర్ 2026 న ప్రకటించింది · తనిఖీ: 2 డిసెంబర్ 2026</span></p>
+      <h3 data-i18n="dec2229T">22–29 Dec — the other Dwara Darshan days</h3>
+      <p data-i18n="dec2229D">Sarva Darshanam (general entry) is open. ₹300 Special Entry Darshan tickets for 22–29 Dec are sold out (released 30 Nov 10 AM).</p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 6 Dec 2026</span></p>
     </div>
     <div class="card">
-      <h3 data-i18n="decOtherT">డిసెంబర్‌లోని ఇతర తేదీలు</h3>
+      <h3 data-i18n="decOtherT">Other December dates</h3>
       <ul class="tight">
-        <li><span data-i18n="decO1">శ్రీ పద్మావతి అమ్మవారి కార్తీక బ్రహ్మోత్సవాలు, తిరుచానూరు: 6–14 డిసెంబర్ 2026 — TTD ధృవీకరించింది (బుక్‌లెట్ 21 నవంబర్ 2026 న విడుదలైంది; TTD న్యూస్ పత్రికా ప్రకటనలు 21–28 నవంబర్ 2026). ఉత్సవానికి ముందు: కోయిల్ ఆళ్వార్ తిరుమంజనం 1 డిసెంబర్; లక్ష కుంకుమార్చన, అంకురార్పణం 5 డిసెంబర్. ముగింపు రోజు పంచమీ తీర్థం 14 డిసెంబర్.</span> <span class="tag tag-official">Official TTD</span></li>
-        <li><span data-i18n="decO5">అధ్యయనోత్సవాలు 9 డిసెంబర్ 2026 న మొదలవుతాయి (TTD న్యూస్, 30 నవంబర్ 2026).</span> <span class="tag tag-official">Official TTD</span></li>
-        <li><span data-i18n="decO2">ధనుర్మాసం 16 డిసెంబర్ 2026 న మొదలవుతుంది (TTD న్యూస్, 30 నవంబర్ 2026).</span> <span class="tag tag-official">Official TTD</span></li>
-        <li><span data-i18n="decO6">చిన్న సత్తుమోర — 19 డిసెంబర్ 2026 (TTD న్యూస్, 30 నవంబర్ 2026).</span> <span class="tag tag-official">Official TTD</span></li>
-        <li><span data-i18n="decO7">శ్రీవారి స్వర్ణ రథం ఊరేగింపు — 20 డిసెంబర్ 2026, వైకుంఠ ఏకాదశి రోజున (TTD న్యూస్, 30 నవంబర్ 2026).</span> <span class="tag tag-official">Official TTD</span></li>
-        <li><span data-i18n="decO3">గీతా జయంతి — 20 డిసెంబర్ · దత్త జయంతి — 23 డిసెంబర్ (యాత్రికుల గైడ్‌లు చెబుతున్నాయి).</span> <span class="tag tag-unverified">Not verified</span></li>
-        <li><span data-i18n="decO8">శ్రీ స్వామి తీర్థ ముక్కోటి, చక్ర స్నానం — 21 డిసెంబర్ 2026 (TTD న్యూస్, 30 నవంబర్ 2026).</span> <span class="tag tag-official">Official TTD</span></li>
-        <li><span data-i18n="decO4">24 డిసెంబర్ పౌర్ణమి గరుడ సేవ ఈ నెల జరగదు — అధ్యయనోత్సవం వల్ల రద్దు (యాత్రికుల గైడ్‌లు చెబుతున్నాయి).</span> <span class="tag tag-unverified">Not verified</span></li>
-        <li><span data-i18n="decO9">ప్రణయ కలహ మహోత్సవం — 25 డిసెంబర్ 2026 (TTD న్యూస్, 30 నవంబర్ 2026).</span> <span class="tag tag-official">Official TTD</span></li>
-        <li><span data-i18n="decO10">పెద్ద సత్తుమోర — 29 డిసెంబర్ 2026 (TTD న్యూస్, 30 నవంబర్ 2026).</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO1">Sri Padmavathi Ammavari Karthika Brahmotsavam, Tiruchanur: 6–14 Dec 2026 — confirmed by TTD (booklet released 21 Nov 2026; TTD News press releases 21–28 Nov 2026). Pre-festival: Koil Alwar Tirumanjanam 1 Dec; Laksha Kumkumarchana and Ankurarpanam 5 Dec. Panchami Theertham, the closing day, is 14 Dec.</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO5">Adhyayanotsavams begin 9 December 2026 (TTD News, 30 Nov 2026).</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO2">Dhanurmasam begins 16 December 2026 (TTD News, 30 Nov 2026).</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO6">Chinna Sattumora — 19 December 2026 (TTD News, 30 Nov 2026).</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO7">Srivari Golden Chariot (Swarna Ratham) procession — 20 December 2026, on Vaikuntha Ekadasi day (TTD News, 30 Nov 2026).</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO3">Gita Jayanti — 20 Dec · Datta Jayanti — 23 Dec (reported by pilgrim guides).</span> <span class="tag tag-unverified">Not verified</span></li>
+        <li><span data-i18n="decO8">Sri Swami Teertha Mukkoti and Chakra Snanam — 21 December 2026 (TTD News, 30 Nov 2026).</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO4">Pournami Garuda Seva on 24 Dec will NOT be held this month — cancelled because of Adhyayanotsavam (reported by pilgrim guides).</span> <span class="tag tag-unverified">Not verified</span></li>
+        <li><span data-i18n="decO9">Pranaya Kalaha Mahotsavam — 25 December 2026 (TTD News, 30 Nov 2026).</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO10">Pedda Sattumora — 29 December 2026 (TTD News, 30 Nov 2026).</span> <span class="tag tag-official">Official TTD</span></li>
+        <li><span data-i18n="decO11">Special Abhishekam to Sri Lakshmi Narasimha Swamy, First Ghat Road, Tirumala — 6 December 2026, 10 AM (Swathi Tirunakshatram). Official TTD — TTD News, 2 Dec 2026.</span></li>
+        <li><span data-i18n="decO12">Sri Srinivasa Divya Anugraha Homam suspended 20–29 December 2026 — no tickets during Vaikuntha Dwara Darshan; the Homam will be performed privately (Ekantam). Official TTD — TTD News, 3 Dec 2026.</span></li>
+        <li><span data-i18n="decO13">Koil Alwar Tirumanjanam at Srivari Temple, Tirumala — Tuesday 15 Dec 2026, 6–10 AM (temple cleansing before Vaikuntha Dwara Darshan). VIP Break Darshan cancelled on 15 Dec except protocol dignitaries; recommendation letters for VIP Break Darshan NOT accepted on 14 Dec; Ashtadala Pada Padmaradhana Seva also cancelled on 15 Dec. Source: TTD News, 7 Dec 2026.</span></li>
       </ul>
-      <p class="meta" data-i18n="decOtherN">TTD పూర్తి డిసెంబర్ కార్యక్రమం 30 నవంబర్ 2026 న వచ్చింది — కానీ అందులో గీతా జయంతి, దత్త జయంతి, 24 డిసెంబర్ పౌర్ణమి గరుడ సేవ గురించి ప్రస్తావన లేదు, అందుకే వాటిపై ఇంకా "ధృవీకరించలేదు" గుర్తు ఉంది.</p>
+      <p class="meta" data-i18n="decOtherN">TTD's full December programme arrived on 30 Nov 2026 — but it does not mention Gita Jayanti, Datta Jayanti or the 24 Dec Pournami Garuda Seva, so those still carry the Not verified tag.</p>
     </div>
   </div>
-  <div class="flag" data-i18n="decBookD">బుకింగ్, నమోదు కేవలం అధికారిక పోర్టల్‌లోనే — <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> — ఏజెంట్ల ద్వారా ఎప్పుడూ చేయవద్దు. <span class="tag tag-official">Official TTD</span></div>
+  <div class="flag" data-i18n="decBookD">Book and register ONLY on the official portal — <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> — never through agents. <span class="tag tag-official">Official TTD</span></div>
   <div class="card" style="margin-top:14px">
-    <h3><span data-i18n="decStillT">ఇంకా ధృవీకరించాల్సినవి</span> <span class="tag tag-unverified">Not verified</span></h3>
+    <h3><span data-i18n="decStillT">Still to confirm</span> <span class="tag tag-unverified">Not verified</span></h3>
     <ul class="tight">
-      <li data-i18n="decS1">20–29 డిసెంబర్‌లో ఆఫ్‌లైన్ SSD టోకెన్ కౌంటర్లు మూసివేస్తారా — 2026 గురించి TTD ఇంకా చెప్పలేదు; గత సంవత్సరాల్లో అవి మూసివే ఉండేవి.</li>
-      <li data-i18n="decS2">స్వర్ణ రథం (20 డిసెంబర్), చక్ర స్నానం (21 డిసెంబర్) తేదీలు ఇప్పుడు ధృవీకరించబడ్డాయి — ఖచ్చితమైన సమయాలు మాత్రమే TTD నుండి రావాలి.</li>
+      <li data-i18n="decS1">Whether offline SSD token counters stay closed during 20–29 Dec — TTD has not said for 2026; in earlier years they stayed closed.</li>
+      <li data-i18n="decS2">Swarna Ratham (Golden Chariot, 20 Dec) and Chakra Snanam (21 Dec) dates are now confirmed — only the exact timings are still awaited from TTD.</li>
     </ul>
   </div>
-  <p style="margin-top:12px"><span class="fresh" data-i18n="decChecked">తనిఖీ చేసిన తేదీ: 2 డిసెంబర్ 2026</span></p>
+  <p style="margin-top:12px"><span class="fresh" data-i18n="decChecked">Checked 8 Dec 2026</span></p>
 
   <!-- Monthly releases: its own folder for what TTD releases every month, and when -->
-  <h3 class="sec-title" data-i18n="monT">ప్రతి నెల — TTD కొత్త కోటా విడుదల చేస్తుంది</h3>
-  <p class="lead" data-i18n="monLead">TTD ప్రతి నెల దర్శన టిక్కెట్లు, ఆర్జిత సేవలు, గదులను సుమారు మూడు నెలల ముందే విడుదల చేస్తుంది. ఒక నెల కోటా కొన్ని రోజుల పాటు తెరుచుకుంటుంది — ప్రతి విభాగానికి దాని సొంత రోజు, సమయం ఉంటాయి: ముందు ఆర్జిత సేవలు, తరువాత వర్చువల్ సేవలు, అంగప్రదక్షిణం, శ్రీవాణి, చివరగా ₹300 ప్రత్యేక ప్రవేశ దర్శనం, గదులు. వచ్చే నెల ఖచ్చితమైన తేదీలను TTD విడుదలలు మొదలవడానికి సుమారు రెండు వారాల ముందు TTD న్యూస్‌లో ప్రకటిస్తుంది. TTD కొత్త నెల షెడ్యూల్ ప్రకటించిన ప్రతిసారీ ఈ విభాగం అప్‌డేట్ అవుతుంది.</p>
-  <p class="small" style="margin-top:8px"><span class="tag tag-guide">Pilgrim guides</span> <span data-i18n="monPat">"సుమారు మూడు నెలల ముందు" అనేది నెల నెలా కనిపించే పద్ధతి — TTD News ప్రకటనలు, యాత్రికుల గైడ్‌ల ప్రకారం; ఇది TTD ఇచ్చిన హామీ కాదు.</span></p>
-  <div class="note-dark" data-i18n="monNote"><b>గమనిక:</b> ఈ తేదీలను TTD 14 నవంబర్ 2026 న ప్రకటించింది. కొన్నిసార్లు TTD తరువాత తేదీ మార్చవచ్చు — మీరు వెళ్లే ముందు అధికారిక TTD వెబ్‌సైట్‌లో మళ్లీ చూసుకోండి. మేము ప్రతి రోజూ TTD ప్రకటనలు తనిఖీ చేస్తాము, కొత్త అప్‌డేట్ వస్తే ఈ పేజీని వీలైనంత త్వరగా అప్‌డేట్ చేయడానికి గరిష్ఠంగా ప్రయత్నిస్తాము. మేము ఈ తేదీలను ఈ అధికారిక TTD సైట్లలో చూశాము: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> (TTD అధికారిక బుకింగ్ పోర్టల్) మరియు <a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a> (TTD న్యూస్ — TTD తన ప్రకటనలు ప్రచురించే సైట్). బుకింగ్ కోసం అధికారిక పోర్టల్‌లో మాత్రమే చేయండి.</div>
+  <h3 class="sec-title" data-i18n="monT">Every month — TTD releases quotas for the next months</h3>
+  <p class="lead" data-i18n="monLead">TTD releases each month's darshan tickets, Arjitha Sevas and rooms about three months in advance. Each month's quota opens over several days, and each category has its own day and time — Arjitha Sevas first, then Virtual Sevas, Angapradakshinam, Srivani, then ₹300 Special Entry Darshan and rooms last. TTD announces the exact dates for the next month about two weeks before the releases begin (in TTD News). This section is updated every time TTD announces a new month's schedule.</p>
+  <p class="small" style="margin-top:8px"><span class="tag tag-guide">Pilgrim guides</span> <span data-i18n="monPat">The 'about three months in advance' timing is the pattern seen month after month in TTD News announcements and pilgrim guides — an observed pattern, not a TTD guarantee.</span></p>
+  <div class="note-dark" data-i18n="monNote"><b>Please note:</b> TTD announced these dates on 14 November 2026. Sometimes TTD changes a date afterwards — so please check the official TTD website again before you travel. We check TTD's announcements every day, and when a new update comes we try our best to update this page as soon as we can. We checked these dates on these official TTD sites: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> (TTD's official booking portal) and <a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a> (TTD News, where TTD publishes its announcements). Book only on the official portal.</div>
 
-  <h3 class="sec-title" data-i18n="monFebT">తాజా విడుదల — ఫిబ్రవరి 2027 కోటా</h3>
-  <p><span class="fresh" data-i18n="monReleased">విడుదలైంది — అధికారిక పోర్టల్‌లో బుకింగ్ ఇప్పుడు తెరిచి ఉంది</span></p>
+  <h3 class="sec-title" data-i18n="monFebT">Latest release — February 2027 quota</h3>
+  <p><span class="fresh" data-i18n="monReleased">Released — booking is now open on the official portal</span></p>
   <div class="table-scroll">
     <table class="simple">
-      <tr><th data-i18n="monThDate">తేదీ</th><th data-i18n="monThTime">సమయం (IST)</th><th data-i18n="monThWhat">ఏమి తెరుచుకుంది</th></tr>
-      <tr><td data-i18n="monR1D">18 నవంబర్</td><td data-i18n="monR1Tm">ఉదయం 10:00</td><td data-i18n="monR1W">ఆర్జిత సేవ e-DIP (లక్కీ డిప్) నమోదు మొదలైంది: సుప్రభాతం, తోమాల, అర్చన, అష్టదళ పాద పద్మారాధన సేవలు. నమోదు 20 నవంబర్ ఉదయం 10:00 కు ముగిసింది. డిప్‌లో ఎంపికైన భక్తులు ఖాయం చేసుకోవడానికి 20–22 నవంబర్ మధ్యాహ్నం 12:00 లోపు చెల్లించాలి.</td></tr>
-      <tr><td data-i18n="monR2D">21 నవంబర్</td><td data-i18n="monR2Tm">ఉదయం 10:00</td><td data-i18n="monR2W">కల్యాణోత్సవం, ఊంజల్ సేవ, ఆర్జిత బ్రహ్మోత్సవం, సహస్ర దీపాలంకార సేవ (మరియు పుష్పయాగం)</td></tr>
-      <tr><td data-i18n="monR3D">21 నవంబర్</td><td data-i18n="monR3Tm">మధ్యాహ్నం 3:00</td><td data-i18n="monR3W">వర్చువల్ సేవలు, వాటికి అనుబంధ దర్శన స్లాట్లు</td></tr>
-      <tr><td data-i18n="monR4D">23 నవంబర్</td><td data-i18n="monR4Tm">ఉదయం 10:00</td><td data-i18n="monR4W">అంగప్రదక్షిణం టోకెన్లు</td></tr>
-      <tr><td data-i18n="monR5D">23 నవంబర్</td><td data-i18n="monR5Tm">ఉదయం 11:00</td><td data-i18n="monR5W">శ్రీవాణి ట్రస్ట్ దర్శన టిక్కెట్లు</td></tr>
-      <tr><td data-i18n="monR6D">23 నవంబర్</td><td data-i18n="monR6Tm">మధ్యాహ్నం 3:00</td><td data-i18n="monR6W">వృద్ధులు, దివ్యాంగులు, దీర్ఘకాలిక అనారోగ్యం ఉన్న భక్తులకు ఉచిత ప్రత్యేక దర్శనం</td></tr>
-      <tr><td data-i18n="monR7D">24 నవంబర్</td><td data-i18n="monR7Tm">ఉదయం 10:00</td><td data-i18n="monR7W">₹300 ప్రత్యేక ప్రవేశ దర్శన టిక్కెట్లు</td></tr>
-      <tr><td data-i18n="monR8D">24 నవంబర్</td><td data-i18n="monR8Tm">మధ్యాహ్నం 3:00</td><td data-i18n="monR8W">తిరుమల, తిరుపతిలో వసతి (గదులు)</td></tr>
+      <tr><th data-i18n="monThDate">Date</th><th data-i18n="monThTime">Time (IST)</th><th data-i18n="monThWhat">What opened</th></tr>
+      <tr><td data-i18n="monR1D">18 Nov</td><td data-i18n="monR1Tm">10:00 AM</td><td data-i18n="monR1W">Arjitha Seva electronic dip (lucky dip) registration opens: Suprabhatam, Thomala, Archana and Ashtadala Pada Padmaradhana Sevas. Registration closed 20 Nov, 10:00 AM. Devotees picked in the dip had to pay before 12 noon, 20–22 Nov, to confirm.</td></tr>
+      <tr><td data-i18n="monR2D">21 Nov</td><td data-i18n="monR2Tm">10:00 AM</td><td data-i18n="monR2W">Kalyanotsavam, Unjal Seva, Arjitha Brahmotsavam, Sahasra Deepalankara Seva (and Pushpayagam)</td></tr>
+      <tr><td data-i18n="monR3D">21 Nov</td><td data-i18n="monR3Tm">3:00 PM</td><td data-i18n="monR3W">Virtual Sevas and their linked darshan slots</td></tr>
+      <tr><td data-i18n="monR4D">23 Nov</td><td data-i18n="monR4Tm">10:00 AM</td><td data-i18n="monR4W">Angapradakshinam tokens</td></tr>
+      <tr><td data-i18n="monR5D">23 Nov</td><td data-i18n="monR5Tm">11:00 AM</td><td data-i18n="monR5W">Srivani Trust darshan tickets</td></tr>
+      <tr><td data-i18n="monR6D">23 Nov</td><td data-i18n="monR6Tm">3:00 PM</td><td data-i18n="monR6W">Free special darshan for senior citizens, differently-abled devotees and those with chronic illness</td></tr>
+      <tr><td data-i18n="monR7D">24 Nov</td><td data-i18n="monR7Tm">10:00 AM</td><td data-i18n="monR7W">₹300 Special Entry Darshan tickets</td></tr>
+      <tr><td data-i18n="monR8D">24 Nov</td><td data-i18n="monR8Tm">3:00 PM</td><td data-i18n="monR8W">Accommodation (rooms) in Tirumala and Tirupati</td></tr>
     </table>
   </div>
-  <p class="small" style="margin-top:8px"><span class="tag tag-official">Official TTD</span> <span data-i18n="monFebSrc">TTD న్యూస్ — 14 నవంబర్ 2026 న ప్రకటించింది; విడుదల 18–24 నవంబర్ 2026 · తనిఖీ: 29 నవంబర్ 2026</span></p>
-  <p class="lead" style="margin-top:10px" data-i18n="monBook">ఫిబ్రవరి 2027 కోటా బుకింగ్ ఇప్పుడు తెరిచి ఉంది — అధికారిక పోర్టల్‌లోనే బుక్ చేయండి: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a></p>
+  <p class="small" style="margin-top:8px"><span class="tag tag-official">Official TTD</span> <span data-i18n="monFebSrc">TTD News — announced 14 Nov 2026; released 18–24 Nov 2026 · Checked 29 Nov 2026</span></p>
+  <p class="lead" style="margin-top:10px" data-i18n="monBook">February 2027 quota booking is now open — book only on the official portal: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a></p>
 
   <div class="grid c2">
     <div class="card">
-      <h3 data-i18n="monCatsT">ప్రతి నెల TTD ఏమి విడుదల చేస్తుంది</h3>
+      <h3 data-i18n="monCatsT">What TTD releases every month</h3>
       <ul class="tight">
-        <li data-i18n="monC1">ఆర్జిత సేవ e-DIP — సుప్రభాతం, తోమాల, అర్చన, అష్టదళ పాద పద్మారాధన</li>
-        <li data-i18n="monC2">కల్యాణోత్సవం, ఊంజల్ సేవ, ఆర్జిత బ్రహ్మోత్సవం, సహస్ర దీపాలంకార సేవ, పుష్పయాగం</li>
-        <li data-i18n="monC3">వర్చువల్ సేవలు</li>
-        <li data-i18n="monC4">అంగప్రదక్షిణం టోకెన్లు</li>
-        <li data-i18n="monC5">శ్రీవాణి ట్రస్ట్ దర్శనం</li>
-        <li data-i18n="monC6">ఉచిత ప్రత్యేక దర్శనం — వృద్ధులు, దివ్యాంగులు, దీర్ఘకాలిక అనారోగ్యం ఉన్నవారు</li>
-        <li data-i18n="monC7">₹300 ప్రత్యేక ప్రవేశ దర్శనం</li>
-        <li data-i18n="monC8">తిరుమల, తిరుపతిలో గదులు</li>
+        <li data-i18n="monC1">Arjitha Seva e-DIP — Suprabhatam, Thomala, Archana, Ashtadala Pada Padmaradhana</li>
+        <li data-i18n="monC2">Kalyanotsavam, Unjal Seva, Arjitha Brahmotsavam, Sahasra Deepalankara Seva, Pushpayagam</li>
+        <li data-i18n="monC3">Virtual Sevas</li>
+        <li data-i18n="monC4">Angapradakshinam tokens</li>
+        <li data-i18n="monC5">Srivani Trust darshan</li>
+        <li data-i18n="monC6">Free special darshan — senior citizens, differently-abled devotees, those with chronic illness</li>
+        <li data-i18n="monC7">₹300 Special Entry Darshan</li>
+        <li data-i18n="monC8">Rooms in Tirumala and Tirupati</li>
       </ul>
-      <p class="meta" data-i18n="monCatsN">ప్రత్యేక విడుదలలు (వైకుంఠ ఏకాదశి షెడ్యూల్ వంటివి) విడిగా ప్రకటిస్తారు — పైన ఉన్న డిసెంబర్ 2026 విభాగంలో చూడండి.</p>
+      <p class="meta" data-i18n="monCatsN">Special releases (like the Vaikuntha Ekadasi schedule) are announced separately — see the December 2026 section above.</p>
     </div>
     <div class="card">
-      <h3><span data-i18n="monNextT">తదుపరి అంచనా విడుదల — మార్చి 2027 కోటా</span> <span class="tag tag-unverified">Not verified</span></h3>
-      <p data-i18n="monNextD">TTD దీన్ని ఇంకా ప్రకటించలేదు. సాధారణ పద్ధతి ప్రకారం సుమారు 18–24 డిసెంబర్ 2026 మధ్య వస్తుందని అంచనా — సుమారు మూడు నెలల ముందు, అదే తరహా రోజుల్లో.</p>
-      <p class="meta"><span data-i18n="monNextTag">అంచనా మాత్రమే — TTD ప్రకటించాలి.</span> <span data-i18n="monNextU">TTD ప్రకటించిన రోజే ఈ విభాగం అప్‌డేట్ అవుతుంది — మా రోజువారీ తనిఖీ దాని కోసం చూస్తూనే ఉంటుంది.</span></p>
+      <h3><span data-i18n="monNextT">Next expected release — March 2027 quota</span> <span class="tag tag-unverified">Not verified</span></h3>
+      <p data-i18n="monNextD">TTD has not announced it yet. On the usual pattern it is expected around 18–24 Dec 2026 — about three months ahead, on similar days.</p>
+      <p class="meta"><span data-i18n="monNextTag">Expected only — TTD to announce.</span> <span data-i18n="monNextU">This section will be updated the day TTD announces it — our daily check watches for it.</span></p>
     </div>
   </div>
-  <div class="note-dark" data-i18n="monTip"><b>చిట్కా:</b> కొన్ని రోజుల ముందే <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> లో మీ TTD ఖాతాను సృష్టించి, పరీక్షించుకోండి — విడుదల రోజు పోర్టల్‌లో రద్దీ ఎక్కువగా ఉంటుంది, ప్రసిద్ధ రోజుల కోటా నిమిషాల్లోనే అయిపోతుంది. <span class="tag tag-guide">Pilgrim guides</span></div>
-  <p style="margin-top:12px"><span class="fresh" data-i18n="monChecked">తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span></p>
+  <div class="note-dark" data-i18n="monTip"><b>Tip:</b> Create and test your TTD account on <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> days in advance — on release day the portal is crowded and the quota for popular days goes in minutes. <span class="tag tag-guide">Pilgrim guides</span></div>
+  <p style="margin-top:12px"><span class="fresh" data-i18n="monChecked">Checked 29 Nov 2026</span></p>
 
-  <h3 class="sec-title" data-i18n="explore">గైడ్‌ను చూడండి</h3>
+  <h3 class="sec-title" data-i18n="explore">Explore the guide</h3>
   <div class="quick-grid">
     <button type="button" class="quick-card" data-goto="rooms">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8"/><path d="M3 17h18"/><path d="M7 11V8a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/></svg>
-      <span class="t" data-i18n="navRooms">గదులు</span>
-      <span class="d" data-i18n="qRoomsD">ఉచిత హాళ్లు, చెల్లింపు గదులు, మ్యాప్ పిన్‌లు</span>
+      <span class="t" data-i18n="navRooms">Rooms</span>
+      <span class="d" data-i18n="qRoomsD">Free halls, paid rooms, map pins</span>
     </button>
     <button type="button" class="quick-card" data-goto="hill">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3 4 21h16L12 3z"/><path d="M12 3v5"/><path d="M9.5 21v-4a2.5 2.5 0 0 1 5 0v4"/></svg>
-      <span class="t" data-i18n="navHill">కొండపై ఆలయాలు</span>
-      <span class="d" data-i18n="qHillD">ప్రధాన ఆలయం, తీర్థాలు, సమయాలు</span>
+      <span class="t" data-i18n="navHill">Hill Temples</span>
+      <span class="d" data-i18n="qHillD">Main temple, theerthams, timings</span>
     </button>
     <button type="button" class="quick-card" data-goto="town">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 21V10l8-6 8 6v11"/><path d="M2 21h20"/><path d="M10 21v-5h4v5"/></svg>
-      <span class="t" data-i18n="navTown">తిరుపతి ఆలయాలు</span>
-      <span class="d" data-i18n="qTownD">పద్మావతి, గోవిందరాజ, కపిలేశ్వర &amp; మరిన్ని</span>
+      <span class="t" data-i18n="navTown">Tirupati Temples</span>
+      <span class="d" data-i18n="qTownD">Padmavathi, Govindaraja, Kapileswara &amp; more</span>
     </button>
     <button type="button" class="quick-card" data-goto="laddu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 6c0-2 1-3 3-3"/></svg>
-      <span class="t" data-i18n="navLaddu">లడ్డూ</span>
-      <span class="d" data-i18n="qLadduD">ధరలు, ఎన్ని తీసుకెళ్లవచ్చు, కౌంటర్లు</span>
+      <span class="t" data-i18n="navLaddu">Laddu</span>
+      <span class="d" data-i18n="qLadduD">Prices, how many you can take, counters</span>
     </button>
     <button type="button" class="quick-card" data-goto="varaha">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21c-4 0-7-2.6-7-6 0-2 1.2-3.8 3-4.6C8.6 8 10.2 6.5 12 6c1.8.5 3.4 2 4 4.4 1.8.8 3 2.6 3 4.6 0 3.4-3 6-7 6z"/><circle cx="9.5" cy="13.5" r=".4" fill="currentColor"/><circle cx="14.5" cy="13.5" r=".4" fill="currentColor"/></svg>
-      <span class="t" data-i18n="navVaraha">వరాహ ముందు</span>
-      <span class="d" data-i18n="qVarahaD">కథ, తెలుగు &amp; ఇంగ్లీషు వీడియోలు</span>
+      <span class="t" data-i18n="navVaraha">Varaha First</span>
+      <span class="d" data-i18n="qVarahaD">The story, Telugu &amp; English videos</span>
     </button>
     <button type="button" class="quick-card" data-goto="questions">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 0 1 12 7.8c1.4 0 2.5 1 2.5 2.2 0 1.7-2.4 2-2.4 3.5"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
-      <span class="t" data-i18n="qQuesT">ప్రశ్నలు (30)</span>
-      <span class="d" data-i18n="qQuesD">30 ప్రశ్నలు, నియమాలు, భద్రత</span>
+      <span class="t" data-i18n="qQuesT">Questions (30)</span>
+      <span class="d" data-i18n="qQuesD">30 questions, rules, safety</span>
     </button>
     <button type="button" class="quick-card" data-goto="sources">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
-      <span class="t" data-i18n="navSources">మూలాలు</span>
-      <span class="d" data-i18n="qSrcD">ప్రతి విషయం ఎక్కడి నుండి వచ్చింది, అప్‌డేట్‌లు, సూచనలు</span>
+      <span class="t" data-i18n="navSources">Sources</span>
+      <span class="d" data-i18n="qSrcD">Where every fact came from, updates, suggestions</span>
     </button>
     <a class="quick-card" href="tel:155257" style="text-decoration:none">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
       <span class="t">155257</span>
-      <span class="d" data-i18n="qHelpD">TTD హెల్ప్‌లైన్ — 24×7, ఉచితం</span>
+      <span class="d" data-i18n="qHelpD">TTD helpline — 24×7, free</span>
     </a>
   </div>
 
-  <h3 class="sec-title" data-i18n="knowFirst">ముందు తెలుసుకోవాల్సినవి</h3>
+  <h3 class="sec-title" data-i18n="knowFirst">Know these first</h3>
   <div class="strip">
-    <div class="fact"><b data-i18n="f1t">వరాహ స్వామి ముందు</b><span data-i18n="f1d">TTD యే చెబుతుంది: స్వామి పుష్కరిణిలో స్నానం చేసి, వరాహ స్వామిని దర్శించి, తరువాత వేంకటేశ్వరుని దర్శనానికి వెళ్లండి. ఆలయం మధ్యాహ్నం 12–5 వరకు మూసివేస్తారు.</span></div>
-    <div class="fact"><b data-i18n="f2t">ఉచిత దర్శన వేచి ఉండే సమయం</b><span data-i18n="f2d">సర్వ దర్శనం ఉచితం — సాధారణ రోజుల్లో దాదాపు 18 గంటలు, రద్దీ రోజుల్లో 20 గంటలు వేచి ఉండాలి. క్యూలో ఉచిత భోజనం, పాలు, వైద్యం ఉంటాయి.</span></div>
-    <div class="fact"><b data-i18n="f3t">గదులు 24 గంటలు మాత్రమే</b><span data-i18n="f3d">కొండపై ప్రైవేట్ హోటళ్లు లేవు — TTD గదులు, ఉచిత హాళ్లు మాత్రమే. CRO ఉదయం 5 గంటలకు తెరుస్తారు. ఒక గది రోజు = కేటాయింపు నుండి 24 గంటలు.</span></div>
-    <div class="fact"><b data-i18n="f4t">నకిలీ వెబ్‌సైట్ల జాగ్రత్త</b><span data-i18n="f4d">బుకింగ్ చేయాల్సింది ఒక్క చోటే: ttdevasthanams.ap.gov.in. TTD ఏ ఏజెంట్‌ను, ప్రైవేట్ వెబ్‌సైట్‌ను లేదా WhatsApp గ్రూప్‌ను అధికారం ఇవ్వలేదు.</span></div>
+    <div class="fact"><b data-i18n="f1t">Varaha Swamy first</b><span data-i18n="f1d">TTD itself says: bathe in Swami Pushkarini, worship Varaha Swamy, then go for Lord Venkateswara's darshan. The temple is closed 12–5 PM.</span></div>
+    <div class="fact"><b data-i18n="f2t">Free darshan waiting time</b><span data-i18n="f2d">Sarva Darshan is free — the wait is about 18 hours on normal days and 20 hours on peak days. Free food, milk and medical care in the queue.</span></div>
+    <div class="fact"><b data-i18n="f3t">Rooms are 24 hours only</b><span data-i18n="f3d">There are no private hotels on the hill — only TTD rooms and free halls. The CRO opens at 5 AM. A room day is 24 hours from allotment.</span></div>
+    <div class="fact"><b data-i18n="f4t">Beware of fake websites</b><span data-i18n="f4d">Book only at ttdevasthanams.ap.gov.in. TTD has NOT authorised any agent, private website or WhatsApp group.</span></div>
   </div>
 
   <div class="note-dark">
-    <b data-i18n="safeT">సురక్షితంగా ఉండండి.</b>
-    <span data-i18n="safeD">టిక్కెట్లు, గదులు లేదా లడ్డూ కోసం డబ్బు తీసుకునే నకిలీ సైట్లు చాలా ఉన్నాయి. అధికారిక పోర్టల్‌లోనే బుక్ చేయండి, లేదా 155257 కు కాల్ చేయండి. పూర్తి భద్రతా జాబితా ప్రశ్నల స్క్రీన్ చివర ఉంది.</span>
-    <button type="button" class="btn-pill btn-gold" data-goto="questions" style="margin-top:12px; padding:9px 18px; font-size:.88rem" data-i18n="safeBtn">భద్రతా వివరాలు చూడండి</button>
+    <b data-i18n="safeT">Stay safe.</b>
+    <span data-i18n="safeD">Many fake sites take money for tickets, rooms and laddu. Book only on the official portal, or call 155257. The full safety list is at the end of the Questions screen.</span>
+    <button type="button" class="btn-pill btn-gold" data-goto="questions" style="margin-top:12px; padding:9px 18px; font-size:.88rem" data-i18n="safeBtn">See the safety details</button>
   </div>
 </section>
 
 <!-- ============ SCREEN: ROOMS ============ -->
 <section class="screen" id="screen-rooms" aria-label="Rooms">
   <div class="screen-head">
-    <h2 data-i18n="roomsTitle">గదులు — ఉచిత &amp; చెల్లింపు</h2>
-    <p class="sub" data-i18n="roomsSub">కొండపై ప్రైవేట్ హోటళ్లు లేవు — TTD గదులు, ఉచిత యాత్రికుల హాళ్లు, కొన్ని మఠం గదులు మాత్రమే. ప్రైవేట్ హోటళ్లు అన్నీ తిరుపతి పట్టణంలోనే ఉన్నాయి.</p>
-    <span class="checked" data-i18n="checked">సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span>
+    <h2 data-i18n="roomsTitle">Rooms — free &amp; paid</h2>
+    <p class="sub" data-i18n="roomsSub">On the hill there are no private hotels — only TTD rooms, free pilgrim halls and a few mutt rooms. Private hotels are all down in Tirupati town.</p>
+    <span class="checked" data-i18n="checked">Facts checked · 29 November 2026</span>
   </div>
 
   <div class="strip">
@@ -887,22 +909,22 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   </div>
   <div class="flag"><b>Two different wordings:</b> TTD News (July 2026) says the tariff becomes 200% if you keep a room over 24 hours and 400% over 48 hours; the tirumala.org accommodation page says 200% after 48 hours and 400% after 72 hours. Vacate on time either way. <span class="tag tag-diff">Accounts differ</span></div>
 
-  <h3 class="sec-title" data-i18n="mapTitle">మ్యాప్ — పిన్ నొక్కండి, అక్కడికే వెళ్లండి</h3>
-  <p class="lead" data-i18n="mapLead">ప్రతి నంబర్ పిన్ పక్క జాబితాతో సరిపోతుంది. వరుసను నొక్కితే మ్యాప్‌లో కనిపిస్తుంది, లేదా Directions నొక్కితే Google Maps లో ఆ ప్రదేశం తెరుచుకుంటుంది.</p>
+  <h3 class="sec-title" data-i18n="mapTitle">Maps — tap a place, go straight there</h3>
+  <p class="lead" data-i18n="mapLead">Every numbered pin matches the list beside it. Tap a row to find it on the map, or tap Directions to open that exact place in Google Maps.</p>
   <div class="chips" role="group" aria-label="Filter places">
-    <button type="button" class="chip" data-filter="all" aria-pressed="true" data-i18n="chipAll">అన్నీ</button>
-    <button type="button" class="chip" data-filter="free" aria-pressed="false" data-i18n="chipFree">ఉచితం</button>
-    <button type="button" class="chip" data-filter="paid" aria-pressed="false" data-i18n="chipPaid">చెల్లింపు</button>
-    <button type="button" class="chip" data-filter="temple" aria-pressed="false" data-i18n="chipTemple">ఆలయాలు</button>
-    <button type="button" class="chip" data-filter="facility" aria-pressed="false" data-i18n="chipFacility">సదుపాయాలు</button>
+    <button type="button" class="chip" data-filter="all" aria-pressed="true" data-i18n="chipAll">All</button>
+    <button type="button" class="chip" data-filter="free" aria-pressed="false" data-i18n="chipFree">Free</button>
+    <button type="button" class="chip" data-filter="paid" aria-pressed="false" data-i18n="chipPaid">Paid</button>
+    <button type="button" class="chip" data-filter="temple" aria-pressed="false" data-i18n="chipTemple">Temples</button>
+    <button type="button" class="chip" data-filter="facility" aria-pressed="false" data-i18n="chipFacility">Facilities</button>
   </div>
   <div class="legend">
-    <span><i style="background:var(--free)"></i><span data-i18n="legFree">ఉచిత వసతి / ఆలయం</span></span>
-    <span><i style="background:var(--paid)"></i><span data-i18n="legPaid">చెల్లింపు గదులు</span></span>
+    <span><i style="background:var(--free)"></i><span data-i18n="legFree">Free stay / temple</span></span>
+    <span><i style="background:var(--paid)"></i><span data-i18n="legPaid">Paid rooms</span></span>
   </div>
 
   <div class="map-block">
-    <h3 class="sec-title" style="margin-top:14px" data-i18n="mapHill">కొండపై — తిరుమల</h3>
+    <h3 class="sec-title" style="margin-top:14px" data-i18n="mapHill">On the hill — Tirumala</h3>
     <div class="map-grid">
       <div class="map-frame">
         <div class="map-box" id="map-hill" role="application" aria-label="Interactive map of temples and sacred spots in Tirumala"></div>
@@ -916,7 +938,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   </div>
 
   <div class="map-block">
-    <h3 class="sec-title" data-i18n="mapTown">తిరుపతి పట్టణం &amp; చుట్టుపక్కల</h3>
+    <h3 class="sec-title" data-i18n="mapTown">In &amp; around Tirupati town</h3>
     <div class="map-grid">
       <div class="map-frame">
         <div class="map-box" id="map-town" role="application" aria-label="Interactive map of temples and TTD room complexes in Tirupati"></div>
@@ -930,7 +952,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     <p class="small" style="margin-top:10px">Three hill spots — Akasa Ganga, Japali and the CRO booking office — appear in the lists on this site with Google Maps buttons; their exact pins could not be verified, so they are not plotted here. Always check the pin after Google Maps opens.</p>
   </div>
 
-  <h3 class="sec-title" data-i18n="freeTitle">ఉచిత వసతి — యాత్రికుల హాళ్లు (PAC)</h3>
+  <h3 class="sec-title" data-i18n="freeTitle">Free stay on the hill — Pilgrim Amenities Complexes (PACs)</h3>
   <p class="lead">No booking. Walk in, register with Aadhaar + phone number. Free halls, lockers, bathing and toilets — and free annaprasadam at most PACs. Total across all five: <b>9,336 free lockers</b>. <span class="tag tag-official">Official TTD</span></p>
   <div class="grid c2" id="free-hill"></div>
 
@@ -938,7 +960,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   <p class="lead">Mutt and community rooms exist on the ring road, walkable from the temple. They allot rooms through their own offices, mostly to their own community, and prior registration is strongly advised. <b>No verified price list exists — we do not publish prices for mutts.</b> <span class="tag tag-guide">Pilgrim guides</span></p>
   <div class="grid c2" id="mutts"></div>
 
-  <h3 class="sec-title" data-i18n="paidHillTitle">కొండపై చెల్లింపు గదులు — TTD అతిథి గృహాలు</h3>
+  <h3 class="sec-title" data-i18n="paidHillTitle">Paid rooms on the hill — TTD guest houses &amp; cottages</h3>
   <p class="lead">Official tariff table, read on tirumala.org on 29 Nov 2026. Rates are per room per day. On-the-spot (current) booking at the CRO: <b>Category A ₹50 / ₹100</b> and <b>Category B ₹1,000</b>. Hill cottages run from <b>₹50 to ₹6,000</b>. <span class="tag tag-official">Official TTD</span></p>
   <div class="grid c2">
     <div class="card">
@@ -1002,8 +1024,8 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   <p class="small" style="margin-top:10px">More mid-range names guides list: Pai Viceroy (₹2,800–₹5,000), Minerva Grand (₹3,000–₹6,000), Kences Hotel (₹2,200–₹5,000). Always confirm the final price where you book.</p>
 
   <!-- ===== FACILITIES: every place, with a location ===== -->
-  <h3 class="sec-title" data-i18n="facTitle">సదుపాయాలు — ప్రతిదానికీ స్థలం</h3>
-  <p class="lead" data-i18n="facLead">గుండు (టాన్షర్), పార్కింగ్, సామాను కౌంటర్లు, మొబైల్ డిపాజిట్ — ప్రతిదీ ఎక్కడ ఉందో, Google Maps లింక్‌తో. ధృవీకరించలేనివి అలాగే గుర్తించాం.</p>
+  <h3 class="sec-title" data-i18n="facTitle">Facilities — a location for everything</h3>
+  <p class="lead" data-i18n="facLead">Tonsure, parking, luggage counters, mobile deposit — where each one is, with a Google Maps link. Anything we could not verify is marked as such.</p>
 
   <div class="grid c2">
     <div class="card">
@@ -1036,7 +1058,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
   </div>
 
-  <h3 class="sec-title" data-i18n="kkTitle">కళ్యాణ కట్టా సమయాలు — అధికారిక పట్టిక</h3>
+  <h3 class="sec-title" data-i18n="kkTitle">Kalyana Katta timetable — the official table</h3>
   <p class="lead">Official timetable, read on <a href="https://www.tirumala.org/KalyanaKatta.aspx" target="_blank" rel="noopener" style="color:var(--gold-soft)">tirumala.org/KalyanaKatta.aspx</a> on 29 Nov 2026. <span class="tag tag-official">Official TTD</span></p>
   <div class="table-scroll">
     <table class="simple">
@@ -1058,7 +1080,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     <a class="btn ghost" style="color:var(--gold-soft); border-color:rgba(201,162,39,.6)" href="https://www.google.com/maps/search/?api=1&amp;query=Venkatadri+Nilayam+PAC-5%2C+Tirumala" target="_blank" rel="noopener">PAC-5 — Maps ↗</a>
   </div>
 
-  <h3 class="sec-title" data-i18n="parkTitle">పార్కింగ్ ప్రాంతాలు — రోజువారీగా మారుతాయి</h3>
+  <h3 class="sec-title" data-i18n="parkTitle">Parking areas — they change day by day</h3>
   <p class="lead">These hill areas are named in TTD's own festival and traffic plans — they are <b>not</b> a standing list, and any of them may be closed on a given day. <span class="tag tag-guide">Pilgrim guides</span></p>
   <div class="grid c2">
     <div class="card"><h3>ATC</h3><p>Area near the Vaikuntam Queue Complex; named by TTD as a congestion point. Ask staff on the day — a space beside the darshan entrance is never promised.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=ATC+Car+Parking%2C+Tirumala" target="_blank" rel="noopener">Open in Maps ↗</a></div>
@@ -1072,7 +1094,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   </div>
   <p class="small" style="margin-top:10px">Festival overflow grounds in Tirupati town named in TTD's Brahmotsavam plans: Balaji Link Bus Stand, Nehru Municipal Ground, ISKCON Ground, SV Medical College Ground, Bharatiya Vidya Bhavan ground, SV Engineering College Ground and the Zoo Park Road grounds. These serve another purpose outside announced events — they are examples, not a standing directory.</p>
 
-  <h3 class="sec-title" data-i18n="lugTitle">సామాను &amp; లాకర్లు — ఎక్కడ ఇవ్వాలి, ఎక్కడ తీసుకోవాలి</h3>
+  <h3 class="sec-title" data-i18n="lugTitle">Luggage &amp; lockers — where to deposit, where to collect</h3>
   <div class="grid c2">
     <div class="card"><h3>Alipiri Footpath Luggage Centre <span style="font-size:.8rem">(deposit)</span></h3><p>At the footpath start / Toll Gate, Alipiri. 5 counters, 45 staff, capacity 10,194 items. Baggage deposited here is delivered on the hill <b>near GNC</b>. <span class="tag tag-guide">Pilgrim guides</span></p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Alipiri+Footpath+Luggage+Centre%2C+Tirupati" target="_blank" rel="noopener">Open in Maps ↗</a> <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=GNC%2C+Tirumala" target="_blank" rel="noopener">Delivery point (GNC) ↗</a></div>
     <div class="card"><h3>Srivari Mettu Luggage Centre <span style="font-size:.8rem">(deposit)</span></h3><p>At the Srivari Mettu footpath starting point. 2 counters, 10 staff, capacity 3,025 items. Delivered on the hill <b>near TBC</b> (Travellers Bungalow Cottages). <span class="tag tag-guide">Pilgrim guides</span></p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Srivari+Mettu+Luggage+Centre%2C+Tirupati" target="_blank" rel="noopener">Open in Maps ↗</a> <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Travellers+Bungalow+Cottages%2C+Tirumala" target="_blank" rel="noopener">Delivery point (TBC) ↗</a></div>
@@ -1082,7 +1104,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     <div class="card"><h3>Free Hall &amp; Narayanagiri Sheds</h3><p>Two big deposit hubs named in TTD's 2026 release: Free Hall (8 counters) and Narayanagiri Sheds handled lakhs of phones and bags in Apr–May 2026. The release gives <b>no landmark for Free Hall</b> — ask staff where it is. <span class="tag tag-unverified">Not verified</span> (Free Hall position)</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Narayanagiri+Sheds%2C+Tirumala" target="_blank" rel="noopener">Narayanagiri Sheds ↗</a> <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Free+Hall%2C+Tirumala" target="_blank" rel="noopener">Free Hall (check the pin) ↗</a></div>
   </div>
 
-  <h3 class="sec-title" data-i18n="mobTitle">మొబైల్ డిపాజిట్ కౌంటర్లు — గైడ్‌లు చెప్పినవి</h3>
+  <h3 class="sec-title" data-i18n="mobTitle">Mobile deposit counters — as reported by guides</h3>
   <p class="lead">No official TTD page lists these counters — every position below is guide-reported, checked 29 Nov 2026. When in doubt, deposit at your queue entry and keep the token safe. <span class="tag tag-guide">Pilgrim guides</span></p>
   <div class="grid c2">
     <div class="card"><h3>VQC-I &amp; VQC-II</h3><p>Mobile deposit counters at the Vaikuntham Queue Complex entries and at all darshan reporting points.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Vaikuntham+Queue+Complex%2C+Tirumala" target="_blank" rel="noopener">Open in Maps ↗</a></div>
@@ -1097,9 +1119,9 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
 <!-- ============ SCREEN: HILL TEMPLES ============ -->
 <section class="screen" id="screen-hill" aria-label="Temples on the hill">
   <div class="screen-head">
-    <h2 data-i18n="hillTitle">కొండపై ఆలయాలు &amp; తీర్థాలు</h2>
-    <p class="sub" data-i18n="hillSub">ప్రధాన ఆలయం, దాని పక్కనున్న రెండు చిన్న ఆలయాలు, తిరుమల చుట్టూ అడవిలోని తీర్థాలు.</p>
-    <span class="checked" data-i18n="checked">సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span>
+    <h2 data-i18n="hillTitle">Temples &amp; sacred spots on the hill</h2>
+    <p class="sub" data-i18n="hillSub">The main temple, the two small temples beside it, and the theerthams in the forest around Tirumala.</p>
+    <span class="checked" data-i18n="checked">Facts checked · 29 November 2026</span>
   </div>
 
   <div class="grid c2">
@@ -1137,8 +1159,8 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
   </div>
 
-  <h3 class="sec-title" data-i18n="sevaTitle">సేవలు &amp; ప్రత్యేక దర్శనాలు — చాలా మందికి తెలియనివి</h3>
-  <p class="lead" data-i18n="sevaLead">రోజువారీ దర్శనం దాటి, TTD వారానికోసారి జరిగే సేవలకు, ఉదయం సేవలకు టిక్కెట్లు విడుదల చేస్తుంది — చాలా మంది యాత్రికులకు ఇవి ఉన్నాయనే తెలియదు. అన్నీ అధికారిక పోర్టల్‌లోనే బుక్ చేయాలి; కొన్ని నెలవారీ కోటాలో, కొన్ని e-DIP (లక్కీ డిప్) లో వస్తాయి. ధరలు, సమయాలు TTD మారుస్తూ ఉంటుంది — బుక్ చేసేటప్పుడు పోర్టల్‌లో మళ్లీ చూడండి.</p>
+  <h3 class="sec-title" data-i18n="sevaTitle">Sevas &amp; special darshan — the ones most pilgrims never hear of</h3>
+  <p class="lead" data-i18n="sevaLead">Beyond the daily darshan queues, TTD releases tickets for weekly sevas and early-morning sevas that most pilgrims don't know exist. Everything books only on the official portal — some in the monthly quota, some by e-DIP (lucky dip). TTD changes prices and timings, so re-check on the portal when you book.</p>
   <div class="grid c2">
     <div class="card">
       <h3>Weekly sevas — one special seva each weekday</h3>
@@ -1178,8 +1200,8 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
   </div>
 
-  <h3 class="sec-title" data-i18n="freeHillTitle">కొండపై ఉచిత సేవలు — TTD ప్రతి యాత్రికుడికీ ఇచ్చేవి</h3>
-  <p class="lead" data-i18n="freeHillLead">కొండపై చాలా సదుపాయాలు పూర్తిగా ఉచితం — కానీ ఎక్కడ, ఎప్పుడు, ఎలా వాడాలో తెలియక చాలా మంది వాటిని వదిలేస్తారు. ఇక్కడ ఒక్కోదానికీ స్థలం, సమయం, పద్ధతి ఇచ్చాం.</p>
+  <h3 class="sec-title" data-i18n="freeHillTitle">Free on the hill — what TTD gives every pilgrim, free</h3>
+  <p class="lead" data-i18n="freeHillLead">Much of the hill runs free — but many pilgrims miss these services because they don't know where, when or how to use them. Each one below says where, when and how.</p>
   <div class="grid c2">
     <div class="card">
       <h3>Free darshan — Sarva Darshan <span class="tag tag-official">Official TTD</span></h3>
@@ -1212,7 +1234,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
   </div>
 
-  <h3 class="sec-title" data-i18n="theerthamTitle">తీర్థాలు &amp; పవిత్ర స్థలాలు — పగటిపూట, అన్నీ ఉచితం</h3>
+  <h3 class="sec-title" data-i18n="theerthamTitle">Theerthams &amp; sacred spots — daylight visits, all free</h3>
   <p class="lead">Open-air places in the hills. Guides agree most are visited between <b>6:00 AM and 6:00 PM</b>; there is no official TTD timings page for them, so treat the hours as a guide, not a promise. <span class="tag tag-guide">Pilgrim guides</span></p>
   <div class="table-scroll">
     <table class="simple">
@@ -1233,9 +1255,9 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
 <!-- ============ SCREEN: TIRUPATI TEMPLES ============ -->
 <section class="screen" id="screen-town" aria-label="Temples in Tirupati">
   <div class="screen-head">
-    <h2 data-i18n="townTitle">తిరుపతి &amp; చుట్టుపక్కల ఆలయాలు</h2>
-    <p class="sub" data-i18n="townSub">పట్టణంలో, కొండ దిగువన — చాలా మంది యాత్రికులు కొండ యాత్రతో కలిపి వీటిని దర్శిస్తారు. TTD ఆలయాల్లో సంప్రదాయ వస్త్రధారణ వర్తిస్తుంది; ఫోన్లు, కెమెరాలు బయటే ఉంచాలి.</p>
-    <span class="checked" data-i18n="checked">సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span>
+    <h2 data-i18n="townTitle">Temples in &amp; around Tirupati</h2>
+    <p class="sub" data-i18n="townSub">Down in the town and at the foothills — most pilgrims combine these with the hill trip. TTD's traditional dress code applies at TTD temples, and phones/cameras must be deposited outside.</p>
+    <span class="checked" data-i18n="checked">Facts checked · 29 November 2026</span>
   </div>
 
   <div class="grid c2">
@@ -1306,9 +1328,9 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
 <!-- ============ SCREEN: LADDU ============ -->
 <section class="screen" id="screen-laddu" aria-label="Laddu prasadam">
   <div class="screen-head">
-    <h2 data-i18n="ladduTitle">లడ్డూ ప్రసాదం — ధరలు</h2>
-    <p class="sub" data-i18n="ladduSub">ముందు ఒక అధికారిక విషయం: ₹300 స్పెషల్ ఎంట్రీ దర్శన టిక్కెట్‌తో 1 లడ్డూ ఉచితం, టిక్కెట్‌తో పాటు మరో 4 లడ్డూలు ₹200 కు (ఒక్కోటి ₹50) బుక్ చేసుకోవచ్చు.</p>
-    <span class="checked" data-i18n="checked">సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span>
+    <h2 data-i18n="ladduTitle">Laddu prasadam — prices &amp; how many you can take</h2>
+    <p class="sub" data-i18n="ladduSub">First, the one official fact: with a ₹300 Special Entry Darshan ticket you get 1 free laddu, and you can book 4 more laddus for ₹200 (₹50 each) along with the ticket.</p>
+    <span class="checked" data-i18n="checked">Facts checked · 29 November 2026</span>
   </div>
 
   <div class="flag"><b>Price label:</b> TTD has no official page listing counter prices. The prices below are <b>as listed by pilgrim guides, 2026 — verify at the counter / portal</b>. <span class="tag tag-guide">Pilgrim guides</span></div>
@@ -1362,46 +1384,46 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
   </div>
   <p class="small" style="margin-top:12px">Other prasadams at the counters (guides): Vada ₹25 · Dosa ₹25 · Pongal ₹25. The Tirupati Laddu is GI-tagged (2009) — only TTD may sell it under that name.</p>
-  <div class="note-dark"><b data-i18n="ladduWarnT">జాగ్రత్త:</b> <span data-i18n="ladduWarnD">లడ్డూ లేదా టిక్కెట్లు అమ్మే అధికారం TTD ఏ ఏజెంట్‌కు, వెబ్‌సైట్‌కు లేదా యాప్‌కు ఇవ్వలేదు.</span> <button type="button" class="tell-us" data-open-sug data-i18n="tellUs">ఏదైనా పాతదిగా అనిపిస్తే చెప్పండి</button></div>
+  <div class="note-dark"><b data-i18n="ladduWarnT">Warning:</b> <span data-i18n="ladduWarnD">TTD has not authorised any agent, website or app to sell laddu or tickets.</span> <button type="button" class="tell-us" data-open-sug data-i18n="tellUs">Found something out of date? Tell us</button></div>
 </section>
 
 <!-- ============ SCREEN: VARAHA FIRST ============ -->
 <section class="screen" id="screen-varaha" aria-label="Why Varaha Swamy first">
   <div class="screen-head">
-    <h2 data-i18n="varahaTitle">ముందు వరాహ స్వామి, తరువాత గోవిందుడు</h2>
-    <p class="sub" data-i18n="varahaSub">TTD యే యాత్రికులను అనుసరించమని చెప్పే క్రమం ఇది. కొన్ని నిమిషాలే పడుతుంది — వరాహ ఆలయం ప్రధాన ఆలయం పక్కనే ఉంటుంది.</p>
-    <span class="checked" data-i18n="checked">సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span>
+    <h2 data-i18n="varahaTitle">First Varaha Swamy, then Govinda</h2>
+    <p class="sub" data-i18n="varahaSub">This is the order TTD itself asks pilgrims to follow. It takes only a few extra minutes — the Varaha temple stands right beside the main temple.</p>
+    <span class="checked" data-i18n="checked">Facts checked · 29 November 2026</span>
   </div>
 
   <div class="steps">
     <div class="step">
       <div class="num">1</div>
-      <h3 data-i18n="step1t">స్వామి పుష్కరిణిలో స్నానం</h3>
-      <p data-i18n="step1d">ప్రధాన ఆలయం పక్కనున్న పవిత్ర కొలను. సాధారణ స్నానం ఉదయం 6:00 నుండి.</p>
+      <h3 data-i18n="step1t">Bathe in Swami Pushkarini</h3>
+      <p data-i18n="step1d">The sacred tank beside the main temple. Normal bathing starts at 6:00 AM.</p>
     </div>
     <div class="step">
       <div class="num">2</div>
-      <h3 data-i18n="step2t">శ్రీ భూ వరాహ స్వామి దర్శనం</h3>
-      <p data-i18n="step2d">పుష్కరిణి ఉత్తర ఒడ్డున. ఉదయం 5:30–మధ్యాహ్నం 12:00, సాయంత్రం 5:00–9:00. ప్రవేశం ఉచితం, టిక్కెట్ లేదు.</p>
+      <h3 data-i18n="step2t">Darshan of Sri Bhu Varaha Swamy</h3>
+      <p data-i18n="step2d">On the northern bank of the Pushkarini. Open 5:30 AM–12:00 PM and 5:00 PM–9:00 PM. Free entry, no ticket.</p>
     </div>
     <div class="step">
       <div class="num">3</div>
-      <h3 data-i18n="step3t">తరువాత వేంకటేశ్వరుడు</h3>
-      <p data-i18n="step3d">ఇప్పుడు ప్రధాన దర్శనానికి వెళ్లండి — సర్వ దర్శనం (ఉచితం), ₹300 స్పెషల్ ఎంట్రీ, లేదా మీ బుక్ చేసిన స్లాట్.</p>
+      <h3 data-i18n="step3t">Then Lord Venkateswara</h3>
+      <p data-i18n="step3d">Now go for the main darshan — Sarva Darshan (free), ₹300 Special Entry, or your booked slot.</p>
     </div>
   </div>
 
   <div class="story">
-    <h3 data-i18n="storyT">ఈ క్రమం ఎందుకు?</h3>
-    <p data-i18n="story1">చాలా కాలం క్రితం, ఈ ఏడు కొండలు వరాహ స్వామివి — తిరుమలను ఆదివరాహక్షేత్రం, వరాహ స్వామి భూమి అని పిలిచేవారు.</p>
-    <p data-i18n="story2">వేంకటేశ్వరుడు ఇక్కడ నివసించడానికి వచ్చినప్పుడు, వరాహ స్వామి ఆయనకు భూమిని ఇచ్చారు. ప్రతిఫలంగా, వరాహ స్వామికి ప్రతిరోజూ మొదటి దర్శనం, మొదటి నైవేద్యం లభించాయి.</p>
-    <p data-i18n="story3">అందుకే TTD యొక్క సూచనల జాబితాలో ఇలా ఉంది: స్వామి పుష్కరిణిలో స్నానం చేసి, వేంకటేశ్వరుని కంటే ముందు శ్రీ భూ వరాహ స్వామిని పూజించండి.</p>
-    <p><b data-i18n="storyWarn">ఒక హెచ్చరిక:</b> <span data-i18n="storyWarnD">వరాహ ఆలయం మధ్యాహ్నం 12:00 నుండి సాయంత్రం 5:00 వరకు మూసివేస్తారు — ఉదయం లేదా సాయంత్రం వెళ్లండి. కొన్ని గైడ్‌లు వేరే సమయాలు చెబుతాయి; ఆలయ బోర్డుపై వేరే సమయాలు ఉంటే, బోర్డునే అనుసరించండి. ఈ క్రమం కోసం మీ నిర్ణీత దర్శన స్లాట్‌ను ఎప్పుడూ కోల్పోవద్దు.</span></p>
+    <h3 data-i18n="storyT">Why this order?</h3>
+    <p data-i18n="story1">Long ago, these Seven Hills belonged to Lord Varaha Swamy — Tirumala was called Adivarahakshetra, the land of Varaha.</p>
+    <p data-i18n="story2">When Lord Venkateswara came to live here, Varaha Swamy gave Him the land. In return, Varaha received the first darshan and the first food offering (naivedyam) of every day.</p>
+    <p data-i18n="story3">That is why TTD's own Do's list says: bathe in Swami Pushkarini and worship Sri Bhu Varaha Swamy before Lord Venkateswara.</p>
+    <p><b data-i18n="storyWarn">One warning:</b> <span data-i18n="storyWarnD">the Varaha temple is closed from 12:00 PM to 5:00 PM on the TTD-quoted timings — go in the morning or evening. Some guides list different hours; if the board at the temple shows different timings, follow the board. And never miss a fixed Srivari reporting slot to keep this order.</span></p>
   </div>
 
   <div class="video-wrap">
-    <h3 class="sec-title" style="text-align:center" data-i18n="vidT">చూడండి: వరాహ స్వామి ముందు ఎందుకు?</h3>
-    <p class="small" style="text-align:center" data-i18n="vidD">మీ భాషను ఎంచుకోండి — అదే కథ, తెలుగులో లేదా ఇంగ్లీషులో.</p>
+    <h3 class="sec-title" style="text-align:center" data-i18n="vidT">Watch: why Varaha Swamy first?</h3>
+    <p class="small" style="text-align:center" data-i18n="vidD">Choose your language — the same story, in Telugu or English.</p>
     <div class="vid-toggle" style="margin-top:12px">
       <div class="lang-toggle" role="tablist" aria-label="Video language">
         <button type="button" role="tab" id="tab-telugu" aria-selected="false" aria-controls="panel-telugu" data-vlang="telugu" tabindex="-1">తెలుగు · Telugu</button>
@@ -1410,7 +1432,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
     <div class="video-panel" id="panel-telugu" role="tabpanel" aria-labelledby="tab-telugu" hidden>
       <div class="video-frame">
-        <video id="video-telugu" controls playsinline preload="none" poster="assets/poster-telugu.jpg" aria-label="Telugu video: why pilgrims take darshan of Varaha Swamy before Lord Venkateswara">
+        <video id="video-telugu" controls playsinline preload="none" poster="assets/varaha-telugu-poster.jpg" aria-label="Telugu video: why pilgrims take darshan of Varaha Swamy before Lord Venkateswara">
           <source src="assets/varaha-telugu.mp4" type="video/mp4" />
         </video>
       </div>
@@ -1418,7 +1440,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
     <div class="video-panel" id="panel-english" role="tabpanel" aria-labelledby="tab-english">
       <div class="video-frame tall">
-        <video id="video-english" controls playsinline preload="metadata" poster="assets/poster-english.jpg" aria-label="English video: why pilgrims take darshan of Varaha Swamy before Lord Venkateswara">
+        <video id="video-english" controls playsinline preload="none" poster="assets/varaha-english-poster.jpg" aria-label="English video: why pilgrims take darshan of Varaha Swamy before Lord Venkateswara">
           <source src="assets/varaha-english.mp4" type="video/mp4" />
         </video>
       </div>
@@ -1430,26 +1452,26 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
 <!-- ============ SCREEN: QUESTIONS ============ -->
 <section class="screen" id="screen-questions" aria-label="Questions, rules and safety">
   <div class="screen-head">
-    <h2 data-i18n="quesTitle">యాత్రికుల ప్రశ్నలు, సులభంగా</h2>
-    <p class="sub" data-i18n="quesSub">యాత్రికులు ఎక్కువగా అడిగే ప్రశ్నలు — మీరు యాత్రను ప్లాన్ చేసే క్రమంలోనే. "Changes often" అని గుర్తించిన తేదీలు 29 నవంబర్ 2026 నాటికి నిజం; అధికారిక పోర్టల్‌లో మళ్లీ తనిఖీ చేయండి.</p>
-    <span class="checked" data-i18n="checked">సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span>
+    <h2 data-i18n="quesTitle">Pilgrim questions, answered plainly</h2>
+    <p class="sub" data-i18n="quesSub">The questions pilgrims ask most — grouped the way you plan a trip. Dates marked "Changes often" are true as of 29 Nov 2026; always re-check them on the official portal.</p>
+    <span class="checked" data-i18n="checked">Facts checked · 29 November 2026</span>
   </div>
 
   <div class="q-search">
-    <input type="search" id="q-input" data-i18n-ph="qPh" placeholder="ప్రశ్న వెతకండి — ఉదా: లడ్డూ, రీఫండ్, వస్త్రధారణ…" aria-label="Search the 30 questions" />
+    <input type="search" id="q-input" data-i18n-ph="qPh" placeholder="Search the questions — try: laddu, refund, dress code…" aria-label="Search the 30 questions" />
   </div>
   <div class="chips" role="group" aria-label="Jump to a question group">
-    <button type="button" class="chip" data-qjump="g-before" data-i18n="gBefore">యాత్రకు ముందు</button>
-    <button type="button" class="chip" data-qjump="g-hill" data-i18n="gHill">కొండపై</button>
-    <button type="button" class="chip" data-qjump="g-after" data-i18n="gAfter">తరువాత / సమస్యలు</button>
+    <button type="button" class="chip" data-qjump="g-before" data-i18n="gBefore">Before the trip</button>
+    <button type="button" class="chip" data-qjump="g-hill" data-i18n="gHill">On the hill</button>
+    <button type="button" class="chip" data-qjump="g-after" data-i18n="gAfter">After the trip &amp; problems</button>
   </div>
   <div class="note-dark q-noresult" id="q-noresult">
-    <b data-i18n="qNoT">ఆ ప్రశ్న ఇక్కడ లేదు.</b>
-    <span data-i18n="qNoD">మమ్మల్ని నేరుగా అడగండి — మేము అధికారిక మూలాల్లో తనిఖీ చేసి సమాధానం ఇస్తాము.</span>
-    <button type="button" class="btn-pill btn-gold" style="margin-top:10px; padding:9px 18px; font-size:.88rem" data-open-sug data-i18n="qAskBtn">అడగండి — delta1here@gmail.com</button>
+    <b data-i18n="qNoT">That question is not here.</b>
+    <span data-i18n="qNoD">Ask us directly — we will check the official sources and answer you.</span>
+    <button type="button" class="btn-pill btn-gold" style="margin-top:10px; padding:9px 18px; font-size:.88rem" data-open-sug data-i18n="qAskBtn">Ask us — delta1here@gmail.com</button>
   </div>
 
-  <h3 class="sec-title q-static" data-i18n="rulesTitle">నియమాలు, వస్త్రధారణ &amp; ఉచిత భోజనం</h3>
+  <h3 class="sec-title q-static" data-i18n="rulesTitle">Rules, dress code &amp; free food</h3>
   <div class="grid c2 q-static">
     <div class="card">
       <h3>Dress code — required, not optional <span class="tag tag-official">Official TTD</span></h3>
@@ -1511,6 +1533,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
         <li><b>Alipiri route:</b> about 11 km, the commonly used path. Free luggage transport (deposit at Alipiri, collect at the CRO in Tirumala), drinking water, toilets, shelters and 24-hour medical help on the route.</li>
         <li><b>Free APSRTC buses</b> run from Tirupati Railway Station to Alipiri every 30 minutes.</li>
         <li><b>Srivari Mettu route:</b> Divya Darshan tokens are issued at the Alipiri Bhudevi Complex, and the token is scanned at the 1,200th step — no darshan without the scan.</li>
+        <li><b>Srivari Mettu tokens today (6 Dec 2026):</b> <b>1,389</b> free Divya Darshan (footpath) tokens in total — <b>389 at 12:00 PM, 500 at 2:00 PM, 500 at 3:00 PM</b>. First come, first served, and completely free — do not pay anyone. Carry your <b>original Aadhaar card</b> (mobile copies are not accepted), and the token must be <b>scanned at step 1,200</b>, halfway up the path, to be valid.</li>
       </ul>
       <p class="meta">TTD publishes no official step counts or footpath opening hours — numbers you see in videos and blogs for those are not official.</p>
     </div>
@@ -1526,7 +1549,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
   </div>
 
-  <p class="faq-group" id="g-before" data-i18n="gBefore">యాత్రకు ముందు</p>
+  <p class="faq-group" id="g-before" data-i18n="gBefore">Before the trip</p>
   <details>
     <summary>1. How do I book Rs.300 Special Entry Darshan? When does the quota open?</summary>
     <div class="ans"><p>Book on the official portal <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a>. Quota dates change every month, check the dashboard (example: Vaikunta Dwara 20-29 Dec 2026 opens 30 Nov 2026, 10 AM). <span class="tag tag-official">Official TTD</span> <span class="tag tag-changes">Changes often</span></p></div>
@@ -1580,7 +1603,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     <div class="ans"><p>20-29 Dec 2026. Rs.300 SED and VIP Break Darshan cancelled 20-21 Dec except protocol dignitaries. Only e-DIP SSD tokens those days. <span class="tag tag-official">Official TTD</span> <span class="tag tag-changes">Changes often</span></p></div>
   </details>
 
-  <p class="faq-group" id="g-hill" data-i18n="gHill">కొండపై</p>
+  <p class="faq-group" id="g-hill" data-i18n="gHill">On the hill</p>
   <details>
     <summary>14. Darshan step by step — where do I report, compartments, how long will I wait?</summary>
     <div class="ans"><p>Free Sarva Darshan, Vaikuntham Queue Complex II compartments, about 18 hours normal days, 20 hours peak days. Free food, milk, medical in the queue. <span class="tag tag-official">Official TTD</span></p></div>
@@ -1626,7 +1649,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     <div class="ans"><p>No official page found. Ask at the nearest TTD enquiry office or the CRO, and call 155257 — do not pay any "agent" who promises to recover your item.</p></div>
   </details>
 
-  <p class="faq-group" id="g-after" data-i18n="gAfter">తరువాత / సమస్యలు</p>
+  <p class="faq-group" id="g-after" data-i18n="gAfter">After the trip &amp; problems</p>
   <details>
     <summary>25. Refunds and cancellations — can I cancel a darshan/seva ticket or a room?</summary>
     <div class="ans"><p>All bookings are final. No postponement, advancement, cancellation or refund. Failed transactions are refunded in 10-15 working days. Enquiries: refundservices@tirumala.org. <span class="tag tag-official">Official TTD</span></p></div>
@@ -1653,12 +1676,12 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   </details>
 
   <div class="note-dark q-static">
-    <b data-i18n="qAskT">మీ ప్రశ్న ఇక్కడ లేదా?</b>
-    <span data-i18n="qAskD">ఇక్కడే వ్రాసి పంపండి — సమాధానం అధికారిక మూలాల్లో తనిఖీ చేసి పంపుతాము, అవసరమైతే ఈ పేజీకి కూడా చేరుస్తాము.</span>
-    <button type="button" class="btn-pill btn-gold" style="margin-top:10px; padding:9px 18px; font-size:.88rem" data-open-sug data-i18n="qAskBtn">అడగండి — delta1here@gmail.com</button>
+    <b data-i18n="qAskT">Your question is not here?</b>
+    <span data-i18n="qAskD">Write it here and send — we will check the answer on the official sources, reply to you, and add it to this page if it helps others.</span>
+    <button type="button" class="btn-pill btn-gold" style="margin-top:10px; padding:9px 18px; font-size:.88rem" data-open-sug data-i18n="qAskBtn">Ask us — delta1here@gmail.com</button>
   </div>
 
-  <h3 class="sec-title q-static" data-i18n="safeTitle">భద్రత — నకిలీ సైట్లు &amp; దళారులు</h3>
+  <h3 class="sec-title q-static" data-i18n="safeTitle">Stay safe — fake sites &amp; touts</h3>
   <div class="card safe-card q-static">
     <h3>Book only through TTD's own channels <span class="tag tag-official">Official TTD</span></h3>
     <ul class="tight">
@@ -1674,12 +1697,12 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
 <!-- ============ SCREEN: SOURCES, UPDATES & SUGGESTIONS ============ -->
 <section class="screen" id="screen-sources" aria-label="Sources, updates and suggestions">
   <div class="screen-head">
-    <h2 data-i18n="srcTitle">మూలాలు — ప్రతి విషయం ఎక్కడి నుండి వచ్చింది</h2>
-    <p class="sub" data-i18n="srcSub">ప్రతి విషయం వెనుక ఒక మూలం ఉంది. అధికారిక TTD విషయాలు, యాత్రికుల గైడ్‌ల విషయాలు వేరువేరుగా గుర్తించాం; ధృవీకరించలేనివి దాచకుండా చెబుతున్నాము.</p>
-    <span class="checked" data-i18n="checked">సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026</span>
+    <h2 data-i18n="srcTitle">Sources — where every fact came from</h2>
+    <p class="sub" data-i18n="srcSub">Every fact stands behind a source. Official TTD facts and pilgrim-guide facts are labelled separately; anything we could not verify is said openly, not hidden.</p>
+    <span class="checked" data-i18n="checked">Facts checked · 29 November 2026</span>
   </div>
 
-  <h3 class="sec-title" data-i18n="srcHowT">మూలాలను ఎలా చదవాలి</h3>
+  <h3 class="sec-title" data-i18n="srcHowT">How to read the source tags</h3>
   <div class="grid c2">
     <div class="card"><h3><span class="tag tag-official">Official TTD</span></h3><p>Read directly on TTD's own sites — <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a>, tirumala.org or news.tirumala.org — on the check date shown. These facts are stated plainly.</p></div>
     <div class="card"><h3><span class="tag tag-guide">Pilgrim guides</span></h3><p>The official site does not publish this detail, so it comes from established pilgrim guides and news reports. It is useful, but the counter or the portal always wins.</p></div>
@@ -1687,18 +1710,18 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     <div class="card"><h3><span class="tag tag-unverified">Not verified</span></h3><p>We could not confirm this from any reliable source. It is marked, never dressed up as fact — and where a figure rests on a single guide, the card says so.</p></div>
   </div>
 
-  <h3 class="sec-title" data-i18n="privT">మీ గోప్యత — ఈ సైట్ ఏమీ నిల్వ చేయదు</h3>
+  <h3 class="sec-title" data-i18n="privT">Your privacy — this site stores nothing</h3>
   <div class="card">
-    <h3 data-i18n="privCardT">మీ వివరాలు మీ దగ్గరే ఉంటాయి</h3>
+    <h3 data-i18n="privCardT">Your details stay with you</h3>
     <ul class="tight">
-      <li data-i18n="priv1">ఈ సైట్ మీ గురించి ఏమీ నిల్వ చేయదు: ఖాతా లేదు, సైన్-అప్ లేదు, ఎక్కడా సేవ్ అయ్యే ఫారం లేదు. ఈ పేజీ వెనుక సర్వర్ లేదు, డేటాబేస్ లేదు — మీ వివరాలు అసలు ఇక్కడికి చేరవు కాబట్టి అవి లీక్ అయ్యే ప్రమాదమే లేదు.</li>
-      <li data-i18n="priv2">సూచనలు, ప్రశ్నలు, అప్‌డేట్ అభ్యర్థనలు Netlify Forms అనే ఉచిత ఫారం సేవ ద్వారా నేరుగా ఒకే ఇన్‌బాక్స్‌కు వెళ్తాయి: delta1here@gmail.com. ఆ ఇన్‌బాక్స్ యజమాని మాత్రమే వాటిని చదువుతారు.</li>
-      <li data-i18n="priv3">అప్‌డేట్‌ల పెట్టె మీ ఇమెయిల్ చిరునామాను మాత్రమే అడుగుతుంది — అది అప్‌డేట్‌లు పంపడానికి మాత్రమే వాడతాము, ఎవరితోనూ పంచుకోము, అమ్మము.</li>
-      <li data-i18n="priv4">సూచన పెట్టె మీ పేరును గానీ, ఇమెయిల్‌ను గానీ అడగదు — సూచన మాత్రమే పంపండి. వ్రాయడం ఇష్టం లేకపోతే, మమ్మల్ని సంప్రదించకుండానే మొత్తం గైడ్ పనిచేస్తుంది.</li>
+      <li data-i18n="priv1">This site saves nothing about you: no account, no sign-up, no form stored anywhere. There is no server and no database behind this page — it never receives your details, so there is nothing here that could be hacked or leaked.</li>
+      <li data-i18n="priv2">Suggestions, questions and update requests are sent through the free Netlify Forms service straight to one inbox: delta1here@gmail.com. Only the owner of that inbox reads them.</li>
+      <li data-i18n="priv3">The updates box asks only for your email address. It is used only to send guide updates — never shared and never sold.</li>
+      <li data-i18n="priv4">The suggestion box asks for no name and no email address — just your suggestion. And if you would rather not write at all, the full guide works without contacting us.</li>
     </ul>
   </div>
 
-  <h3 class="sec-title" data-i18n="srcListT">విషయం వారీగా మూలాలు</h3>
+  <h3 class="sec-title" data-i18n="srcListT">Sources, fact by fact</h3>
   <div class="grid c2">
     <div class="card">
       <h3>Rooms &amp; tariffs</h3>
@@ -1761,6 +1784,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
         <li><b>December festival programme — Dhanurmasam begins 16 Dec, Adhyayanotsavams from 9 Dec, Chinna Sattumora 19 Dec, Srivari Golden Chariot procession 20 Dec (Vaikuntha Ekadasi day), Sri Swami Teertha Mukkoti &amp; Chakra Snanam 21 Dec, Pranaya Kalaha Mahotsavam 25 Dec, Pedda Sattumora 29 Dec:</b> <span class="tag tag-official">Official TTD</span> — TTD News press release, 30 Nov 2026, "IMPORTANT RELIGIOUS EVENTS IN TIRUMALA DURING DECEMBER" (<a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a>).</li>
         <li><b>1 Dec 2026:</b> TTD News 30 Nov 2026 December programme — Dhanurmasam 16 Dec confirmed, Adhyayanotsavams from 9 Dec, Chinna Sattumora 19 Dec, Golden Chariot 20 Dec, Swami Teertha Mukkoti and Chakra Snanam 21 Dec, Pranaya Kalaha Mahotsavam 25 Dec, Pedda Sattumora 29 Dec.</li>
         <li><b>Gita Jayanti (20 Dec), Datta Jayanti (23 Dec), the cancelled 24 Dec Pournami Garuda Seva:</b> <span class="tag tag-guide">Pilgrim guides</span> — TTD's official December programme (30 Nov 2026) does not mention them, so they stay tagged <span class="tag tag-unverified">Not verified</span> in the December section, as do the offline SSD counter status and the Swarna Ratham / Chakra Snanam exact timings (their dates are now confirmed).</li>
+        <li><b>Today's darshan status, 6 Dec 2026</b> (Sarva Darshan wait 18 hours, heavy rush, queue line outside at Silathoranam, 30 Vaikuntham Queue Complex compartments occupied), <b>5 Dec 2026 figures</b> (82,399 pilgrims had darshan · 32,166 tonsures · ₹3.86 crore hundi kanukalu · 4.47 lakh laddus sold · 2.34 lakh annaprasadam) and <b>Srivari Mettu footpath tokens for 6 Dec</b> (1,389 total — 389 at 12 PM, 500 at 2 PM, 500 at 3 PM; original Aadhaar required, scan at step 1,200): <span class="tag tag-official">Official TTD</span> — TTD News breaking news (<a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a>) and TTD's official Instagram @ttdevasthanams (5 Dec post); token details also on HinduTone's Tirumala page (all checked 6 Dec 2026).</li>
       </ul>
     </div>
     <div class="card">
@@ -1832,15 +1856,19 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     </div>
   </div>
 
-  <h3 class="sec-title" data-i18n="updSecT">అప్‌డేట్‌లు — కొత్త సమాచారం ఇక్కడే చేరుతుంది</h3>
+  <h3 class="sec-title" data-i18n="updSecT">Updates — new data is added right here</h3>
   <div class="note-dark">
-    <b data-i18n="updSecB">మేము కొత్త డేటాను కూడా ఇక్కడే అప్‌డేట్ చేస్తాము.</b>
-    <span data-i18n="updSecD">మార్పు ముందు అధికారిక పేజీపైనే ధృవీకరించబడుతుంది — అప్పుడే పాత సమాచారం తీసివేసి కొత్తది పెడతాము, "చివరిగా తనిఖీ చేసిన తేదీ" మారుతుంది. మార్పులు క్రింద జాబితా చేయబడతాయి.</span>
+    <b data-i18n="updSecB">We also update new data here.</b>
+    <span data-i18n="updSecD">A change is first verified on the official page itself — only then is the old information replaced, the "last checked" date updated, and the change listed below.</span>
   </div>
   <div class="grid c2">
     <div class="card">
       <h3>Latest changes</h3>
       <ul class="tight">
+        <li><b>8 Dec 2026 —</b> Koil Alwar Tirumanjanam at Srivari Temple on Tue 15 Dec, 6–10 AM (TTD, 7 Dec). VIP Break Darshan cancelled 15 Dec except protocol dignitaries; recommendation letters not accepted 14 Dec; Ashtadala Pada Padmaradhana Seva cancelled 15 Dec. All other December dates re-checked, unchanged.</li>
+        <li><b>6 Dec 2026 (evening) —</b> Today's status: Sarva Darshan (free darshan without SSD token) wait is 18 hours, rush Heavy, queue line outside at Silathoranam with 30 Vaikuntham Queue Complex compartments occupied. 5 Dec figures added: 82,399 pilgrims had darshan, 32,166 tonsures, ₹3.86 crore hundi kanukalu, 4.47 lakh laddus sold, 2.34 lakh annaprasadam. Srivari Mettu footpath tokens for 6 Dec: 1,389 total (389 at 12 PM · 500 at 2 PM · 500 at 3 PM) — free, first come first served, original Aadhaar required, scan at step 1,200 (TTD News, TTD Instagram, HinduTone).</li>
+        <li><b>6 Dec 2026 —</b> e-DIP registration for 20 &amp; 21 Dec SSD tokens is now closed (registration ended 5 Dec, 5 PM). Token allotment is tomorrow, 7 Dec, 3 PM. Donor quota opens 8 Dec, 10 AM. All other December dates re-checked, unchanged.</li>
+        <li><b>5 Dec 2026 —</b> Added Lakshmi Narasimha Swamy Abhishekam (6 Dec, 10 AM) and Divya Anugraha Homam suspended 20–29 Dec (TTD News, 2–3 Dec 2026). All other December dates re-checked, unchanged.</li>
         <li><b>2 Dec 2026:</b> ₹300 Special Entry Darshan tickets for 22–29 Dec are sold out (released 30 Nov 10 AM) — Srivani tickets were already sold out. e-DIP registration for 20 &amp; 21 Dec SSD tokens is open now (1 Dec 10 AM – 5 Dec 5 PM); tokens are allotted 7 Dec 3 PM. Donor quota opens 8 Dec 10 AM.</li>
         <li><b>29 Nov 2026:</b> Added "Every month — TTD quota releases" section (February 2027 schedule from TTD News, 14 Nov 2026; March 2027 expected, not yet announced).</li>
         <li><b>29 Nov 2026:</b> New section on the Home screen — "December 2026 — Vaikuntha Ekadasi &amp; token dates": the month's festival dates, TTD's ticket &amp; SSD token release schedule and the 20–21 Dec rules in one place, each item with its source; anything TTD has not announced yet is marked Not verified. A Mail button was also added beside "Send suggestion" in both suggestion boxes — it opens your mail app with your typed suggestion already filled in.</li>
@@ -1854,31 +1882,31 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       <span class="fresh" data-fresh>Checked 29 Nov 2026</span>
     </div>
     <div class="card sug-form">
-      <h3 data-i18n="sugT">సూచన ఇవ్వండి</h3>
+      <h3 data-i18n="sugT">Give a suggestion</h3>
       <form id="sug-form" name="suggestion-sources" method="POST" data-netlify="true">
         <input type="hidden" name="form-name" value="suggestion-sources" />
-        <label for="sug-text" data-i18n="sugL">మీ సూచన — ఏమి మార్చాలి, ఏమి చేర్చాలి?</label>
-        <textarea id="sug-text" name="suggestion" data-i18n-ph="sugPh" placeholder="ఇక్కడ వ్రాయండి…" required></textarea>
+        <label for="sug-text" data-i18n="sugL">Your suggestion — what should change, what should be added?</label>
+        <textarea id="sug-text" name="suggestion" data-i18n-ph="sugPh" placeholder="Write here…" required></textarea>
         <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px">
-          <button type="submit" class="btn-pill btn-gold" style="padding:10px 20px; font-size:.92rem" data-i18n="sugBtn">సూచన పంపండి</button>
-          <button type="button" class="btn-pill btn-mail" style="padding:10px 20px; font-size:.92rem" data-mail-btn data-i18n="mailBtn">మెయిల్</button>
+          <button type="submit" class="btn-pill btn-gold" style="padding:10px 20px; font-size:.92rem" data-i18n="sugBtn">Send suggestion</button>
+          <button type="button" class="btn-pill btn-mail" style="padding:10px 20px; font-size:.92rem" data-mail-btn data-i18n="mailBtn">Mail</button>
         </div>
-        <div class="form-done" id="sug-done"><b data-i18n="sugDoneT">ధన్యవాదాలు — మీ సూచన చేరింది.</b></div>
-        <div class="form-err" id="sug-err"><p><span data-i18n="formErrA">పంపలేకపోయాము — దయచేసి</span> <a class="mail-link" href="#" data-mail-sug>delta1here@gmail.com</a> <span data-i18n="formErrB">కు నేరుగా ఇమెయిల్ చేయండి.</span></p><button type="button" class="btn ghost" data-copy-mail data-i18n="copyMail">ఇమెయిల్ చిరునామా కాపీ చేయండి</button></div>
+        <div class="form-done" id="sug-done"><b data-i18n="sugDoneT">Thank you — your suggestion has reached us.</b></div>
+        <div class="form-err" id="sug-err"><p><span data-i18n="formErrA">Couldn't send — please email</span> <a class="mail-link" href="#" data-mail-sug>delta1here@gmail.com</a> <span data-i18n="formErrB">directly.</span></p><button type="button" class="btn ghost" data-copy-mail data-i18n="copyMail">Copy email address</button></div>
       </form>
-      <p class="meta" style="margin-top:10px" data-i18n="sugNote">ఇక్కడే వ్రాసి Send నొక్కండి — మీ సూచన ఈ పేజీ నుండే నేరుగా delta1here@gmail.com కు చేరుతుంది (ఉచిత Netlify Forms సేవ ద్వారా). ఇమెయిల్ యాప్ తెరుచుకోదు, ఏమీ కాపీ చేయాల్సిన పని లేదు.</p>
-      <p class="meta" style="margin-top:8px" data-i18n="sugPromise">మీ సూచన పక్కా తీసుకుంటాం — ప్రతి నెల 1వ రోజు అమలు చేస్తాం. మీరు కావాలంటే అప్పుడు చూడవచ్చు. ప్రతి సూచన అమలు చేయలేం కానీ, గరిష్ఠంగా చేయడానికి ప్రయత్నిస్తాం.</p>
-      <p class="meta" style="margin-top:8px"><span data-i18n="orMail">లేదా మీరే ఇమెయిల్ చేయండి:</span> <a class="mail-link" href="#" data-mail-sug style="font-size:.92rem">delta1here@gmail.com</a></p>
+      <p class="meta" style="margin-top:10px" data-i18n="sugNote">Write here and press Send — your suggestion reaches delta1here@gmail.com straight from this page (through the free Netlify Forms service). No email app opens and there is nothing to copy.</p>
+      <p class="meta" style="margin-top:8px" data-i18n="sugPromise">We will definitely take your suggestion — we implement suggestions on the 1st of every month. You can check back then. We can't implement every suggestion, but we try our best to do the maximum.</p>
+      <p class="meta" style="margin-top:8px"><span data-i18n="orMail">Or email us yourself:</span> <a class="mail-link" href="#" data-mail-sug style="font-size:.92rem">delta1here@gmail.com</a></p>
     </div>
   </div>
-  <p style="margin-top:14px"><button type="button" class="tell-us" data-open-sug data-i18n="tellUs2">ఏదైనా సమాచారం పాతదిగా అనిపిస్తే — మాకు చెప్పండి, మేము మళ్లీ ధృవీకరిస్తాము</button></p>
+  <p style="margin-top:14px"><button type="button" class="tell-us" data-open-sug data-i18n="tellUs2">Found something out of date? Tell us — we will re-verify it</button></p>
 </section>
 </main>
 
 <div class="helpline" aria-label="TTD helpline">
   <div class="bar">
-    <b data-i18n="helpT">TTD హెల్ప్‌లైన్ — 24×7, ఉచితం</b>
-    <span class="nums"><a href="tel:155257">155257</a> · <span data-i18n="helpV">విజిలెన్స్</span> <a href="tel:9866898630">9866898630</a></span>
+    <b data-i18n="helpT">TTD Helpline — 24×7, free</b>
+    <span class="nums"><a href="tel:155257">155257</a> · <span data-i18n="helpV">Vigilance</span> <a href="tel:9866898630">9866898630</a></span>
   </div>
 </div>
 
@@ -1890,55 +1918,55 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       <span style="top:62%; left:8%">designed by delta1here@gmail.com</span>
       <span style="top:84%; left:36%">designed by delta1here@gmail.com</span>
     </div>
-    <h3 data-i18n="footT">ఈ గైడ్ గురించి</h3>
-    <p data-i18n="footD">ఇది స్వతంత్ర, ఉచిత యాత్రికుల సమాచార పేజీ. ఇది TTD తో అనుబంధం లేదు, బుకింగ్‌లు, చెల్లింపులు లేదా విరాళాలు తీసుకోదు, సొంత దృశ్యాలను మాత్రమే వాడుతుంది — TTD ఫోటోలు లేదా లోగోలు లేవు, నిషేధిత ప్రదేశాల ఫోటోలు లేవు. సమయాలు, ధరలు, కోటాలు మారుతూ ఉంటాయి; ఇక్కడ రాసిన దానికంటే అధికారిక పోర్టలే ఎప్పుడూ గెలుస్తుంది. సమాచారం 29 నవంబర్ 2026 న తనిఖీ చేశారు. మూలాలు విభేదించిన చోట, ఆ విభేదం దాచకుండా పేజీపైనే చూపించారు.</p>
-    <p style="margin-top:10px"><button type="button" class="btn-pill btn-ghostlight" data-goto="sources" style="padding:8px 16px; font-size:.85rem" data-i18n="footSrcBtn">మూలాలు, అప్‌డేట్‌లు &amp; సూచనలు</button></p>
+    <h3 data-i18n="footT">About this guide</h3>
+    <p data-i18n="footD">An independent, free pilgrim-information page. It is not affiliated with TTD, takes no bookings, payments or donations, and uses its own visuals — no TTD photos or logos, and no photos of restricted places. Timings, prices and quotas change; the official portal always wins over anything written here. Facts were checked on 29 November 2026. Where sources disagreed, the disagreement is shown on the page rather than hidden.</p>
+    <p style="margin-top:10px"><button type="button" class="btn-pill btn-ghostlight" data-goto="sources" style="padding:8px 16px; font-size:.85rem" data-i18n="footSrcBtn">Sources, updates &amp; suggestions</button></p>
     <p class="designed-by">designed by delta1here@gmail.com</p>
-    <p class="foot-wm"><button type="button" class="foot-wm-btn" data-open-sug data-i18n="footSug">Ee website lo emanna change cheyali anukunte, suggestion ivvandi.</button></p>
-    <p class="foot-wm" data-i18n="footOff">Ee site chusaka, velle mundhu official sites ni kuda check chesukondi: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> · <a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a></p>
+    <p class="foot-wm"><button type="button" class="foot-wm-btn" data-open-sug data-i18n="footSug">Want any change in this website? Please give a suggestion.</button></p>
+    <p class="foot-wm" data-i18n="footOff">After seeing this site, please also check the official sites before you travel: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> · <a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a></p>
   </div>
 </footer>
 
 <nav class="bottomnav" aria-label="Screens">
   <button type="button" data-goto="home" aria-current="page">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5.5 10v10h13V10"/></svg>
-    <span class="lbl" data-i18n="navHome">హోమ్</span>
+    <span class="lbl" data-i18n="navHome">Home</span>
   </button>
   <button type="button" data-goto="rooms">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8"/><path d="M3 17h18"/><path d="M7 11V8a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/></svg>
-    <span class="lbl" data-i18n="navRooms">గదులు</span>
+    <span class="lbl" data-i18n="navRooms">Rooms</span>
   </button>
   <button type="button" data-goto="hill">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 4 21h16L12 3z"/><path d="M9.5 21v-4a2.5 2.5 0 0 1 5 0v4"/></svg>
-    <span class="lbl" data-i18n="navHill">కొండపై ఆలయాలు</span>
+    <span class="lbl" data-i18n="navHill">Hill Temples</span>
   </button>
   <button type="button" data-goto="town">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 21V10l8-6 8 6v11"/><path d="M2 21h20"/><path d="M10 21v-5h4v5"/></svg>
-    <span class="lbl" data-i18n="navTown">తిరుపతి ఆలయాలు</span>
+    <span class="lbl" data-i18n="navTown">Tirupati Temples</span>
   </button>
   <button type="button" data-goto="laddu">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 6c0-2 1-3 3-3"/></svg>
-    <span class="lbl" data-i18n="navLaddu">లడ్డూ</span>
+    <span class="lbl" data-i18n="navLaddu">Laddu</span>
   </button>
   <button type="button" data-goto="varaha">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21c-4 0-7-2.6-7-6 0-2 1.2-3.8 3-4.6C8.6 8 10.2 6.5 12 6c1.8.5 3.4 2 4 4.4 1.8.8 3 2.6 3 4.6 0 3.4-3 6-7 6z"/></svg>
-    <span class="lbl" data-i18n="navVaraha">వరాహ ముందు</span>
+    <span class="lbl" data-i18n="navVaraha">Varaha First</span>
   </button>
   <button type="button" data-goto="questions">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 0 1 12 7.8c1.4 0 2.5 1 2.5 2.2 0 1.7-2.4 2-2.4 3.5"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
-    <span class="lbl" data-i18n="navQuestions">ప్రశ్నలు</span>
+    <span class="lbl" data-i18n="navQuestions">Questions</span>
   </button>
   <button type="button" data-goto="sources">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
-    <span class="lbl" data-i18n="navSources">మూలాలు</span>
+    <span class="lbl" data-i18n="navSources">Sources</span>
   </button>
 </nav>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
-<script src="assets/lib-gsap-or-lenis.js"></script>
-<script src="assets/lib-maplibre.js"></script>
+<script src="assets/hatch-maps.js"></script>
+<script src="assets/map_helpers.js"></script>
 <script>
 (function(){
   "use strict";
@@ -2135,8 +2163,9 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   if (SCREENS.indexOf(startHash) >= 0 && startHash !== "home") showScreen(startHash);
 
   /* ================= language toggle (chrome + headings) =================
-     Verified fact text stays exactly as published; the toggle switches
-     navigation, headings and lead lines between Telugu and English. */
+     English is the page's default and its static text. The toggle switches
+     navigation, headings and lead lines between English and Telugu;
+     verified fact text stays exactly as published in both. */
   var I18N = {
     en: {
       brand: "Tirumala Pilgrim Guide",
@@ -2249,7 +2278,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       decLead: "Dates for this month only — Vaikuntha Ekadasi, when each ticket and token is released, and the special rules for 20–21 December. Every item is checked against TTD's announcements; anything TTD has not announced yet is marked Not verified.",
       decVET: "Vaikuntha Ekadasi — Sunday, 20 December 2026",
       decVED: "Ekadasi tithi: 19 Dec 10:09 PM – 20 Dec 8:14 PM. Vaikuntha Dwara Darshan runs for 10 days, 20–29 Dec 2026, for about 8.34 lakh devotees. The Vaikunta Dwaram opens only in this period.",
-      decAnnD: "Announced by TTD on 27 Nov 2026 · Checked 2 Dec 2026",
+      decAnnD: "Announced by TTD on 27 Nov 2026 · Checked 6 Dec 2026",
       decRulesT: "20–21 Dec — Ekadasi & Dwadasi rules",
       decRulesD: "On these two days, darshan is ONLY through SSD tokens allotted by the online e-DIP (lucky dip). There is NO Sarva Darshanam (general entry) and NO ₹300 Special Entry Darshan. VIP Break Darshan is cancelled, except for protocol dignitaries.",
       decRulesD2: "Registering for the e-DIP does NOT guarantee a token — only the names picked in the dip get one.",
@@ -2273,12 +2302,24 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       decO4: "Pournami Garuda Seva on 24 Dec will NOT be held this month — cancelled because of Adhyayanotsavam (reported by pilgrim guides).",
       decO9: "Pranaya Kalaha Mahotsavam — 25 December 2026 (TTD News, 30 Nov 2026).",
       decO10: "Pedda Sattumora — 29 December 2026 (TTD News, 30 Nov 2026).",
+      decO11: "Special Abhishekam to Sri Lakshmi Narasimha Swamy, First Ghat Road, Tirumala — 6 December 2026, 10 AM (Swathi Tirunakshatram). Official TTD — TTD News, 2 Dec 2026.",
+      decO12: "Sri Srinivasa Divya Anugraha Homam suspended 20–29 December 2026 — no tickets during Vaikuntha Dwara Darshan; the Homam will be performed privately (Ekantam). Official TTD — TTD News, 3 Dec 2026.",
+      decO13: "Koil Alwar Tirumanjanam at Srivari Temple, Tirumala — Tuesday 15 Dec 2026, 6–10 AM (temple cleansing before Vaikuntha Dwara Darshan). VIP Break Darshan cancelled on 15 Dec except protocol dignitaries; recommendation letters for VIP Break Darshan NOT accepted on 14 Dec; Ashtadala Pada Padmaradhana Seva also cancelled on 15 Dec. Source: TTD News, 7 Dec 2026.",
       decOtherN: "TTD's full December programme arrived on 30 Nov 2026 — but it does not mention Gita Jayanti, Datta Jayanti or the 24 Dec Pournami Garuda Seva, so those still carry the Not verified tag.",
       decBookD: "Book and register ONLY on the official portal — <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a> — never through agents. <span class=\"tag tag-official\">Official TTD</span>",
       decStillT: "Still to confirm",
       decS1: "Whether offline SSD token counters stay closed during 20–29 Dec — TTD has not said for 2026; in earlier years they stayed closed.",
       decS2: "Swarna Ratham (Golden Chariot, 20 Dec) and Chakra Snanam (21 Dec) dates are now confirmed — only the exact timings are still awaited from TTD.",
-      decChecked: "Checked 2 Dec 2026",
+      decChecked: "Checked 8 Dec 2026",
+      decTodayT: "Today's darshan status — 6 December 2026",
+      decTodayD: "<b>Sarva Darshan</b> (free darshan, without an SSD token) waiting time is now <b>18 hours</b>. Rush is <b>Heavy</b>. The queue line is outside at <b>Silathoranam</b> — <b>30 compartments</b> are occupied in the Vaikuntham Queue Complex.",
+      decTodaySrc: "TTD News (breaking news) & TTD's official Instagram @ttdevasthanams · Checked 6 Dec 2026 (evening)",
+      decYestT: "Yesterday's figures — 5 December 2026",
+      decY1: "Pilgrims who had darshan: <b>82,399</b>",
+      decY2: "Tonsures offered: <b>32,166</b>",
+      decY3: "Hundi kanukalu (offerings): <b>₹3.86 crore</b>",
+      decY4: "Laddu sale: <b>4.47 lakh</b>",
+      decY5: "Annaprasadam served to: <b>2.34 lakh</b>",
       monT: "Every month — TTD releases quotas for the next months",
       monLead: "TTD releases each month's darshan tickets, Arjitha Sevas and rooms about three months in advance. Each month's quota opens over several days, and each category has its own day and time — Arjitha Sevas first, then Virtual Sevas, Angapradakshinam, Srivani, then ₹300 Special Entry Darshan and rooms last. TTD announces the exact dates for the next month about two weeks before the releases begin (in TTD News). This section is updated every time TTD announces a new month's schedule.",
       monPat: "The 'about three months in advance' timing is the pattern seen month after month in TTD News announcements and pilgrim guides — an observed pattern, not a TTD guarantee.",
@@ -2323,17 +2364,276 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       monNote: "<b>Please note:</b> TTD announced these dates on 14 November 2026. Sometimes TTD changes a date afterwards — so please check the official TTD website again before you travel. We check TTD's announcements every day, and when a new update comes we try our best to update this page as soon as we can. We checked these dates on these official TTD sites: <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a> (TTD's official booking portal) and <a href=\"https://news.tirumala.org/\" target=\"_blank\" rel=\"noopener\">news.tirumala.org</a> (TTD News, where TTD publishes its announcements). Book only on the official portal."
     }
   };
-  var TE = {};
-  document.querySelectorAll("[data-i18n]").forEach(function(el){
-    TE[el.getAttribute("data-i18n")] = el.innerHTML;
-  });
-  var TE_PH = {}, EN_PH = {
+  /* English is the static default: the HTML above is written in English,
+     so the first paint is English. TE holds the Telugu strings for the
+     తెలుగు toggle — the exact text this page was first published with. */
+  var TE = {
+        "welKicker": "శ్రీ వేంకటేశ్వర స్వామి · తిరుమల",
+        "welTitle": "తిరుమల యాత్రికుల గైడ్",
+        "welP1": "ఈ గైడ్ పూర్తిగా ఉచితం — ఎంట్రీకి డబ్బు లేదు, ఇమెయిల్ అవసరం లేదు.",
+        "welP2": "ఇక్కడి సమాచారం అధికారిక వెబ్‌సైట్ల నుండి తీసుకున్నది — ప్రతి విషయానికి దాని మూలం పక్కనే ఉంటుంది.",
+        "welEnter": "గైడ్‌లోకి ప్రవేశించండి",
+        "welNote": "స్వతంత్ర గైడ్ — TTD తో అనుబంధం లేదు. ఇక్కడ బుకింగ్‌లు జరగవు.",
+        "updT": "కొత్త సమాచారం వచ్చినప్పుడు తెలియాలా?",
+        "updD": "మీ ఇమెయిల్ ఇక్కడే వ్రాసి Send నొక్కండి — అంతే. ఇమెయిల్ యాప్ తెరుచుకోదు, ఎక్కడికీ వెళ్లాల్సిన పని లేదు. మీ ఇమెయిల్ అప్‌డేట్‌ల కోసం మాత్రమే వాడతాము, ఎవరితోనూ పంచుకోము. ఇది పూర్తిగా ఐచ్ఛికం — గైడ్ ఎప్పుడూ ఉచితంగానే తెరుచుకుంటుంది.",
+        "updEmailL": "మీ ఇమెయిల్ చిరునామా",
+        "updBtn": "పంపండి",
+        "updLater": "వద్దు, ధన్యవాదాలు",
+        "updDoneT": "అయిపోయింది — మీరు జాబితాలో ఉన్నారు.",
+        "updDoneD": "కొత్త సమాచారం ధృవీకరించినప్పుడు మీకు ఇమెయిల్ చేస్తాము.",
+        "formErr": "పంపలేకపోయాము — దయచేసి delta1here@gmail.com కు నేరుగా ఇమెయిల్ చేయండి.",
+        "copyMail": "ఇమెయిల్ చిరునామా కాపీ చేయండి",
+        "orMail": "లేదా మీరే ఇమెయిల్ చేయండి:",
+        "sugPopT": "ఒక సూచన ఉందా?",
+        "sugCloseLine": "ఇప్పుడు మూసివేసినా పరవాలేదు — Sources స్క్రీన్‌లో మీ సూచన ఎప్పుడైనా ఇవ్వవచ్చు.",
+        "sugL": "మీ సూచన — ఏమి మార్చాలి, ఏమి చేర్చాలి?",
+        "sugSend": "సూచన పంపండి",
+        "mailBtn": "మెయిల్",
+        "sugNotNow": "ఇప్పుడు కాదు",
+        "sugDoneT": "ధన్యవాదాలు — మీ సూచన చేరింది.",
+        "formErrA": "పంపలేకపోయాము — దయచేసి",
+        "formErrB": "కు నేరుగా ఇమెయిల్ చేయండి.",
+        "sugPromise": "మీ సూచన పక్కా తీసుకుంటాం — ప్రతి నెల 1వ రోజు అమలు చేస్తాం. మీరు కావాలంటే అప్పుడు చూడవచ్చు. ప్రతి సూచన అమలు చేయలేం కానీ, గరిష్ఠంగా చేయడానికి ప్రయత్నిస్తాం.",
+        "brand": "తిరుమల యాత్రికుల గైడ్",
+        "heroKicker": "శ్రీ వేంకటేశ్వర స్వామి · తిరుమల",
+        "heroTitle": "తిరుమల యాత్రికుల గైడ్",
+        "heroSub": "ప్రయాణానికి ముందే మీ దర్శనం ప్లాన్ చేసుకోండి — గదులు, ఆలయ సమయాలు, లడ్డూ ధరలు, సరైన దర్శన క్రమం, సులభమైన మాటల్లో.",
+        "btnRoom": "గది వెతకండి",
+        "btnVaraha": "వరాహ స్వామి ముందు ఎందుకు?",
+        "btnPortal": "అధికారిక TTD పోర్టల్ ↗",
+        "checked": "సమాచారం తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026",
+        "disclaimer": "స్వతంత్ర గైడ్ — TTD తో అనుబంధం లేదు.",
+        "homeIntro": "ఇది స్వతంత్ర యాత్రికుల గైడ్ — ఇది TTD వెబ్‌సైట్ కాదు, ఇక్కడ బుకింగ్‌లు లేదా చెల్లింపులు జరగవు. ప్రతి విషయం దాని మూలంతో ఉంటుంది: అధికారిక TTD లేదా యాత్రికుల గైడ్‌లు. మూలాలు విభేదిస్తే, మేము ఊహించకుండా అదే చెబుతాము.",
+        "wHillT": "కొండపై — తిరుమల",
+        "wHillD": "ప్రధాన ఆలయం దాదాపు రోజంతా తెరిచి ఉంటుంది (సుమారు 2:30 AM–1:30 AM). వరాహ స్వామి: 5:30 AM–12:00 PM, 5:00–9:00 PM.",
+        "wTownT": "క్రింద — తిరుపతి పట్టణం",
+        "wTownD": "గోవిందరాజ స్వామి: 5:00 AM–9:00 PM. పద్మావతి అమ్మవారు, తిరుచానూరు: ఉదయం ~5:00 నుండి రాత్రి ~9:30 వరకు.",
+        "decT": "డిసెంబర్ 2026 — వైకుంఠ ఏకాదశి &amp; టోకెన్ తేదీలు",
+        "decLead": "ఈ నెలకు మాత్రమే సంబంధించిన తేదీలు — వైకుంఠ ఏకాదశి, ప్రతి టిక్కెట్, టోకెన్ ఎప్పుడు విడుదలవుతాయి, డిసెంబర్ 20–21 ప్రత్యేక నియమాలు. ప్రతి విషయం TTD ప్రకటనలతో తనిఖీ చేయబడింది; TTD ఇంకా ప్రకటించనివి \"ధృవీకరించలేదు\" అని గుర్తించాం.",
+        "decNote": "<b>గమనిక:</b> ఈ తేదీలను TTD 27 నవంబర్ 2026 న ప్రకటించింది. కొన్నిసార్లు TTD తరువాత తేదీ మార్చవచ్చు — మీరు వెళ్లే ముందు అధికారిక TTD వెబ్‌సైట్‌లో మళ్లీ చూసుకోండి. మేము ప్రతి రోజూ TTD ప్రకటనలు తనిఖీ చేస్తాము, కొత్త అప్‌డేట్ వస్తే ఈ పేజీని వీలైనంత త్వరగా అప్‌డేట్ చేయడానికి గరిష్ఠంగా ప్రయత్నిస్తాము. మేము ఈ తేదీలను ఈ అధికారిక TTD సైట్లలో చూశాము: <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a> (TTD అధికారిక బుకింగ్ పోర్టల్) మరియు <a href=\"https://news.tirumala.org/\" target=\"_blank\" rel=\"noopener\">news.tirumala.org</a> (TTD న్యూస్ — TTD తన ప్రకటనలు ప్రచురించే సైట్). బుకింగ్ కోసం అధికారిక పోర్టల్‌లో మాత్రమే చేయండి.",
+        "decTodayT": "నేటి దర్శన స్థితి — 6 డిసెంబర్ 2026",
+        "decTodayD": "<b>సర్వ దర్శనం</b> (SSD టోకెన్ లేకుండా ఉచిత దర్శనం) వేచి ఉండే సమయం ఇప్పుడు <b>18 గంటలు</b>. రద్దీ <b>ఎక్కువ (Heavy)</b>. క్యూ లైన్ <b>శిలాతోరణం</b> వద్ద బయటకు వచ్చింది — వైకుంఠం క్యూ కాంప్లెక్స్‌లో <b>30 కంపార్ట్‌మెంట్లు</b> నిండిపోయాయి.",
+        "decTodaySrc": "TTD న్యూస్ (బ్రేకింగ్ న్యూస్) &amp; TTD అధికారిక ఇన్‌స్టాగ్రామ్ @ttdevasthanams · తనిఖీ: 6 డిసెంబర్ 2026 (సాయంత్రం)",
+        "decYestT": "నిన్నటి గణాంకాలు — 5 డిసెంబర్ 2026",
+        "decY1": "దర్శనం చేసుకున్న భక్తులు: <b>82,399</b>",
+        "decY2": "తలనీలాలు సమర్పించినవారు: <b>32,166</b>",
+        "decY3": "హుండీ కానుకలు: <b>₹3.86 కోట్లు</b>",
+        "decY4": "లడ్డూ అమ్మకం: <b>4.47 లక్షలు</b>",
+        "decY5": "అన్నప్రసాదం అందుకున్నవారు: <b>2.34 లక్షలు</b>",
+        "decVET": "వైకుంఠ ఏకాదశి — ఆదివారం, 20 డిసెంబర్ 2026",
+        "decVED": "ఏకాదశి తిథి: 19 డిసెంబర్ రాత్రి 10:09 – 20 డిసెంబర్ రాత్రి 8:14. వైకుంఠ ద్వార దర్శనం 10 రోజులు, 20–29 డిసెంబర్ 2026 — సుమారు 8.34 లక్షల భక్తుల కోసం. వైకుంఠ ద్వారం ఈ సమయంలో మాత్రమే తెరుచుకుంటుంది.",
+        "decAnnD": "TTD 27 నవంబర్ 2026 న ప్రకటించింది · తనిఖీ: 6 డిసెంబర్ 2026",
+        "decRulesT": "20–21 డిసెంబర్ — ఏకాదశి &amp; ద్వాదశి నియమాలు",
+        "decRulesD": "ఈ రెండు రోజుల్లో దర్శనం కేవలం ఆన్‌లైన్ e-DIP (లక్కీ డిప్) ద్వారా కేటాయించిన SSD టోకెన్లతో మాత్రమే. సర్వ దర్శనం (సాధారణ ప్రవేశం) లేదు, ₹300 ప్రత్యేక ప్రవేశ దర్శనం లేదు. ప్రోటోకాల్ ప్రముఖులు తప్ప VIP బ్రేక్ దర్శనం రద్దు.",
+        "decRulesD2": "e-DIP లో నమోదు చేసుకుంటే టోకెన్ ఖాయం కాదు — డిప్‌లో ఎంపికైన వారికి మాత్రమే టోకెన్ వస్తుంది.",
+        "decSchedT": "టిక్కెట్లు &amp; టోకెన్ల విడుదల షెడ్యూల్",
+        "decThDate": "తేదీ &amp; సమయం",
+        "decThWhat": "ఏమి విడుదలవుతుంది",
+        "decR1D": "28 నవంబర్ · ఉదయం 10:00",
+        "decR1W": "శ్రీవాణి (VIP బ్రేక్) దర్శన టిక్కెట్లు — ఇవి అయిపోయాయని గైడ్ సైట్లు చెబుతున్నాయి",
+        "decR2D": "30 నవంబర్ · ఉదయం 10:00",
+        "decR2W": "₹300 ప్రత్యేక ప్రవేశ దర్శన టిక్కెట్లు — ఇవి అయిపోయాయని గైడ్ సైట్లు చెబుతున్నాయి",
+        "decR3D": "1 డిసెంబర్ ఉదయం 10:00 – 5 డిసెంబర్ సాయంత్రం 5:00",
+        "decR3W": "SSD టోకెన్ల కోసం e-DIP నమోదు — 20 &amp; 21 డిసెంబర్ కోసం మాత్రమే",
+        "decR4D": "7 డిసెంబర్ · మధ్యాహ్నం 3:00",
+        "decR4W": "e-DIP ద్వారా SSD టోకెన్ కేటాయింపు",
+        "decR5D": "8 డిసెంబర్ · ఉదయం 10:00",
+        "decR5W": "దాతల దర్శన కోటా టిక్కెట్లు",
+        "dec2229T": "22–29 డిసెంబర్ — మిగిలిన ద్వార దర్శన రోజులు",
+        "dec2229D": "సర్వ దర్శనం (సాధారణ ప్రవేశం) తెరిచి ఉంటుంది. 22–29 డిసెంబర్ కోసం ₹300 ప్రత్యేక ప్రవేశ దర్శన టిక్కెట్లు అయిపోయాయి (30 నవంబర్ ఉదయం 10:00 విడుదల).",
+        "decOtherT": "డిసెంబర్‌లోని ఇతర తేదీలు",
+        "decO1": "శ్రీ పద్మావతి అమ్మవారి కార్తీక బ్రహ్మోత్సవాలు, తిరుచానూరు: 6–14 డిసెంబర్ 2026 — TTD ధృవీకరించింది (బుక్‌లెట్ 21 నవంబర్ 2026 న విడుదలైంది; TTD న్యూస్ పత్రికా ప్రకటనలు 21–28 నవంబర్ 2026). ఉత్సవానికి ముందు: కోయిల్ ఆళ్వార్ తిరుమంజనం 1 డిసెంబర్; లక్ష కుంకుమార్చన, అంకురార్పణం 5 డిసెంబర్. ముగింపు రోజు పంచమీ తీర్థం 14 డిసెంబర్.",
+        "decO5": "అధ్యయనోత్సవాలు 9 డిసెంబర్ 2026 న మొదలవుతాయి (TTD న్యూస్, 30 నవంబర్ 2026).",
+        "decO2": "ధనుర్మాసం 16 డిసెంబర్ 2026 న మొదలవుతుంది (TTD న్యూస్, 30 నవంబర్ 2026).",
+        "decO6": "చిన్న సత్తుమోర — 19 డిసెంబర్ 2026 (TTD న్యూస్, 30 నవంబర్ 2026).",
+        "decO7": "శ్రీవారి స్వర్ణ రథం ఊరేగింపు — 20 డిసెంబర్ 2026, వైకుంఠ ఏకాదశి రోజున (TTD న్యూస్, 30 నవంబర్ 2026).",
+        "decO3": "గీతా జయంతి — 20 డిసెంబర్ · దత్త జయంతి — 23 డిసెంబర్ (యాత్రికుల గైడ్‌లు చెబుతున్నాయి).",
+        "decO8": "శ్రీ స్వామి తీర్థ ముక్కోటి, చక్ర స్నానం — 21 డిసెంబర్ 2026 (TTD న్యూస్, 30 నవంబర్ 2026).",
+        "decO4": "24 డిసెంబర్ పౌర్ణమి గరుడ సేవ ఈ నెల జరగదు — అధ్యయనోత్సవం వల్ల రద్దు (యాత్రికుల గైడ్‌లు చెబుతున్నాయి).",
+        "decO9": "ప్రణయ కలహ మహోత్సవం — 25 డిసెంబర్ 2026 (TTD న్యూస్, 30 నవంబర్ 2026).",
+        "decO10": "పెద్ద సత్తుమోర — 29 డిసెంబర్ 2026 (TTD న్యూస్, 30 నవంబర్ 2026).",
+        "decO11": "శ్రీ లక్ష్మీనరసింహస్వామి వారికి ప్రత్యేక అభిషేకం — మొదటి ఘాట్ రోడ్డు, తిరుమల — 6 డిసెంబర్ 2026, ఉదయం 10 గంటలు (స్వాతి తిరునక్షత్రం). Official TTD — TTD News, 2 Dec 2026.",
+        "decO12": "శ్రీ శ్రీనివాస దివ్య అనుగ్రహ హోమం 20–29 డిసెంబర్ 2026 వరకు నిలిపివేత — ఈ రోజుల్లో టికెట్లు లేవు; హోమం ఏకాంతంగా జరుగుతుంది. Official TTD — TTD News, 3 Dec 2026.",
+        "decO13": "శ్రీవారి ఆలయం, తిరుమలలో కోయిల్ ఆళ్వార్ తిరుమంజనం — మంగళవారం 15 డిసెంబర్ 2026, ఉదయం 6–10 గంటలు (వైకుంఠ ద్వార దర్శనానికి ముందు ఆలయ శుద్ధి). 15 డిసెంబర్ న VIP బ్రేక్ దర్శనం రద్దు — ప్రోటోకాల్ ప్రముఖులకు మాత్రమే మినహాయింపు; VIP బ్రేక్ దర్శనం కోసం సిఫార్సు లేఖలు 14 డిసెంబర్ న స్వీకరించరు; అష్టదళ పాద పద్మారాధన సేవ కూడా 15 డిసెంబర్ న రద్దు. మూలం: TTD News, 7 Dec 2026.",
+        "decOtherN": "TTD పూర్తి డిసెంబర్ కార్యక్రమం 30 నవంబర్ 2026 న వచ్చింది — కానీ అందులో గీతా జయంతి, దత్త జయంతి, 24 డిసెంబర్ పౌర్ణమి గరుడ సేవ గురించి ప్రస్తావన లేదు, అందుకే వాటిపై ఇంకా \"ధృవీకరించలేదు\" గుర్తు ఉంది.",
+        "decBookD": "బుకింగ్, నమోదు కేవలం అధికారిక పోర్టల్‌లోనే — <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a> — ఏజెంట్ల ద్వారా ఎప్పుడూ చేయవద్దు. <span class=\"tag tag-official\">Official TTD</span>",
+        "decStillT": "ఇంకా ధృవీకరించాల్సినవి",
+        "decS1": "20–29 డిసెంబర్‌లో ఆఫ్‌లైన్ SSD టోకెన్ కౌంటర్లు మూసివేస్తారా — 2026 గురించి TTD ఇంకా చెప్పలేదు; గత సంవత్సరాల్లో అవి మూసివే ఉండేవి.",
+        "decS2": "స్వర్ణ రథం (20 డిసెంబర్), చక్ర స్నానం (21 డిసెంబర్) తేదీలు ఇప్పుడు ధృవీకరించబడ్డాయి — ఖచ్చితమైన సమయాలు మాత్రమే TTD నుండి రావాలి.",
+        "decChecked": "తనిఖీ చేసిన తేదీ: 8 డిసెంబర్ 2026",
+        "monT": "ప్రతి నెల — TTD కొత్త కోటా విడుదల చేస్తుంది",
+        "monLead": "TTD ప్రతి నెల దర్శన టిక్కెట్లు, ఆర్జిత సేవలు, గదులను సుమారు మూడు నెలల ముందే విడుదల చేస్తుంది. ఒక నెల కోటా కొన్ని రోజుల పాటు తెరుచుకుంటుంది — ప్రతి విభాగానికి దాని సొంత రోజు, సమయం ఉంటాయి: ముందు ఆర్జిత సేవలు, తరువాత వర్చువల్ సేవలు, అంగప్రదక్షిణం, శ్రీవాణి, చివరగా ₹300 ప్రత్యేక ప్రవేశ దర్శనం, గదులు. వచ్చే నెల ఖచ్చితమైన తేదీలను TTD విడుదలలు మొదలవడానికి సుమారు రెండు వారాల ముందు TTD న్యూస్‌లో ప్రకటిస్తుంది. TTD కొత్త నెల షెడ్యూల్ ప్రకటించిన ప్రతిసారీ ఈ విభాగం అప్‌డేట్ అవుతుంది.",
+        "monPat": "\"సుమారు మూడు నెలల ముందు\" అనేది నెల నెలా కనిపించే పద్ధతి — TTD News ప్రకటనలు, యాత్రికుల గైడ్‌ల ప్రకారం; ఇది TTD ఇచ్చిన హామీ కాదు.",
+        "monNote": "<b>గమనిక:</b> ఈ తేదీలను TTD 14 నవంబర్ 2026 న ప్రకటించింది. కొన్నిసార్లు TTD తరువాత తేదీ మార్చవచ్చు — మీరు వెళ్లే ముందు అధికారిక TTD వెబ్‌సైట్‌లో మళ్లీ చూసుకోండి. మేము ప్రతి రోజూ TTD ప్రకటనలు తనిఖీ చేస్తాము, కొత్త అప్‌డేట్ వస్తే ఈ పేజీని వీలైనంత త్వరగా అప్‌డేట్ చేయడానికి గరిష్ఠంగా ప్రయత్నిస్తాము. మేము ఈ తేదీలను ఈ అధికారిక TTD సైట్లలో చూశాము: <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a> (TTD అధికారిక బుకింగ్ పోర్టల్) మరియు <a href=\"https://news.tirumala.org/\" target=\"_blank\" rel=\"noopener\">news.tirumala.org</a> (TTD న్యూస్ — TTD తన ప్రకటనలు ప్రచురించే సైట్). బుకింగ్ కోసం అధికారిక పోర్టల్‌లో మాత్రమే చేయండి.",
+        "monFebT": "తాజా విడుదల — ఫిబ్రవరి 2027 కోటా",
+        "monReleased": "విడుదలైంది — అధికారిక పోర్టల్‌లో బుకింగ్ ఇప్పుడు తెరిచి ఉంది",
+        "monThDate": "తేదీ",
+        "monThTime": "సమయం (IST)",
+        "monThWhat": "ఏమి తెరుచుకుంది",
+        "monR1D": "18 నవంబర్",
+        "monR1Tm": "ఉదయం 10:00",
+        "monR1W": "ఆర్జిత సేవ e-DIP (లక్కీ డిప్) నమోదు మొదలైంది: సుప్రభాతం, తోమాల, అర్చన, అష్టదళ పాద పద్మారాధన సేవలు. నమోదు 20 నవంబర్ ఉదయం 10:00 కు ముగిసింది. డిప్‌లో ఎంపికైన భక్తులు ఖాయం చేసుకోవడానికి 20–22 నవంబర్ మధ్యాహ్నం 12:00 లోపు చెల్లించాలి.",
+        "monR2D": "21 నవంబర్",
+        "monR2Tm": "ఉదయం 10:00",
+        "monR2W": "కల్యాణోత్సవం, ఊంజల్ సేవ, ఆర్జిత బ్రహ్మోత్సవం, సహస్ర దీపాలంకార సేవ (మరియు పుష్పయాగం)",
+        "monR3D": "21 నవంబర్",
+        "monR3Tm": "మధ్యాహ్నం 3:00",
+        "monR3W": "వర్చువల్ సేవలు, వాటికి అనుబంధ దర్శన స్లాట్లు",
+        "monR4D": "23 నవంబర్",
+        "monR4Tm": "ఉదయం 10:00",
+        "monR4W": "అంగప్రదక్షిణం టోకెన్లు",
+        "monR5D": "23 నవంబర్",
+        "monR5Tm": "ఉదయం 11:00",
+        "monR5W": "శ్రీవాణి ట్రస్ట్ దర్శన టిక్కెట్లు",
+        "monR6D": "23 నవంబర్",
+        "monR6Tm": "మధ్యాహ్నం 3:00",
+        "monR6W": "వృద్ధులు, దివ్యాంగులు, దీర్ఘకాలిక అనారోగ్యం ఉన్న భక్తులకు ఉచిత ప్రత్యేక దర్శనం",
+        "monR7D": "24 నవంబర్",
+        "monR7Tm": "ఉదయం 10:00",
+        "monR7W": "₹300 ప్రత్యేక ప్రవేశ దర్శన టిక్కెట్లు",
+        "monR8D": "24 నవంబర్",
+        "monR8Tm": "మధ్యాహ్నం 3:00",
+        "monR8W": "తిరుమల, తిరుపతిలో వసతి (గదులు)",
+        "monFebSrc": "TTD న్యూస్ — 14 నవంబర్ 2026 న ప్రకటించింది; విడుదల 18–24 నవంబర్ 2026 · తనిఖీ: 29 నవంబర్ 2026",
+        "monBook": "ఫిబ్రవరి 2027 కోటా బుకింగ్ ఇప్పుడు తెరిచి ఉంది — అధికారిక పోర్టల్‌లోనే బుక్ చేయండి: <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a>",
+        "monCatsT": "ప్రతి నెల TTD ఏమి విడుదల చేస్తుంది",
+        "monC1": "ఆర్జిత సేవ e-DIP — సుప్రభాతం, తోమాల, అర్చన, అష్టదళ పాద పద్మారాధన",
+        "monC2": "కల్యాణోత్సవం, ఊంజల్ సేవ, ఆర్జిత బ్రహ్మోత్సవం, సహస్ర దీపాలంకార సేవ, పుష్పయాగం",
+        "monC3": "వర్చువల్ సేవలు",
+        "monC4": "అంగప్రదక్షిణం టోకెన్లు",
+        "monC5": "శ్రీవాణి ట్రస్ట్ దర్శనం",
+        "monC6": "ఉచిత ప్రత్యేక దర్శనం — వృద్ధులు, దివ్యాంగులు, దీర్ఘకాలిక అనారోగ్యం ఉన్నవారు",
+        "monC7": "₹300 ప్రత్యేక ప్రవేశ దర్శనం",
+        "monC8": "తిరుమల, తిరుపతిలో గదులు",
+        "monCatsN": "ప్రత్యేక విడుదలలు (వైకుంఠ ఏకాదశి షెడ్యూల్ వంటివి) విడిగా ప్రకటిస్తారు — పైన ఉన్న డిసెంబర్ 2026 విభాగంలో చూడండి.",
+        "monNextT": "తదుపరి అంచనా విడుదల — మార్చి 2027 కోటా",
+        "monNextD": "TTD దీన్ని ఇంకా ప్రకటించలేదు. సాధారణ పద్ధతి ప్రకారం సుమారు 18–24 డిసెంబర్ 2026 మధ్య వస్తుందని అంచనా — సుమారు మూడు నెలల ముందు, అదే తరహా రోజుల్లో.",
+        "monNextTag": "అంచనా మాత్రమే — TTD ప్రకటించాలి.",
+        "monNextU": "TTD ప్రకటించిన రోజే ఈ విభాగం అప్‌డేట్ అవుతుంది — మా రోజువారీ తనిఖీ దాని కోసం చూస్తూనే ఉంటుంది.",
+        "monTip": "<b>చిట్కా:</b> కొన్ని రోజుల ముందే <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a> లో మీ TTD ఖాతాను సృష్టించి, పరీక్షించుకోండి — విడుదల రోజు పోర్టల్‌లో రద్దీ ఎక్కువగా ఉంటుంది, ప్రసిద్ధ రోజుల కోటా నిమిషాల్లోనే అయిపోతుంది. <span class=\"tag tag-guide\">Pilgrim guides</span>",
+        "monChecked": "తనిఖీ చేసిన తేదీ: 29 నవంబర్ 2026",
+        "explore": "గైడ్‌ను చూడండి",
+        "navRooms": "గదులు",
+        "qRoomsD": "ఉచిత హాళ్లు, చెల్లింపు గదులు, మ్యాప్ పిన్‌లు",
+        "navHill": "కొండపై ఆలయాలు",
+        "qHillD": "ప్రధాన ఆలయం, తీర్థాలు, సమయాలు",
+        "navTown": "తిరుపతి ఆలయాలు",
+        "qTownD": "పద్మావతి, గోవిందరాజ, కపిలేశ్వర &amp; మరిన్ని",
+        "navLaddu": "లడ్డూ",
+        "qLadduD": "ధరలు, ఎన్ని తీసుకెళ్లవచ్చు, కౌంటర్లు",
+        "navVaraha": "వరాహ ముందు",
+        "qVarahaD": "కథ, తెలుగు &amp; ఇంగ్లీషు వీడియోలు",
+        "qQuesT": "ప్రశ్నలు (30)",
+        "qQuesD": "30 ప్రశ్నలు, నియమాలు, భద్రత",
+        "navSources": "మూలాలు",
+        "qSrcD": "ప్రతి విషయం ఎక్కడి నుండి వచ్చింది, అప్‌డేట్‌లు, సూచనలు",
+        "qHelpD": "TTD హెల్ప్‌లైన్ — 24×7, ఉచితం",
+        "knowFirst": "ముందు తెలుసుకోవాల్సినవి",
+        "f1t": "వరాహ స్వామి ముందు",
+        "f1d": "TTD యే చెబుతుంది: స్వామి పుష్కరిణిలో స్నానం చేసి, వరాహ స్వామిని దర్శించి, తరువాత వేంకటేశ్వరుని దర్శనానికి వెళ్లండి. ఆలయం మధ్యాహ్నం 12–5 వరకు మూసివేస్తారు.",
+        "f2t": "ఉచిత దర్శన వేచి ఉండే సమయం",
+        "f2d": "సర్వ దర్శనం ఉచితం — సాధారణ రోజుల్లో దాదాపు 18 గంటలు, రద్దీ రోజుల్లో 20 గంటలు వేచి ఉండాలి. క్యూలో ఉచిత భోజనం, పాలు, వైద్యం ఉంటాయి.",
+        "f3t": "గదులు 24 గంటలు మాత్రమే",
+        "f3d": "కొండపై ప్రైవేట్ హోటళ్లు లేవు — TTD గదులు, ఉచిత హాళ్లు మాత్రమే. CRO ఉదయం 5 గంటలకు తెరుస్తారు. ఒక గది రోజు = కేటాయింపు నుండి 24 గంటలు.",
+        "f4t": "నకిలీ వెబ్‌సైట్ల జాగ్రత్త",
+        "f4d": "బుకింగ్ చేయాల్సింది ఒక్క చోటే: ttdevasthanams.ap.gov.in. TTD ఏ ఏజెంట్‌ను, ప్రైవేట్ వెబ్‌సైట్‌ను లేదా WhatsApp గ్రూప్‌ను అధికారం ఇవ్వలేదు.",
+        "safeT": "సురక్షితంగా ఉండండి.",
+        "safeD": "టిక్కెట్లు, గదులు లేదా లడ్డూ కోసం డబ్బు తీసుకునే నకిలీ సైట్లు చాలా ఉన్నాయి. అధికారిక పోర్టల్‌లోనే బుక్ చేయండి, లేదా 155257 కు కాల్ చేయండి. పూర్తి భద్రతా జాబితా ప్రశ్నల స్క్రీన్ చివర ఉంది.",
+        "safeBtn": "భద్రతా వివరాలు చూడండి",
+        "roomsTitle": "గదులు — ఉచిత &amp; చెల్లింపు",
+        "roomsSub": "కొండపై ప్రైవేట్ హోటళ్లు లేవు — TTD గదులు, ఉచిత యాత్రికుల హాళ్లు, కొన్ని మఠం గదులు మాత్రమే. ప్రైవేట్ హోటళ్లు అన్నీ తిరుపతి పట్టణంలోనే ఉన్నాయి.",
+        "mapTitle": "మ్యాప్ — పిన్ నొక్కండి, అక్కడికే వెళ్లండి",
+        "mapLead": "ప్రతి నంబర్ పిన్ పక్క జాబితాతో సరిపోతుంది. వరుసను నొక్కితే మ్యాప్‌లో కనిపిస్తుంది, లేదా Directions నొక్కితే Google Maps లో ఆ ప్రదేశం తెరుచుకుంటుంది.",
+        "chipAll": "అన్నీ",
+        "chipFree": "ఉచితం",
+        "chipPaid": "చెల్లింపు",
+        "chipTemple": "ఆలయాలు",
+        "chipFacility": "సదుపాయాలు",
+        "legFree": "ఉచిత వసతి / ఆలయం",
+        "legPaid": "చెల్లింపు గదులు",
+        "mapHill": "కొండపై — తిరుమల",
+        "mapTown": "తిరుపతి పట్టణం &amp; చుట్టుపక్కల",
+        "freeTitle": "ఉచిత వసతి — యాత్రికుల హాళ్లు (PAC)",
+        "paidHillTitle": "కొండపై చెల్లింపు గదులు — TTD అతిథి గృహాలు",
+        "facTitle": "సదుపాయాలు — ప్రతిదానికీ స్థలం",
+        "facLead": "గుండు (టాన్షర్), పార్కింగ్, సామాను కౌంటర్లు, మొబైల్ డిపాజిట్ — ప్రతిదీ ఎక్కడ ఉందో, Google Maps లింక్‌తో. ధృవీకరించలేనివి అలాగే గుర్తించాం.",
+        "kkTitle": "కళ్యాణ కట్టా సమయాలు — అధికారిక పట్టిక",
+        "parkTitle": "పార్కింగ్ ప్రాంతాలు — రోజువారీగా మారుతాయి",
+        "lugTitle": "సామాను &amp; లాకర్లు — ఎక్కడ ఇవ్వాలి, ఎక్కడ తీసుకోవాలి",
+        "mobTitle": "మొబైల్ డిపాజిట్ కౌంటర్లు — గైడ్‌లు చెప్పినవి",
+        "hillTitle": "కొండపై ఆలయాలు &amp; తీర్థాలు",
+        "hillSub": "ప్రధాన ఆలయం, దాని పక్కనున్న రెండు చిన్న ఆలయాలు, తిరుమల చుట్టూ అడవిలోని తీర్థాలు.",
+        "sevaTitle": "సేవలు &amp; ప్రత్యేక దర్శనాలు — చాలా మందికి తెలియనివి",
+        "sevaLead": "రోజువారీ దర్శనం దాటి, TTD వారానికోసారి జరిగే సేవలకు, ఉదయం సేవలకు టిక్కెట్లు విడుదల చేస్తుంది — చాలా మంది యాత్రికులకు ఇవి ఉన్నాయనే తెలియదు. అన్నీ అధికారిక పోర్టల్‌లోనే బుక్ చేయాలి; కొన్ని నెలవారీ కోటాలో, కొన్ని e-DIP (లక్కీ డిప్) లో వస్తాయి. ధరలు, సమయాలు TTD మారుస్తూ ఉంటుంది — బుక్ చేసేటప్పుడు పోర్టల్‌లో మళ్లీ చూడండి.",
+        "freeHillTitle": "కొండపై ఉచిత సేవలు — TTD ప్రతి యాత్రికుడికీ ఇచ్చేవి",
+        "freeHillLead": "కొండపై చాలా సదుపాయాలు పూర్తిగా ఉచితం — కానీ ఎక్కడ, ఎప్పుడు, ఎలా వాడాలో తెలియక చాలా మంది వాటిని వదిలేస్తారు. ఇక్కడ ఒక్కోదానికీ స్థలం, సమయం, పద్ధతి ఇచ్చాం.",
+        "theerthamTitle": "తీర్థాలు &amp; పవిత్ర స్థలాలు — పగటిపూట, అన్నీ ఉచితం",
+        "townTitle": "తిరుపతి &amp; చుట్టుపక్కల ఆలయాలు",
+        "townSub": "పట్టణంలో, కొండ దిగువన — చాలా మంది యాత్రికులు కొండ యాత్రతో కలిపి వీటిని దర్శిస్తారు. TTD ఆలయాల్లో సంప్రదాయ వస్త్రధారణ వర్తిస్తుంది; ఫోన్లు, కెమెరాలు బయటే ఉంచాలి.",
+        "ladduTitle": "లడ్డూ ప్రసాదం — ధరలు",
+        "ladduSub": "ముందు ఒక అధికారిక విషయం: ₹300 స్పెషల్ ఎంట్రీ దర్శన టిక్కెట్‌తో 1 లడ్డూ ఉచితం, టిక్కెట్‌తో పాటు మరో 4 లడ్డూలు ₹200 కు (ఒక్కోటి ₹50) బుక్ చేసుకోవచ్చు.",
+        "ladduWarnT": "జాగ్రత్త:",
+        "ladduWarnD": "లడ్డూ లేదా టిక్కెట్లు అమ్మే అధికారం TTD ఏ ఏజెంట్‌కు, వెబ్‌సైట్‌కు లేదా యాప్‌కు ఇవ్వలేదు.",
+        "tellUs": "ఏదైనా పాతదిగా అనిపిస్తే చెప్పండి",
+        "varahaTitle": "ముందు వరాహ స్వామి, తరువాత గోవిందుడు",
+        "varahaSub": "TTD యే యాత్రికులను అనుసరించమని చెప్పే క్రమం ఇది. కొన్ని నిమిషాలే పడుతుంది — వరాహ ఆలయం ప్రధాన ఆలయం పక్కనే ఉంటుంది.",
+        "step1t": "స్వామి పుష్కరిణిలో స్నానం",
+        "step1d": "ప్రధాన ఆలయం పక్కనున్న పవిత్ర కొలను. సాధారణ స్నానం ఉదయం 6:00 నుండి.",
+        "step2t": "శ్రీ భూ వరాహ స్వామి దర్శనం",
+        "step2d": "పుష్కరిణి ఉత్తర ఒడ్డున. ఉదయం 5:30–మధ్యాహ్నం 12:00, సాయంత్రం 5:00–9:00. ప్రవేశం ఉచితం, టిక్కెట్ లేదు.",
+        "step3t": "తరువాత వేంకటేశ్వరుడు",
+        "step3d": "ఇప్పుడు ప్రధాన దర్శనానికి వెళ్లండి — సర్వ దర్శనం (ఉచితం), ₹300 స్పెషల్ ఎంట్రీ, లేదా మీ బుక్ చేసిన స్లాట్.",
+        "storyT": "ఈ క్రమం ఎందుకు?",
+        "story1": "చాలా కాలం క్రితం, ఈ ఏడు కొండలు వరాహ స్వామివి — తిరుమలను ఆదివరాహక్షేత్రం, వరాహ స్వామి భూమి అని పిలిచేవారు.",
+        "story2": "వేంకటేశ్వరుడు ఇక్కడ నివసించడానికి వచ్చినప్పుడు, వరాహ స్వామి ఆయనకు భూమిని ఇచ్చారు. ప్రతిఫలంగా, వరాహ స్వామికి ప్రతిరోజూ మొదటి దర్శనం, మొదటి నైవేద్యం లభించాయి.",
+        "story3": "అందుకే TTD యొక్క సూచనల జాబితాలో ఇలా ఉంది: స్వామి పుష్కరిణిలో స్నానం చేసి, వేంకటేశ్వరుని కంటే ముందు శ్రీ భూ వరాహ స్వామిని పూజించండి.",
+        "storyWarn": "ఒక హెచ్చరిక:",
+        "storyWarnD": "వరాహ ఆలయం మధ్యాహ్నం 12:00 నుండి సాయంత్రం 5:00 వరకు మూసివేస్తారు — ఉదయం లేదా సాయంత్రం వెళ్లండి. కొన్ని గైడ్‌లు వేరే సమయాలు చెబుతాయి; ఆలయ బోర్డుపై వేరే సమయాలు ఉంటే, బోర్డునే అనుసరించండి. ఈ క్రమం కోసం మీ నిర్ణీత దర్శన స్లాట్‌ను ఎప్పుడూ కోల్పోవద్దు.",
+        "vidT": "చూడండి: వరాహ స్వామి ముందు ఎందుకు?",
+        "vidD": "మీ భాషను ఎంచుకోండి — అదే కథ, తెలుగులో లేదా ఇంగ్లీషులో.",
+        "quesTitle": "యాత్రికుల ప్రశ్నలు, సులభంగా",
+        "quesSub": "యాత్రికులు ఎక్కువగా అడిగే ప్రశ్నలు — మీరు యాత్రను ప్లాన్ చేసే క్రమంలోనే. \"Changes often\" అని గుర్తించిన తేదీలు 29 నవంబర్ 2026 నాటికి నిజం; అధికారిక పోర్టల్‌లో మళ్లీ తనిఖీ చేయండి.",
+        "gBefore": "యాత్రకు ముందు",
+        "gHill": "కొండపై",
+        "gAfter": "తరువాత / సమస్యలు",
+        "qNoT": "ఆ ప్రశ్న ఇక్కడ లేదు.",
+        "qNoD": "మమ్మల్ని నేరుగా అడగండి — మేము అధికారిక మూలాల్లో తనిఖీ చేసి సమాధానం ఇస్తాము.",
+        "qAskBtn": "అడగండి — delta1here@gmail.com",
+        "rulesTitle": "నియమాలు, వస్త్రధారణ &amp; ఉచిత భోజనం",
+        "qAskT": "మీ ప్రశ్న ఇక్కడ లేదా?",
+        "qAskD": "ఇక్కడే వ్రాసి పంపండి — సమాధానం అధికారిక మూలాల్లో తనిఖీ చేసి పంపుతాము, అవసరమైతే ఈ పేజీకి కూడా చేరుస్తాము.",
+        "safeTitle": "భద్రత — నకిలీ సైట్లు &amp; దళారులు",
+        "srcTitle": "మూలాలు — ప్రతి విషయం ఎక్కడి నుండి వచ్చింది",
+        "srcSub": "ప్రతి విషయం వెనుక ఒక మూలం ఉంది. అధికారిక TTD విషయాలు, యాత్రికుల గైడ్‌ల విషయాలు వేరువేరుగా గుర్తించాం; ధృవీకరించలేనివి దాచకుండా చెబుతున్నాము.",
+        "srcHowT": "మూలాలను ఎలా చదవాలి",
+        "privT": "మీ గోప్యత — ఈ సైట్ ఏమీ నిల్వ చేయదు",
+        "privCardT": "మీ వివరాలు మీ దగ్గరే ఉంటాయి",
+        "priv1": "ఈ సైట్ మీ గురించి ఏమీ నిల్వ చేయదు: ఖాతా లేదు, సైన్-అప్ లేదు, ఎక్కడా సేవ్ అయ్యే ఫారం లేదు. ఈ పేజీ వెనుక సర్వర్ లేదు, డేటాబేస్ లేదు — మీ వివరాలు అసలు ఇక్కడికి చేరవు కాబట్టి అవి లీక్ అయ్యే ప్రమాదమే లేదు.",
+        "priv2": "సూచనలు, ప్రశ్నలు, అప్‌డేట్ అభ్యర్థనలు Netlify Forms అనే ఉచిత ఫారం సేవ ద్వారా నేరుగా ఒకే ఇన్‌బాక్స్‌కు వెళ్తాయి: delta1here@gmail.com. ఆ ఇన్‌బాక్స్ యజమాని మాత్రమే వాటిని చదువుతారు.",
+        "priv3": "అప్‌డేట్‌ల పెట్టె మీ ఇమెయిల్ చిరునామాను మాత్రమే అడుగుతుంది — అది అప్‌డేట్‌లు పంపడానికి మాత్రమే వాడతాము, ఎవరితోనూ పంచుకోము, అమ్మము.",
+        "priv4": "సూచన పెట్టె మీ పేరును గానీ, ఇమెయిల్‌ను గానీ అడగదు — సూచన మాత్రమే పంపండి. వ్రాయడం ఇష్టం లేకపోతే, మమ్మల్ని సంప్రదించకుండానే మొత్తం గైడ్ పనిచేస్తుంది.",
+        "srcListT": "విషయం వారీగా మూలాలు",
+        "updSecT": "అప్‌డేట్‌లు — కొత్త సమాచారం ఇక్కడే చేరుతుంది",
+        "updSecB": "మేము కొత్త డేటాను కూడా ఇక్కడే అప్‌డేట్ చేస్తాము.",
+        "updSecD": "మార్పు ముందు అధికారిక పేజీపైనే ధృవీకరించబడుతుంది — అప్పుడే పాత సమాచారం తీసివేసి కొత్తది పెడతాము, \"చివరిగా తనిఖీ చేసిన తేదీ\" మారుతుంది. మార్పులు క్రింద జాబితా చేయబడతాయి.",
+        "sugT": "సూచన ఇవ్వండి",
+        "sugBtn": "సూచన పంపండి",
+        "sugNote": "ఇక్కడే వ్రాసి Send నొక్కండి — మీ సూచన ఈ పేజీ నుండే నేరుగా delta1here@gmail.com కు చేరుతుంది (ఉచిత Netlify Forms సేవ ద్వారా). ఇమెయిల్ యాప్ తెరుచుకోదు, ఏమీ కాపీ చేయాల్సిన పని లేదు.",
+        "tellUs2": "ఏదైనా సమాచారం పాతదిగా అనిపిస్తే — మాకు చెప్పండి, మేము మళ్లీ ధృవీకరిస్తాము",
+        "helpT": "TTD హెల్ప్‌లైన్ — 24×7, ఉచితం",
+        "helpV": "విజిలెన్స్",
+        "footT": "ఈ గైడ్ గురించి",
+        "footD": "ఇది స్వతంత్ర, ఉచిత యాత్రికుల సమాచార పేజీ. ఇది TTD తో అనుబంధం లేదు, బుకింగ్‌లు, చెల్లింపులు లేదా విరాళాలు తీసుకోదు, సొంత దృశ్యాలను మాత్రమే వాడుతుంది — TTD ఫోటోలు లేదా లోగోలు లేవు, నిషేధిత ప్రదేశాల ఫోటోలు లేవు. సమయాలు, ధరలు, కోటాలు మారుతూ ఉంటాయి; ఇక్కడ రాసిన దానికంటే అధికారిక పోర్టలే ఎప్పుడూ గెలుస్తుంది. సమాచారం 29 నవంబర్ 2026 న తనిఖీ చేశారు. మూలాలు విభేదించిన చోట, ఆ విభేదం దాచకుండా పేజీపైనే చూపించారు.",
+        "footSrcBtn": "మూలాలు, అప్‌డేట్‌లు &amp; సూచనలు",
+        "footSug": "Ee website lo emanna change cheyali anukunte, suggestion ivvandi.",
+        "footOff": "Ee site chusaka, velle mundhu official sites ni kuda check chesukondi: <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a> · <a href=\"https://news.tirumala.org/\" target=\"_blank\" rel=\"noopener\">news.tirumala.org</a>",
+        "navHome": "హోమ్",
+        "navQuestions": "ప్రశ్నలు"
+    };
+  var TE_PH = {"sugPh": "ఇక్కడ వ్రాయండి…", "qPh": "ప్రశ్న వెతకండి — ఉదా: లడ్డూ, రీఫండ్, వస్త్రధారణ…"}, EN_PH = {
     qPh: "Search the questions — try: laddu, refund, dress code…",
     sugPh: "Write here…"
   };
-  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){
-    TE_PH[el.getAttribute("data-i18n-ph")] = el.getAttribute("placeholder") || "";
-  });
   var curLang = "en";
   function setLang(lang){
     curLang = lang;
