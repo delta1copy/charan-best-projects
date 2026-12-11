@@ -528,6 +528,62 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   to{transform:translateX(-50%) scaleY(1.1) rotate(2.6deg)}}
 @media(max-width:420px){ .hero-lamps .lamp:nth-child(even){display:none} }
 
+/* ---------- CLIP chat (Charan's guide assistant) ---------- */
+.clip-fab{position:fixed; right:14px; z-index:70;
+  bottom:calc(var(--nav-h) + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 14px);
+  display:flex; flex-direction:column; align-items:center; gap:5px}
+.clip-fab .fab{width:58px; height:58px; border-radius:50%; cursor:pointer;
+  background:#101010; border:1px solid rgba(201,162,39,.65); color:var(--cream);
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 10px 32px rgba(0,0,0,.65); transition:border-color .25s ease, color .25s ease, transform .25s ease}
+.clip-fab .fab:hover{border-color:var(--gold-bright); color:var(--gold-soft); transform:translateY(-2px)}
+.clip-fab .fab svg{width:25px; height:25px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round}
+.clip-fab .fab-label{font-family:var(--mono); font-size:10px; font-weight:600; letter-spacing:.3em; text-indent:.3em;
+  color:#FF7A7A; background:rgba(21,5,7,.85); border:1px solid rgba(255,122,122,.45);
+  border-radius:9999px; padding:2px 8px 2px 10px}
+.clip-panel{position:fixed; right:12px; z-index:90;
+  bottom:calc(var(--nav-h) + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 100px);
+  width:min(360px, calc(100vw - 24px));
+  height:min(560px, calc(100dvh - var(--nav-h) - 196px)); min-height:340px;
+  background:#0B0B0B; border:1px solid rgba(201,162,39,.5); border-radius:18px; overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.75); display:none; flex-direction:column}
+.clip-panel.open{display:flex; animation:updIn .35s var(--ease) both}
+.clip-head{display:flex; align-items:center; justify-content:space-between; gap:10px;
+  padding:13px 16px; border-bottom:1px solid rgba(201,162,39,.35); background:linear-gradient(180deg,#2A0508,#17060A)}
+.clip-head .clip-name{font-family:var(--mono); font-size:13px; font-weight:600; letter-spacing:.3em; color:#FF7A7A}
+.clip-head .clip-name i{display:inline-block; width:8px; height:8px; border-radius:50%;
+  background:#7BD88F; box-shadow:0 0 8px #7BD88F; margin-right:10px; font-style:normal; vertical-align:1px}
+.clip-close{width:32px; height:32px; border-radius:50%; border:0; background:transparent; cursor:pointer;
+  display:flex; align-items:center; justify-content:center; color:#C9B48A; font-size:19px; line-height:1}
+.clip-close:hover{color:var(--cream); background:rgba(255,248,236,.08)}
+.clip-body{flex:1; min-height:0; padding:14px 14px 8px; display:flex; flex-direction:column; gap:10px; overflow-y:auto}
+.clip-msg{max-width:90%; padding:10px 13px; border-radius:14px; font-size:.92rem; line-height:1.5; overflow-wrap:anywhere}
+.clip-msg.bot{background:var(--cream); color:var(--ink); border-bottom-left-radius:4px; align-self:flex-start}
+.clip-msg.me{background:linear-gradient(180deg,#DDB93F,var(--gold)); color:#241A02; font-weight:700;
+  border-bottom-right-radius:4px; align-self:flex-end}
+.clip-msg p{margin:0}
+.clip-msg ul{margin:2px 0 0; padding-left:1.15em}
+.clip-msg li{margin:.28em 0}
+.clip-msg li::marker{color:var(--maroon-2)}
+.clip-chips{display:flex; flex-wrap:wrap; gap:7px; padding:8px 14px 10px}
+.clip-chip{border:1px solid rgba(201,162,39,.55); background:rgba(255,248,236,.06); border-radius:9999px;
+  padding:7px 12px; font-family:var(--sans); font-size:.8rem; font-weight:700; color:var(--cream); cursor:pointer}
+.clip-chip:hover{border-color:var(--gold-bright); color:var(--gold-soft)}
+.clip-form{display:flex; gap:8px; padding:10px 12px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  border-top:1px solid rgba(201,162,39,.35); background:#12060A}
+.clip-form input{flex:1; min-width:0; padding:11px 13px; border-radius:9999px;
+  border:1px solid rgba(201,162,39,.55); background:rgba(255,248,236,.08); color:var(--cream);
+  font-family:var(--sans); font-size:1rem}
+.clip-form input::placeholder{color:#B9A678}
+.clip-send{flex:none; border:0; cursor:pointer; border-radius:9999px; padding:11px 18px;
+  background:linear-gradient(180deg,#DDB93F,var(--gold)); color:#241A02;
+  font-family:var(--sans); font-weight:700; font-size:.92rem}
+.clip-send:active{transform:scale(.97)}
+@media(min-width:760px){
+  .clip-fab{right:22px; bottom:96px}
+  .clip-panel{right:22px; bottom:188px}
+}
+
 @media(prefers-reduced-motion: reduce){
   .screen.active{animation:none}
   html{scroll-behavior:auto}
@@ -536,7 +592,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   .fac-ico .pulse, .fac-ico .scan, .fac-ico .vibe, .fac-ico .glint{animation:none}
   .dc-fig, .dc-cloth, .dc-check, .laddu-wrap, .laddu-ball, .laddu-steam, .room-clock-hand, .room-win{animation:none}
   .laddu-steam{opacity:.45}
-  #upd-pop.show, #sug-pop.show{animation:none}
+  #upd-pop.show, #sug-pop.show, .clip-panel.open{animation:none}
   .world .st i, .helpline .bar::before, .place-row.sel .n, .place-row.map-selected .n,
   .step .num, details[open ] .ans{animation:none}
   #ambience .amb-layer{transition:none}
@@ -693,33 +749,47 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   <div class="note-dark" data-i18n="decNote"><b>Please note:</b> TTD announced these dates on 27 November 2026. Sometimes TTD changes a date afterwards — so please check the official TTD website again before you travel. We check TTD's announcements every day, and when a new update comes we try our best to update this page as soon as we can. We checked these dates on these official TTD sites: <a href="https://ttdevasthanams.ap.gov.in/" target="_blank" rel="noopener">ttdevasthanams.ap.gov.in</a> (TTD's official booking portal) and <a href="https://news.tirumala.org/" target="_blank" rel="noopener">news.tirumala.org</a> (TTD News, where TTD publishes its announcements). Book only on the official portal.</div>
   <div class="grid c2">
     <div class="card">
-      <h3 data-i18n="decTodayT">Today's darshan status — 8 December 2026</h3>
-      <p data-i18n="decTodayD">Present situation on <b>8 December</b>: the queue line is outside at <b>Silathoranam</b>. <b>Sarva Darshan</b> (free darshan, without an SSD token) waiting time is about <b>18 hours</b>.</p>
-      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decTodaySrc">TTD News · Checked 9 Dec 2026</span></p>
+      <h3 data-i18n="decTodayT">Today's darshan status — 11 December 2026</h3>
+      <p data-i18n="decTodayD">Present situation on <b>11 December</b>: the queue line is outside at <b>Silathoranam</b>. <b>Sarva Darshan</b> (free darshan, without an SSD token) waiting time is about <b>18 hours</b>.</p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decTodaySrc">TTD News · Checked 11 Dec 2026</span></p>
     </div>
     <div class="card">
-      <h3 data-i18n="decYestT">Yesterday's figures — 7 December 2026</h3>
+      <h3 data-i18n="decYestT">Yesterday's figures — 10 December 2026</h3>
       <ul class="tight">
-        <li data-i18n="decY1">Pilgrims who had darshan: <b>74,056</b></li>
-        <li data-i18n="decY2">Tonsures offered: <b>29,516</b></li>
-        <li data-i18n="decY3">Hundi kanukalu (offerings): <b>₹4.86 crore</b></li>
-        <li data-i18n="decY4">Laddu sale: <b>4.23 lakh</b></li>
-        <li data-i18n="decY5">Annaprasadam served to: <b>2.25 lakh</b></li>
+        <li data-i18n="decY1">Pilgrims who had darshan: <b>65,320</b></li>
+        <li data-i18n="decY2">Tonsures offered: <b>28,651</b></li>
+        <li data-i18n="decY3">Hundi kanukalu (offerings): <b>₹4.99 crore</b></li>
+        <li data-i18n="decY4">Laddu sale: <b>4.47 lakh</b></li>
+        <li data-i18n="decY5">Annaprasadam served to: <b>2.29 lakh</b></li>
       </ul>
-      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decTodaySrc">TTD News · Checked 9 Dec 2026</span></p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decTodaySrc">TTD News · Checked 11 Dec 2026</span></p>
     </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3 data-i18n="decArrT">Vaikuntha Dwara Darshan arrangements — TTD, 10 Dec 2026</h3>
+    <ul class="tight">
+      <li data-i18n="decArr1">About <b>33 lakh</b> devotees registered online for the 20–21 Dec slotted darshan (23 lakh last year); <b>1.59 lakh</b> were selected through the lucky dip for slotted darshan on 20–21 Dec.</li>
+      <li data-i18n="decArr2">TTD plans darshan for <b>8.34 lakh</b> devotees over 20–29 Dec; on 22–29 Dec, devotees without tokens are also allowed, with a target of <b>80,000–90,000</b> devotees per day.</li>
+      <li data-i18n="decArr3">Come to Tirumala only in the time slot on your ticket/token. Devotees without a token who reach Tirupati early are asked to visit the main Tirupati temples and come to Tirumala on a suitable day between 22–29 Dec.</li>
+      <li data-i18n="decArr4">In the queue complexes, milk, tea, coffee and breakfast will be served from <b>6 AM</b>; Annaprasadam arrangements are in place.</li>
+      <li data-i18n="decArr5">About <b>60%</b> of the accommodation rooms in the mutts and Karnataka satrams in Tirumala are being taken to allot to general devotees.</li>
+      <li data-i18n="decArr6"><b>46 EV buses</b> will run free transport in Tirumala, including between rest houses/accommodation areas and the Vaikuntham Queue Complex entrances and back after darshan.</li>
+      <li data-i18n="decArr7">TTD is keeping about <b>10 lakh laddus</b> ready so there is no shortage in laddu distribution.</li>
+      <li data-i18n="decArr8">Pilgrims are asked to use the <b>Venkatadri app</b> for guidance; direction boards/flex boards will be placed at different places in Tirumala and Tirupati.</li>
+    </ul>
+    <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decArrSrc"><a href="https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/" target="_blank" rel="noopener">TTD News</a>, 10 Dec 2026 · Checked 11 Dec 2026</span></p>
   </div>
   <div class="grid c2">
     <div class="card">
       <h3 data-i18n="decVET">Vaikuntha Ekadasi — Sunday, 20 December 2026</h3>
       <p data-i18n="decVED">Ekadasi tithi: 19 Dec 10:09 PM – 20 Dec 8:14 PM. Vaikuntha Dwara Darshan runs for 10 days, 20–29 Dec 2026, for about 8.34 lakh devotees. The Vaikunta Dwaram opens only in this period.</p>
-      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 9 Dec 2026</span></p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 11 Dec 2026</span></p>
     </div>
     <div class="card">
       <h3 data-i18n="decRulesT">20–21 Dec — Ekadasi &amp; Dwadasi rules</h3>
       <p data-i18n="decRulesD">On these two days, darshan is ONLY through SSD tokens allotted by the online e-DIP (lucky dip). There is NO Sarva Darshanam (general entry) and NO ₹300 Special Entry Darshan. VIP Break Darshan is cancelled, except for protocol dignitaries.</p>
       <p data-i18n="decRulesD2">Registering for the e-DIP does NOT guarantee a token — only the names picked in the dip get one.</p>
-      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 9 Dec 2026</span></p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 11 Dec 2026</span></p>
     </div>
   </div>
   <h3 class="sec-title" data-i18n="decSchedT">Ticket &amp; token release schedule</h3>
@@ -733,12 +803,12 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       <tr><td data-i18n="decR5D">8 Dec · 10:00 AM</td><td data-i18n="decR5W">Donor Darshan quota tickets — Released 8 Dec, 10 AM.</td></tr>
     </table>
   </div>
-  <p class="small" style="margin-top:8px"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 9 Dec 2026</span></p>
+  <p class="small" style="margin-top:8px"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 11 Dec 2026</span></p>
   <div class="grid c2">
     <div class="card">
       <h3 data-i18n="dec2229T">22–29 Dec — the other Dwara Darshan days</h3>
       <p data-i18n="dec2229D">Sarva Darshanam (general entry) is open. ₹300 Special Entry Darshan tickets for 22–29 Dec are sold out (released 30 Nov 10 AM).</p>
-      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 9 Dec 2026</span></p>
+      <p class="meta"><span class="tag tag-official">Official TTD</span> <span data-i18n="decAnnD">Announced by TTD on 27 Nov 2026 · Checked 11 Dec 2026</span></p>
     </div>
     <div class="card">
       <h3 data-i18n="decOtherT">Other December dates</h3>
@@ -768,7 +838,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       <li data-i18n="decS2">Swarna Ratham (Golden Chariot, 20 Dec) and Chakra Snanam (21 Dec) dates are now confirmed — only the exact timings are still awaited from TTD.</li>
     </ul>
   </div>
-  <p style="margin-top:12px"><span class="fresh" data-i18n="decChecked">Checked 8 Dec 2026</span></p>
+  <p style="margin-top:12px"><span class="fresh" data-i18n="decChecked">Checked 11 Dec 2026</span></p>
 
   <!-- Monthly releases: its own folder for what TTD releases every month, and when -->
   <h3 class="sec-title" data-i18n="monT">Every month — TTD releases quotas for the next months</h3>
@@ -1864,6 +1934,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     <div class="card">
       <h3>Latest changes</h3>
       <ul class="tight">
+        <li><b>11 Dec 2026 —</b> TTD's 10 Dec Vaikuntha Dwara Darshan arrangements added (33 lakh registrations, 1.59 lakh selected for 20–21 Dec, 80,000–90,000/day planned 22–29 Dec with tokenless devotees allowed, queue-complex milk/tea/coffee/breakfast from 6 AM, about 60% of mutt and Karnataka satram rooms for general devotees, 46 free EV buses, about 10 lakh laddus kept ready, Venkatadri app guidance); darshan status refreshed to 11 Dec (queue outside Silathoranam, Sarva Darshan about 18 hours; 10 Dec figures added). All December dates and rules re-checked, unchanged.</li>
         <li><b>9 Dec 2026 —</b> e-DIP results published 7 Dec, 3 PM — check on the official TTD portal (Booking History → Seva Electronic DIP). Donor Darshan quota released 8 Dec, 10 AM as scheduled. All other December dates re-checked, unchanged.</li>
         <li><b>8 Dec 2026 —</b> Koil Alwar Tirumanjanam at Srivari Temple on Tue 15 Dec, 6–10 AM (TTD, 7 Dec). VIP Break Darshan cancelled 15 Dec except protocol dignitaries; recommendation letters not accepted 14 Dec; Ashtadala Pada Padmaradhana Seva cancelled 15 Dec. All other December dates re-checked, unchanged.</li>
         <li><b>6 Dec 2026 (evening) —</b> Today's status: Sarva Darshan (free darshan without SSD token) wait is 18 hours, rush Heavy, queue line outside at Silathoranam with 30 Vaikuntham Queue Complex compartments occupied. 5 Dec figures added: 82,399 pilgrims had darshan, 32,166 tonsures, ₹3.86 crore hundi kanukalu, 4.47 lakh laddus sold, 2.34 lakh annaprasadam. Srivari Mettu footpath tokens for 6 Dec: 1,389 total (389 at 12 PM · 500 at 2 PM · 500 at 3 PM) — free, first come first served, original Aadhaar required, scan at step 1,200 (TTD News, TTD Instagram, HinduTone).</li>
@@ -1961,6 +2032,41 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
     <span class="lbl" data-i18n="navSources">Sources</span>
   </button>
 </nav>
+
+<!-- ============ CLIP CHAT ============ -->
+<div class="clip-panel" id="clip-panel" role="dialog" aria-label="Chat with CLIP, your Tirumala guide" aria-hidden="true">
+  <div class="clip-head">
+    <span class="clip-name"><i aria-hidden="true"></i>CLIP</span>
+    <button type="button" class="clip-close" id="clip-close" aria-label="Close chat">×</button>
+  </div>
+  <div class="clip-body" id="clip-body" aria-live="polite">
+    <div class="clip-msg bot"><p>Hi, I am CLIP, your Tirumala guide. This is not the official TTD website. I do not book tickets or take money/ID.</p></div>
+    <div class="clip-msg bot"><ul>
+      <li>Ask me about darshan, tickets, rooms, laddu, dress code or timings.</li>
+      <li>Tap a question below, or type your own question.</li>
+    </ul></div>
+  </div>
+  <div class="clip-chips" id="clip-chips" aria-label="Quick questions">
+    <button type="button" class="clip-chip">Vaikuntha Darshan?</button>
+    <button type="button" class="clip-chip">Rs.300 ticket?</button>
+    <button type="button" class="clip-chip">Free darshan?</button>
+    <button type="button" class="clip-chip">Laddu price?</button>
+    <button type="button" class="clip-chip">Free stay?</button>
+    <button type="button" class="clip-chip">Dress code?</button>
+    <button type="button" class="clip-chip">Fake website?</button>
+  </div>
+  <form class="clip-form" id="clip-form">
+    <label for="clip-input" class="clip-sr" hidden>Ask CLIP a question</label>
+    <input type="text" id="clip-input" maxlength="300" autocomplete="off" placeholder="Ask about darshan, rooms, laddu…" aria-label="Ask CLIP a question" />
+    <button type="submit" class="clip-send" aria-label="Send question">Send</button>
+  </form>
+</div>
+<div class="clip-fab">
+  <button type="button" class="fab" id="clip-fab" aria-label="Open chat with CLIP" aria-expanded="false" aria-controls="clip-panel">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </button>
+  <span class="fab-label" aria-hidden="true">CLIP</span>
+</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -2278,7 +2384,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       decLead: "Dates for this month only — Vaikuntha Ekadasi, when each ticket and token is released, and the special rules for 20–21 December. Every item is checked against TTD's announcements; anything TTD has not announced yet is marked Not verified.",
       decVET: "Vaikuntha Ekadasi — Sunday, 20 December 2026",
       decVED: "Ekadasi tithi: 19 Dec 10:09 PM – 20 Dec 8:14 PM. Vaikuntha Dwara Darshan runs for 10 days, 20–29 Dec 2026, for about 8.34 lakh devotees. The Vaikunta Dwaram opens only in this period.",
-      decAnnD: "Announced by TTD on 27 Nov 2026 · Checked 9 Dec 2026",
+      decAnnD: "Announced by TTD on 27 Nov 2026 · Checked 11 Dec 2026",
       decRulesT: "20–21 Dec — Ekadasi & Dwadasi rules",
       decRulesD: "On these two days, darshan is ONLY through SSD tokens allotted by the online e-DIP (lucky dip). There is NO Sarva Darshanam (general entry) and NO ₹300 Special Entry Darshan. VIP Break Darshan is cancelled, except for protocol dignitaries.",
       decRulesD2: "Registering for the e-DIP does NOT guarantee a token — only the names picked in the dip get one.",
@@ -2310,16 +2416,26 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
       decStillT: "Still to confirm",
       decS1: "Whether offline SSD token counters stay closed during 20–29 Dec — TTD has not said for 2026; in earlier years they stayed closed.",
       decS2: "Swarna Ratham (Golden Chariot, 20 Dec) and Chakra Snanam (21 Dec) dates are now confirmed — only the exact timings are still awaited from TTD.",
-      decChecked: "Checked 8 Dec 2026",
-      decTodayT: "Today's darshan status — 8 December 2026",
-      decTodayD: "Present situation on <b>8 December</b>: the queue line is outside at <b>Silathoranam</b>. <b>Sarva Darshan</b> (free darshan, without an SSD token) waiting time is about <b>18 hours</b>.",
-      decTodaySrc: "TTD News · Checked 9 Dec 2026",
-      decYestT: "Yesterday's figures — 7 December 2026",
-      decY1: "Pilgrims who had darshan: <b>74,056</b>",
-      decY2: "Tonsures offered: <b>29,516</b>",
-      decY3: "Hundi kanukalu (offerings): <b>₹4.86 crore</b>",
-      decY4: "Laddu sale: <b>4.23 lakh</b>",
-      decY5: "Annaprasadam served to: <b>2.25 lakh</b>",
+      decChecked: "Checked 11 Dec 2026",
+      decTodayT: "Today's darshan status — 11 December 2026",
+      decTodayD: "Present situation on <b>11 December</b>: the queue line is outside at <b>Silathoranam</b>. <b>Sarva Darshan</b> (free darshan, without an SSD token) waiting time is about <b>18 hours</b>.",
+      decTodaySrc: "TTD News · Checked 11 Dec 2026",
+      decYestT: "Yesterday's figures — 10 December 2026",
+      decY1: "Pilgrims who had darshan: <b>65,320</b>",
+      decY2: "Tonsures offered: <b>28,651</b>",
+      decY3: "Hundi kanukalu (offerings): <b>₹4.99 crore</b>",
+      decY4: "Laddu sale: <b>4.47 lakh</b>",
+      decY5: "Annaprasadam served to: <b>2.29 lakh</b>",
+      decArrT: "Vaikuntha Dwara Darshan arrangements — TTD, 10 Dec 2026",
+      decArr1: "About <b>33 lakh</b> devotees registered online for the 20–21 Dec slotted darshan (23 lakh last year); <b>1.59 lakh</b> were selected through the lucky dip for slotted darshan on 20–21 Dec.",
+      decArr2: "TTD plans darshan for <b>8.34 lakh</b> devotees over 20–29 Dec; on 22–29 Dec, devotees without tokens are also allowed, with a target of <b>80,000–90,000</b> devotees per day.",
+      decArr3: "Come to Tirumala only in the time slot on your ticket/token. Devotees without a token who reach Tirupati early are asked to visit the main Tirupati temples and come to Tirumala on a suitable day between 22–29 Dec.",
+      decArr4: "In the queue complexes, milk, tea, coffee and breakfast will be served from <b>6 AM</b>; Annaprasadam arrangements are in place.",
+      decArr5: "About <b>60%</b> of the accommodation rooms in the mutts and Karnataka satrams in Tirumala are being taken to allot to general devotees.",
+      decArr6: "<b>46 EV buses</b> will run free transport in Tirumala, including between rest houses/accommodation areas and the Vaikuntham Queue Complex entrances and back after darshan.",
+      decArr7: "TTD is keeping about <b>10 lakh laddus</b> ready so there is no shortage in laddu distribution.",
+      decArr8: "Pilgrims are asked to use the <b>Venkatadri app</b> for guidance; direction boards/flex boards will be placed at different places in Tirumala and Tirupati.",
+      decArrSrc: "<a href=\"https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/\" target=\"_blank\" rel=\"noopener\">TTD News</a>, 10 Dec 2026 · Checked 11 Dec 2026",
       monT: "Every month — TTD releases quotas for the next months",
       monLead: "TTD releases each month's darshan tickets, Arjitha Sevas and rooms about three months in advance. Each month's quota opens over several days, and each category has its own day and time — Arjitha Sevas first, then Virtual Sevas, Angapradakshinam, Srivani, then ₹300 Special Entry Darshan and rooms last. TTD announces the exact dates for the next month about two weeks before the releases begin (in TTD News). This section is updated every time TTD announces a new month's schedule.",
       monPat: "The 'about three months in advance' timing is the pattern seen month after month in TTD News announcements and pilgrim guides — an observed pattern, not a TTD guarantee.",
@@ -2411,18 +2527,28 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
         "decT": "డిసెంబర్ 2026 — వైకుంఠ ఏకాదశి &amp; టోకెన్ తేదీలు",
         "decLead": "ఈ నెలకు మాత్రమే సంబంధించిన తేదీలు — వైకుంఠ ఏకాదశి, ప్రతి టిక్కెట్, టోకెన్ ఎప్పుడు విడుదలవుతాయి, డిసెంబర్ 20–21 ప్రత్యేక నియమాలు. ప్రతి విషయం TTD ప్రకటనలతో తనిఖీ చేయబడింది; TTD ఇంకా ప్రకటించనివి \"ధృవీకరించలేదు\" అని గుర్తించాం.",
         "decNote": "<b>గమనిక:</b> ఈ తేదీలను TTD 27 నవంబర్ 2026 న ప్రకటించింది. కొన్నిసార్లు TTD తరువాత తేదీ మార్చవచ్చు — మీరు వెళ్లే ముందు అధికారిక TTD వెబ్‌సైట్‌లో మళ్లీ చూసుకోండి. మేము ప్రతి రోజూ TTD ప్రకటనలు తనిఖీ చేస్తాము, కొత్త అప్‌డేట్ వస్తే ఈ పేజీని వీలైనంత త్వరగా అప్‌డేట్ చేయడానికి గరిష్ఠంగా ప్రయత్నిస్తాము. మేము ఈ తేదీలను ఈ అధికారిక TTD సైట్లలో చూశాము: <a href=\"https://ttdevasthanams.ap.gov.in/\" target=\"_blank\" rel=\"noopener\">ttdevasthanams.ap.gov.in</a> (TTD అధికారిక బుకింగ్ పోర్టల్) మరియు <a href=\"https://news.tirumala.org/\" target=\"_blank\" rel=\"noopener\">news.tirumala.org</a> (TTD న్యూస్ — TTD తన ప్రకటనలు ప్రచురించే సైట్). బుకింగ్ కోసం అధికారిక పోర్టల్‌లో మాత్రమే చేయండి.",
-        "decTodayT": "నేటి దర్శన స్థితి — 8 డిసెంబర్ 2026",
-        "decTodayD": "<b>8 డిసెంబర్</b> ప్రస్తుత పరిస్థితి: క్యూ లైన్ <b>శిలాతోరణం</b> వద్ద బయటకు వచ్చింది. <b>సర్వ దర్శనం</b> (SSD టోకెన్ లేకుండా ఉచిత దర్శనం) వేచి ఉండే సమయం సుమారు <b>18 గంటలు</b>.",
-        "decTodaySrc": "TTD న్యూస్ · తనిఖీ: 9 డిసెంబర్ 2026",
-        "decYestT": "నిన్నటి గణాంకాలు — 7 డిసెంబర్ 2026",
-        "decY1": "దర్శనం చేసుకున్న భక్తులు: <b>74,056</b>",
-        "decY2": "తలనీలాలు సమర్పించినవారు: <b>29,516</b>",
-        "decY3": "హుండీ కానుకలు: <b>₹4.86 కోట్లు</b>",
-        "decY4": "లడ్డూ అమ్మకం: <b>4.23 లక్షలు</b>",
-        "decY5": "అన్నప్రసాదం అందుకున్నవారు: <b>2.25 లక్షలు</b>",
+        "decTodayT": "నేటి దర్శన స్థితి — 11 డిసెంబర్ 2026",
+        "decTodayD": "<b>11 డిసెంబర్</b> ప్రస్తుత పరిస్థితి: క్యూ లైన్ <b>శిలాతోరణం</b> వద్ద బయటకు వచ్చింది. <b>సర్వ దర్శనం</b> (SSD టోకెన్ లేకుండా ఉచిత దర్శనం) వేచి ఉండే సమయం సుమారు <b>18 గంటలు</b>.",
+        "decTodaySrc": "TTD న్యూస్ · తనిఖీ: 11 డిసెంబర్ 2026",
+        "decYestT": "నిన్నటి గణాంకాలు — 10 డిసెంబర్ 2026",
+        "decY1": "దర్శనం చేసుకున్న భక్తులు: <b>65,320</b>",
+        "decY2": "తలనీలాలు సమర్పించినవారు: <b>28,651</b>",
+        "decY3": "హుండీ కానుకలు: <b>₹4.99 కోట్లు</b>",
+        "decY4": "లడ్డూ అమ్మకం: <b>4.47 లక్షలు</b>",
+        "decY5": "అన్నప్రసాదం అందుకున్నవారు: <b>2.29 లక్షలు</b>",
+        "decArrT": "వైకుంఠ ద్వార దర్శన ఏర్పాట్లు — TTD, 10 డిసెంబర్ 2026",
+        "decArr1": "20–21 డిసెంబర్ స్లాట్ దర్శనం కోసం సుమారు <b>33 లక్షల</b> భక్తులు ఆన్‌లైన్‌లో నమోదు చేసుకున్నారు (గత ఏడాది 23 లక్షలు); లక్కీ డిప్ ద్వారా <b>1.59 లక్షల</b> మంది 20–21 డిసెంబర్ స్లాట్ దర్శనానికి ఎంపికయ్యారు.",
+        "decArr2": "20–29 డిసెంబర్ మధ్య <b>8.34 లక్షల</b> భక్తులకు దర్శనం కల్పించాలని TTD ప్రణాళిక చేస్తోంది; 22–29 డిసెంబర్ మధ్య టోకెన్లు లేని భక్తులను కూడా అనుమతిస్తారు, రోజుకు <b>80,000–90,000</b> మంది భక్తులు లక్ష్యం.",
+        "decArr3": "మీ టిక్కెట్/టోకెన్‌పై ఉన్న సమయ స్లాట్‌లో మాత్రమే తిరుమలకు రండి. టోకెన్ లేకుండా ముందుగా తిరుపతికి చేరుకున్న భక్తులు తిరుపతిలోని ప్రధాన ఆలయాలను దర్శించి, 22–29 డిసెంబర్ మధ్య అనుకూలమైన రోజున తిరుమలకు రావాలని కోరారు.",
+        "decArr4": "క్యూ కాంప్లెక్స్‌లలో ఉదయం <b>6 గంటల</b> నుండి పాలు, టీ, కాఫీ, అల్పాహారం అందిస్తారు; అన్నప్రసాద ఏర్పాట్లు ఉన్నాయి.",
+        "decArr5": "తిరుమలలోని మఠాలు, కర్ణాటక సత్రాల్లోని వసతి గదుల్లో సుమారు <b>60%</b> గదులను సాధారణ భక్తులకు కేటాయించడానికి తీసుకుంటున్నారు.",
+        "decArr6": "తిరుమలలో <b>46 EV బస్సులు</b> ఉచిత రవాణా నడుపుతాయి — విశ్రాంతి గృహాలు/వసతి ప్రాంతాల నుండి వైకుంఠం క్యూ కాంప్లెక్స్ ప్రవేశ ద్వారాలకు, దర్శనం తరువాత తిరిగి రావడానికి కూడా.",
+        "decArr7": "లడ్డూ పంపిణీలో కొరత లేకుండా సుమారు <b>10 లక్షల లడ్డూలు</b> సిద్ధంగా ఉంచుతున్నారు.",
+        "decArr8": "మార్గదర్శనం కోసం <b>వెంకటాద్రి యాప్‌ను</b> ఉపయోగించాలని భక్తులను కోరారు; తిరుమల, తిరుపతిలో వివిధ చోట్ల దిశా బోర్డులు/ఫ్లెక్స్ బోర్డులు ఏర్పాటు చేస్తారు.",
+        "decArrSrc": "<a href=\"https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/\" target=\"_blank\" rel=\"noopener\">TTD న్యూస్</a>, 10 డిసెంబర్ 2026 · తనిఖీ: 11 డిసెంబర్ 2026",
         "decVET": "వైకుంఠ ఏకాదశి — ఆదివారం, 20 డిసెంబర్ 2026",
         "decVED": "ఏకాదశి తిథి: 19 డిసెంబర్ రాత్రి 10:09 – 20 డిసెంబర్ రాత్రి 8:14. వైకుంఠ ద్వార దర్శనం 10 రోజులు, 20–29 డిసెంబర్ 2026 — సుమారు 8.34 లక్షల భక్తుల కోసం. వైకుంఠ ద్వారం ఈ సమయంలో మాత్రమే తెరుచుకుంటుంది.",
-        "decAnnD": "TTD 27 నవంబర్ 2026 న ప్రకటించింది · తనిఖీ: 9 డిసెంబర్ 2026",
+        "decAnnD": "TTD 27 నవంబర్ 2026 న ప్రకటించింది · తనిఖీ: 11 డిసెంబర్ 2026",
         "decRulesT": "20–21 డిసెంబర్ — ఏకాదశి &amp; ద్వాదశి నియమాలు",
         "decRulesD": "ఈ రెండు రోజుల్లో దర్శనం కేవలం ఆన్‌లైన్ e-DIP (లక్కీ డిప్) ద్వారా కేటాయించిన SSD టోకెన్లతో మాత్రమే. సర్వ దర్శనం (సాధారణ ప్రవేశం) లేదు, ₹300 ప్రత్యేక ప్రవేశ దర్శనం లేదు. ప్రోటోకాల్ ప్రముఖులు తప్ప VIP బ్రేక్ దర్శనం రద్దు.",
         "decRulesD2": "e-DIP లో నమోదు చేసుకుంటే టోకెన్ ఖాయం కాదు — డిప్‌లో ఎంపికైన వారికి మాత్రమే టోకెన్ వస్తుంది.",
@@ -2460,7 +2586,7 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
         "decStillT": "ఇంకా ధృవీకరించాల్సినవి",
         "decS1": "20–29 డిసెంబర్‌లో ఆఫ్‌లైన్ SSD టోకెన్ కౌంటర్లు మూసివేస్తారా — 2026 గురించి TTD ఇంకా చెప్పలేదు; గత సంవత్సరాల్లో అవి మూసివే ఉండేవి.",
         "decS2": "స్వర్ణ రథం (20 డిసెంబర్), చక్ర స్నానం (21 డిసెంబర్) తేదీలు ఇప్పుడు ధృవీకరించబడ్డాయి — ఖచ్చితమైన సమయాలు మాత్రమే TTD నుండి రావాలి.",
-        "decChecked": "తనిఖీ చేసిన తేదీ: 8 డిసెంబర్ 2026",
+        "decChecked": "తనిఖీ చేసిన తేదీ: 11 డిసెంబర్ 2026",
         "monT": "ప్రతి నెల — TTD కొత్త కోటా విడుదల చేస్తుంది",
         "monLead": "TTD ప్రతి నెల దర్శన టిక్కెట్లు, ఆర్జిత సేవలు, గదులను సుమారు మూడు నెలల ముందే విడుదల చేస్తుంది. ఒక నెల కోటా కొన్ని రోజుల పాటు తెరుచుకుంటుంది — ప్రతి విభాగానికి దాని సొంత రోజు, సమయం ఉంటాయి: ముందు ఆర్జిత సేవలు, తరువాత వర్చువల్ సేవలు, అంగప్రదక్షిణం, శ్రీవాణి, చివరగా ₹300 ప్రత్యేక ప్రవేశ దర్శనం, గదులు. వచ్చే నెల ఖచ్చితమైన తేదీలను TTD విడుదలలు మొదలవడానికి సుమారు రెండు వారాల ముందు TTD న్యూస్‌లో ప్రకటిస్తుంది. TTD కొత్త నెల షెడ్యూల్ ప్రకటించిన ప్రతిసారీ ఈ విభాగం అప్‌డేట్ అవుతుంది.",
         "monPat": "\"సుమారు మూడు నెలల ముందు\" అనేది నెల నెలా కనిపించే పద్ధతి — TTD News ప్రకటనలు, యాత్రికుల గైడ్‌ల ప్రకారం; ఇది TTD ఇచ్చిన హామీ కాదు.",
@@ -3251,6 +3377,251 @@ html.anim .sec-title.in::after, html.anim .screen-head.in h2::after{transform:sc
   }, {passive: true});
   window.addEventListener("resize", onScrollFx);
   onScrollFx();
+})();
+</script>
+<script>
+/* ================= CLIP chat =================
+   Answers come only from the checked facts in this guide.
+   Short, point-wise, simple English. If CLIP is not sure, it says
+   so and points to the official TTD website and helpline. */
+(function(){
+  "use strict";
+  var fab = document.getElementById("clip-fab");
+  var panel = document.getElementById("clip-panel");
+  var closeBtn = document.getElementById("clip-close");
+  var body = document.getElementById("clip-body");
+  var form = document.getElementById("clip-form");
+  var input = document.getElementById("clip-input");
+  if (!fab || !panel || !body || !form || !input) return;
+
+  var INTENTS = [
+    { re: /\b(fake|fraud|scam|agent|agents|otp|whatsapp group|official website|official site|authorised|authorized|cheat|cheated|stranger|strangers)\b/, a: [
+      "Book only on ttdevasthanams.ap.gov.in.",
+      "TTD has not authorised any agent, private website, app or WhatsApp group.",
+      "Never pay a stranger. Never share your OTP.",
+      "For fraud, call TTD vigilance 9866898630 or report at cybercrime.gov.in."] },
+    { re: /\b(e dip|edip|lucky dip|lottery|dip result|dip results)\b/, a: [
+      "e-DIP registration is closed now.",
+      "Results were published on 7 December at 3 PM.",
+      "Check your result on ttdevasthanams.ap.gov.in: Booking History, then Seva Electronic DIP."] },
+    { re: /\b(vaikuntha|ekadasi|dwara)\b/, a: [
+      "Vaikuntha Ekadasi is on Sunday, 20 December 2026. Vaikuntha Dwara Darshan is from 20 to 29 December.",
+      "20–21 Dec: only selected e-DIP pilgrims (1.59 lakh selected from 33 lakh registrations). No Sarva Darshan and no Rs.300 ticket on these two days.",
+      "22–29 Dec: Sarva Darshan is open, and pilgrims without tokens are also allowed (80,000–90,000 per day). Rs.300 tickets for these days are sold out.",
+      "46 free electric buses will run. Checked 11 Dec 2026 — please confirm on the official TTD website before you travel."] },
+    { re: /\b(srivani|sri vani)\b/, a: [
+      "Srivani is a donation-based darshan.",
+      "Sources give two different amounts — Rs.10,000 and Rs.10,500.",
+      "Please check the exact amount on ttdevasthanams.ap.gov.in before you pay."] },
+    { re: /\b(donor|vip|break darshan)\b/, a: [
+      "Donor quota for December was released on 8 December at 10 AM.",
+      "Check present availability only on ttdevasthanams.ap.gov.in.",
+      "Do not pay any agent for donor or VIP darshan."] },
+    { re: /\b(senior|65|old age|differently|disabled|disability|phc|wheelchair|divyang)\b/, a: [
+      "Darshan for senior citizens (65+) and differently-abled pilgrims is listed on the official portal.",
+      "Quota and documents can change, so please check ttdevasthanams.ap.gov.in.",
+      "Or call the TTD helpline: 155257."] },
+    { re: /\b(child|children|kid|kids|baby|infant|toddler)\b/, a: [
+      "A child below 12 needs no separate darshan ticket. The child walks in free with the parents on the same slot.",
+      "At 12 years and above, a separate ticket is needed.",
+      "Baby below 1 year: parents enter free through the Supatham entrance near the Vaikuntham Queue Complex. No booking — walk in.",
+      "Carry the baby's birth certificate and both parents' photo ID. Entry is in the afternoon; please confirm the exact time at the Supatham entry."] },
+    { re: /\b(300|special entry|sed)\b/, a: [
+      "Book Rs.300 Special Entry Darshan only on ttdevasthanams.ap.gov.in. Check the portal for present availability.",
+      "It is not available on 20–21 December 2026, and tickets for 22–29 December are sold out.",
+      "You get 1 free laddu with each ticket. You can book 4 extra laddus for Rs.200, as per the official terms.",
+      "Carry your original ID. The ticket holder must come. Booking is final — no cancel, refund or date change."] },
+    { re: /\b(ssd|slotted|token|tokens)\b/, a: [
+      "SSD is the free Slotted Sarva Darshan token.",
+      "Counter quota and hours are not fixed in our checked information.",
+      "Check the live status on tirumala.org before you go.",
+      "Sarva Darshan itself is free."] },
+    { re: /\b(free stay|free room|free hall|free halls|pac|pacs|locker|lockers|sleep free|stay free|amenities complex)\b/, a: [
+      "There are 5 free Pilgrim Amenities Complexes (PACs) on the hill, with 9,336 lockers.",
+      "Walk in with your ID and phone number. Lockers, toilets and bathing are free.",
+      "Single pilgrims can also stay in the free halls."] },
+    { re: /\b(free darshan|sarva|free ticket|without ticket|no ticket)\b/, a: [
+      "Sarva Darshan is free. You do not need to pay anyone.",
+      "Waiting time changes every day. It is normally long — about 18 hours, and longer on peak days.",
+      "Inside the queue complex, food, water, medical help and toilets are free.",
+      "Check today's status on this guide or on the official TTD website."] },
+    { re: /\b(queue|waiting|crowd|how long|rush|status today|today status)\b/, a: [
+      "Waiting time changes every day, so I cannot give a live time here.",
+      "See the Status section on this guide — it shows the checked date.",
+      "For the latest time, check the official TTD website or call 155257."] },
+    { re: /\b(laddu|prasadam)\b/, a: [
+      "Standard laddu: Rs.50. Special Asthanam laddu: Rs.200, as listed by pilgrim guides in 2026 — please confirm at the counter.",
+      "You get 1 free laddu with each darshan ticket.",
+      "Extra laddus are usually 2 to 4 per person. The counter decides.",
+      "There is no authorised home delivery or agent for laddu."] },
+    { re: /\b(room|rooms|accommodation|hotel|hotels|stay|guest house|cottage|cottages|cro)\b/, a: [
+      "Book rooms only on ttdevasthanams.ap.gov.in, or at the CRO in Tirumala from 5 AM.",
+      "A room is for 24 hours only. Families get priority.",
+      "Paid rooms are not given to single persons or unmarried couples.",
+      "Category A rooms are Rs.50 / Rs.100. Category B is Rs.1,000 in present booking. There are no private hotels on the hill."] },
+    { re: /\b(annaprasadam|food|eat|meal|meals|lunch|dinner|tiffin|breakfast|hungry)\b/, a: [
+      "Annaprasadam (free food) is served every day.",
+      "Tiffin: 9:00–10:30 AM. Lunch: 10:30 AM–4:00 PM. Dinner: 5:00–10:30 PM.",
+      "Food is also free inside the darshan queue complex."] },
+    { re: /\b(tonsure|hair|kalyana katta|shave|head shave)\b/, a: [
+      "Hair offering is at Kalyana Katta, the main tonsure centre.",
+      "It runs round the clock in shifts: 3–9 AM, 9 AM–3 PM, 3–9 PM and 9 PM–3 AM.",
+      "Tonsure is also available at the PACs."] },
+    { re: /\b(phone allowed|mobile allowed|take phone|take mobile|carry phone|carry mobile|camera|cameras|footwear|shoes|chappal|liquor|alcohol|smoking|cigarette|non veg|nonveg|meat|not allowed|allowed items|luggage)\b/, a: [
+      "Do not carry phones, cameras or luggage in the darshan queues.",
+      "No footwear inside the temple premises.",
+      "Non-vegetarian food, liquor and smoking are not allowed on the hill."] },
+    { re: /\b(dress|clothes|clothing|wear|saree|dhoti|jeans|shirt|pant|pants|churidar|pyjama|pyjamas)\b/, a: [
+      "Men: dhoti or pyjamas with an upper cloth.",
+      "Women: saree or half-saree with blouse, or churidar with pyjama and upper cloth.",
+      "Please follow this dress code for darshan."] },
+    { re: /\b(varaha|pushkarini|first darshan|order of darshan|which temple first)\b/, a: [
+      "First, bathe in Swami Pushkarini.",
+      "Then have darshan of Varaha Swamy: 5:30 AM–12:00 PM and 5:00–9:00 PM.",
+      "After that, go for Lord Venkateswara darshan.",
+      "Do not miss your fixed darshan slot time."] },
+    { re: /\b(footpath|steps|alipiri|srivari mettu|mettu|walk up|climb|walking)\b/, a: [
+      "Alipiri footpath is about 11 km. Srivari Mettu is the other footpath.",
+      "On the Alipiri path, luggage service, water, toilets and shelters are free.",
+      "Opening times and step counts are not verified in this guide — please check the official TTD website."] },
+    { re: /\b(reach|bus|buses|distance|how far|ghat|transport|from tirupati|apsrtc)\b/, a: [
+      "Tirumala is 22 km from Tirupati by the ghat road.",
+      "APSRTC buses run between Tirupati and Tirumala.",
+      "For present bus timings and fares, please check with APSRTC or call 155257."] },
+    { re: /\b(refund|cancel|cancellation|postpone|missed|date change|change date|money back|failed transaction|payment failed)\b/, a: [
+      "Darshan and room bookings are final. There is no cancel, refund or date change.",
+      "If money was taken but the booking failed, refund usually comes in 10–15 working days.",
+      "For refund help, email refundservices@tirumala.org."] },
+    { re: /\b(helpline|contact|call ttd|phone number|customer care)\b/, a: [
+      "TTD helpline: 155257. It works 24×7.",
+      "TTD vigilance: 9866898630.",
+      "Official website: ttdevasthanams.ap.gov.in."] },
+    { re: /\b(aadhaar|aadhar|id proof|documents|document|original id|id|identity)\b/, a: [
+      "Carry your original ID for darshan and rooms.",
+      "Never share your OTP with anyone.",
+      "Book only on ttdevasthanams.ap.gov.in. This chat never asks for your ID or money."] },
+    { re: /\b(timing|timings|opening|closing|temple open|open time|close time|temple time|darshan time)\b/, a: [
+      "Temple timings change by day.",
+      "The main temple is usually open for nearly 20 hours a day.",
+      "Check your day's schedule on the official TTD website."] },
+    { re: /\b(darshan|ticket|tickets|book|booking)\b/, a: [
+      "Free darshan is Sarva Darshan. Waiting time is normally long.",
+      "Rs.300 Special Entry Darshan is booked only on ttdevasthanams.ap.gov.in.",
+      "Check present availability on the official portal. Do not pay any agent."] }
+  ];
+
+  function normalize(q){
+    var s = " " + q.toLowerCase() + " ";
+    s = s.replace(/₹/g, " rs ").replace(/\brs\.?\s*(\d)/g, "rs $1").replace(/(\d)\s*rs\b/g, "$1 rs").replace(/rs\./g, "rs");
+    s = s.replace(/[^a-z0-9 ]+/g, " ");
+    s = s.replace(/\b(laddoo|ladoo|ladduu)\b/g, "laddu");
+    s = s.replace(/\b(darshanam|dharshan|darshn)\b/g, "darshan");
+    s = s.replace(/\b(vaikunta|vaikundam)\b/g, "vaikuntha");
+    s = s.replace(/\bekadashi\b/g, "ekadasi");
+    s = s.replace(/\b(annadanam|annaprasadham)\b/g, "annaprasadam");
+    s = s.replace(/\b(accomodation|accomadation)\b/g, "accommodation");
+    s = s.replace(/\b(tickit|tiket)\b/g, "ticket");
+    s = s.replace(/\b(gundam|mottai|mundan)\b/g, "tonsure");
+    s = s.replace(/\s+/g, " ");
+    return s;
+  }
+
+  function answerFor(q){
+    var s = normalize(q);
+    var words = s.trim().split(" ").filter(Boolean).length;
+    if (/\b(what can you do|help|topics|menu)\b/.test(s) && words <= 6){
+      return { a: [
+        "Ask me about Vaikuntha Darshan, Rs.300 tickets and free darshan.",
+        "Ask me about rooms, free stay, laddu, dress code and timings.",
+        "Ask me about fake websites, refunds and the TTD helpline."] };
+    }
+    if (/\b(thank|thanks|thank you|dhanyavadalu)\b/.test(s) && words <= 5){
+      return { a: [
+        "You are welcome.",
+        "Ask me if you need anything else about your Tirumala trip."] };
+    }
+    if (/^\s*(hi|hello|hey|namaste|namaskaram|good morning|good evening)\b/.test(s) && words <= 4){
+      return { a: [
+        "Hello. Ask me about darshan, tickets, rooms, laddu or timings.",
+        "Tap a question below, or type your own question."] };
+    }
+    for (var i = 0; i < INTENTS.length; i++){
+      if (INTENTS[i].re.test(s)) return { a: INTENTS[i].a };
+    }
+    return { intro: "I am not sure about this.", a: [
+      "Check ttdevasthanams.ap.gov.in.",
+      "Or call TTD helpline 155257."] };
+  }
+
+  function addUser(text){
+    var div = document.createElement("div");
+    div.className = "clip-msg me";
+    div.textContent = text;
+    body.appendChild(div);
+    body.scrollTop = body.scrollHeight;
+  }
+  function addBot(ans){
+    var div = document.createElement("div");
+    div.className = "clip-msg bot";
+    if (ans.intro){
+      var p = document.createElement("p");
+      p.textContent = ans.intro;
+      div.appendChild(p);
+    }
+    var ul = document.createElement("ul");
+    ans.a.forEach(function(point){
+      var li = document.createElement("li");
+      li.textContent = point;
+      ul.appendChild(li);
+    });
+    div.appendChild(ul);
+    body.appendChild(div);
+    body.scrollTop = body.scrollHeight;
+  }
+  function ask(text){
+    var q = (text || "").trim();
+    if (!q) return;
+    addUser(q);
+    addBot(answerFor(q));
+  }
+
+  function openChat(){
+    ["upd-pop", "sug-pop"].forEach(function(id){
+      var pop = document.getElementById(id);
+      if (pop) pop.classList.remove("show");
+    });
+    panel.classList.add("open");
+    panel.setAttribute("aria-hidden", "false");
+    fab.setAttribute("aria-expanded", "true");
+    fab.setAttribute("aria-label", "Close chat with CLIP");
+    setTimeout(function(){ input.focus(); }, 60);
+  }
+  function closeChat(){
+    panel.classList.remove("open");
+    panel.setAttribute("aria-hidden", "true");
+    fab.setAttribute("aria-expanded", "false");
+    fab.setAttribute("aria-label", "Open chat with CLIP");
+    fab.focus();
+  }
+  fab.addEventListener("click", function(){
+    if (panel.classList.contains("open")) closeChat(); else openChat();
+  });
+  if (closeBtn) closeBtn.addEventListener("click", closeChat);
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && panel.classList.contains("open")) closeChat();
+  });
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    ask(input.value);
+    input.value = "";
+    input.focus();
+  });
+  document.querySelectorAll(".clip-chip").forEach(function(chip){
+    chip.addEventListener("click", function(){
+      ask(chip.textContent);
+      input.focus();
+    });
+  });
 })();
 </script>
 </body>
